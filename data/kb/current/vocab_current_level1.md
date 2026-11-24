@@ -712,5 +712,5 @@
 - Example 1: How much milk do you want?
 - Translation 1: 你想要多少牛奶？
 - Example 2: How much is that toy?
-- Translation 2: 那個玩具多少錢？
+- Translation 2: 這個玩具多少錢？
 

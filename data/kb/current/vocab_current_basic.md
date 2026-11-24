@@ -819,3 +819,73 @@
 - Example 2: We have eight cats.
 - Translation 2: 我們家養了八隻貓。
 
+## corn
+- Chinese: 玉米
+- Example 1: I love corn soup.
+- Translation 1: 我喜歡玉米湯。
+- Example 2: Pop corn is yummy.
+- Translation 2: 爆米花真好吃。
+
+## job
+- Chinese: 工作
+- Example 1: I did a good job drawing.
+- Translation 1: 我畫得很好。
+- Example 2: This job is easy to do.
+- Translation 2: 這份工作很容易做。
+
+## sell
+- Chinese: 賣
+- Example 1: 7-eleven sells many things.
+- Translation 1: 7-Eleven 出售很多東西。
+- Example 2: He wants to sell his bicycle.
+- Translation 2: 他想賣掉他的自行車。
+
+## need
+- Chinese: 需要
+- Example 1: I need $100nt to buy a book.
+- Translation 1: 我需要100元台幣買一本書。
+- Example 2: I need $15nt to ride the bus.
+- Translation 2: 我需要15台幣才能搭公車。
+
+## farm
+- Chinese: 農場
+- Example 1: My uncle has a farm.
+- Translation 1: 我叔叔有個農場。
+- Example 2: There are many animals at the farm.
+- Translation 2: 農場裡有很多動物。
+
+## use
+- Chinese: 使用
+- Example 1: I use a pencil to draw.
+- Translation 1: 我用鉛筆畫畫。
+- Example 2: I use my legs to jump.
+- Translation 2: 我用腿跳躍。
+
+## each
+- Chinese: 每個
+- Example 1: Each student gets a hat.
+- Translation 1: 每個學生都得到一頂帽子。
+- Example 2: We get a pizza each for getting good grades.
+- Translation 2: 我們每人因為成績好而拿到一個披薩。
+
+## short
+- Chinese: 短的
+- Example 1: This pencil is short.
+- Translation 1: 這支鉛筆很短。
+- Example 2: The story is short.
+- Translation 2: 故事很短。
+
+## nine
+- Chinese: 九
+- Example 1: I see nine birds.
+- Translation 1: 我看到九隻鳥。
+- Example 2: I go to bed at nine.
+- Translation 2: 我九點睡覺。
+
+## ten
+- Chinese: 十
+- Example 1: I can count to ten.
+- Translation 1: 我會數到十。
+- Example 2: There are 10 eggs in the box.
+- Translation 2: 盒子裡有10顆雞蛋。
+

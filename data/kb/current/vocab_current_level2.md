@@ -861,3 +861,80 @@
 - Example 2: When the bell rang, all the kids ran outside at once.
 - Translation 2: 鈴聲一響，所有孩子都同時跑了出去。
 
+## consider
+- Chinese: 考慮
+- Example 1: I will consider a new book to read.
+- Translation 1: 我會考慮讀一本新書。
+- Example 2: Considering it is getting cold, I brought extra clothes for the trip.
+- Translation 2: 考慮到天氣轉冷，我為這次旅行帶了額外的衣服。
+
+## insist
+- Chinese: 堅持
+- Example 1: I insist on learning the piano.
+- Translation 1: 我堅持要學鋼琴。
+- Example 2: Mom insists on me finishing my homework first before going out.
+- Translation 2: 媽媽堅持要我先做完作業才能出門。
+
+## cost
+- Chinese: 花費
+- Example 1: Lunch cost me NT100 dollars today.
+- Translation 1: 今天午餐花了100元台幣。
+- Example 2: A new Switch costs too much money.
+- Translation 2: 新買的Switch太貴了。
+
+## difficult
+- Chinese: 難的
+- Example 1: Riding a bicycle is not difficult.
+- Translation 1: 騎自行車並不難。
+- Example 2: Math is difficult to me.
+- Translation 2: 數學對我來說很難。
+
+## argue
+- Chinese: 爭論
+- Example 1: That little kid argues with his mom on what to wear.
+- Translation 1: 那個小男孩和媽媽爭論要穿什麼衣服。
+- Example 2: Siblings argue all the time.
+- Translation 2: 兄弟姊妹總是吵架。
+
+## cheap
+- Chinese: 便宜的
+- Example 1: Ubike is cheap to rent.
+- Translation 1: Ubike 租金便宜。
+- Example 2: That restaurant is cheap but delicious.
+- Translation 2: 那家餐廳價格便宜但味道很好。
+
+## cause
+- Chinese: 原因
+- Example 1: The cause of this car accident was the heavy snow.
+- Translation 1: 造成這場車禍的原因是大雪。
+- Example 2: We can't find the cause of the illness.
+- Translation 2: 我們找不到病因。
+
+## promise
+- Chinese: 承諾
+- Example 1: My dad promises me ice cream.
+- Translation 1: 我爸爸答應買冰淇淋給我。
+- Example 2: My parents promise me to take me to Disneyland.
+- Translation 2: 我父母答應帶我去迪士尼樂園。
+
+## traditional
+- Chinese: 傳統的
+- Example 1: We eat a traditional meal at Chinese New Year.
+- Translation 1: 我們春節期間吃傳統菜餚。
+- Example 2: It is traditional for parents to give kids red envelops at Chinese New Year.
+- Translation 2: 春節期間，父母給孩子發紅包是傳統習俗。
+
+## signal
+- Chinese: 訊號
+- Example 1: The teacher gave us a signal to line up.
+- Translation 1: 老師示意我們排隊。
+- Example 2: We wait for the signal to turn green to cross the street.
+- Translation 2: 我們等號誌燈變成綠燈才過馬路。
+
+## take turn
+- Chinese: 輪流
+- Example 1: We take turns going on the swing at the park.
+- Translation 1: 我們在公園裡輪流盪鞦韆。
+- Example 2: My sister and I take turns doing the dishes at home.
+- Translation 2: 我和姐姐輪流在家洗碗。
+
