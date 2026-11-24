@@ -1052,6 +1052,96 @@
       "example_2": "We have eight cats.",
       "trans_1": "我看到了八隻貓。",
       "trans_2": "我們家養了八隻貓。"
+    },
+    {
+      "date": "261125",
+      "word": "corn",
+      "chinese": "玉米",
+      "example_1": "I love corn soup.",
+      "example_2": "Pop corn is yummy.",
+      "trans_1": "我喜歡玉米湯。",
+      "trans_2": "爆米花真好吃。"
+    },
+    {
+      "date": "261125",
+      "word": "job",
+      "chinese": "工作",
+      "example_1": "I did a good job drawing.",
+      "example_2": "This job is easy to do.",
+      "trans_1": "我畫得很好。",
+      "trans_2": "這份工作很容易做。"
+    },
+    {
+      "date": "261125",
+      "word": "sell",
+      "chinese": "賣",
+      "example_1": "7-eleven sells many things.",
+      "example_2": "He wants to sell his bicycle.",
+      "trans_1": "7-Eleven 出售很多東西。",
+      "trans_2": "他想賣掉他的自行車。"
+    },
+    {
+      "date": "261125",
+      "word": "need",
+      "chinese": "需要",
+      "example_1": "I need $100nt to buy a book.",
+      "example_2": "I need $15nt to ride the bus.",
+      "trans_1": "我需要100元台幣買一本書。",
+      "trans_2": "我需要15台幣才能搭公車。"
+    },
+    {
+      "date": "261125",
+      "word": "farm",
+      "chinese": "農場",
+      "example_1": "My uncle has a farm.",
+      "example_2": "There are many animals at the farm.",
+      "trans_1": "我叔叔有個農場。",
+      "trans_2": "農場裡有很多動物。"
+    },
+    {
+      "date": "261125",
+      "word": "use",
+      "chinese": "使用",
+      "example_1": "I use a pencil to draw.",
+      "example_2": "I use my legs to jump.",
+      "trans_1": "我用鉛筆畫畫。",
+      "trans_2": "我用腿跳躍。"
+    },
+    {
+      "date": "261125",
+      "word": "each",
+      "chinese": "每個",
+      "example_1": "Each student gets a hat.",
+      "example_2": "We get a pizza each for getting good grades.",
+      "trans_1": "每個學生都得到一頂帽子。",
+      "trans_2": "我們每人因為成績好而拿到一個披薩。"
+    },
+    {
+      "date": "261125",
+      "word": "short",
+      "chinese": "短的",
+      "example_1": "This pencil is short.",
+      "example_2": "The story is short.",
+      "trans_1": "這支鉛筆很短。",
+      "trans_2": "故事很短。"
+    },
+    {
+      "date": "261125",
+      "word": "nine",
+      "chinese": "九",
+      "example_1": "I see nine birds.",
+      "example_2": "I go to bed at nine.",
+      "trans_1": "我看到九隻鳥。",
+      "trans_2": "我九點睡覺。"
+    },
+    {
+      "date": "261125",
+      "word": "ten",
+      "chinese": "十",
+      "example_1": "I can count to ten.",
+      "example_2": "There are 10 eggs in the box.",
+      "trans_1": "我會數到十。",
+      "trans_2": "盒子裡有10顆雞蛋。"
     }
   ],
   "level1": [
@@ -1971,7 +2061,7 @@
       "example_1": "How much milk do you want?",
       "example_2": "How much is that toy?",
       "trans_1": "你想要多少牛奶？",
-      "trans_2": "那個玩具多少錢？"
+      "trans_2": "這個玩具多少錢？"
     }
   ],
   "level2": [
@@ -3081,6 +3171,105 @@
       "example_2": "When the bell rang, all the kids ran outside at once.",
       "trans_1": "請立即把玩具收起來。",
       "trans_2": "鈴聲一響，所有孩子都同時跑了出去。"
+    },
+    {
+      "date": "261125",
+      "word": "consider",
+      "chinese": "考慮",
+      "example_1": "I will consider a new book to read.",
+      "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
+      "trans_1": "我會考慮讀一本新書。",
+      "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
+    },
+    {
+      "date": "261125",
+      "word": "insist",
+      "chinese": "堅持",
+      "example_1": "I insist on learning the piano.",
+      "example_2": "Mom insists on me finishing my homework first before going out.",
+      "trans_1": "我堅持要學鋼琴。",
+      "trans_2": "媽媽堅持要我先做完作業才能出門。"
+    },
+    {
+      "date": "261125",
+      "word": "cost",
+      "chinese": "花費",
+      "example_1": "Lunch cost me NT100 dollars today.",
+      "example_2": "A new Switch costs too much money.",
+      "trans_1": "今天午餐花了100元台幣。",
+      "trans_2": "新買的Switch太貴了。"
+    },
+    {
+      "date": "261125",
+      "word": "difficult",
+      "chinese": "難的",
+      "example_1": "Riding a bicycle is not difficult.",
+      "example_2": "Math is difficult to me.",
+      "trans_1": "騎自行車並不難。",
+      "trans_2": "數學對我來說很難。"
+    },
+    {
+      "date": "261125",
+      "word": "argue",
+      "chinese": "爭論",
+      "example_1": "That little kid argues with his mom on what to wear.",
+      "example_2": "Siblings argue all the time.",
+      "trans_1": "那個小男孩和媽媽爭論要穿什麼衣服。",
+      "trans_2": "兄弟姊妹總是吵架。"
+    },
+    {
+      "date": "261125",
+      "word": "cheap",
+      "chinese": "便宜的",
+      "example_1": "Ubike is cheap to rent.",
+      "example_2": "That restaurant is cheap but delicious.",
+      "trans_1": "Ubike 租金便宜。",
+      "trans_2": "那家餐廳價格便宜但味道很好。"
+    },
+    {
+      "date": "261125",
+      "word": "cause",
+      "chinese": "原因",
+      "example_1": "The cause of this car accident was the heavy snow.",
+      "example_2": "We can't find the cause of the illness.",
+      "trans_1": "造成這場車禍的原因是大雪。",
+      "trans_2": "我們找不到病因。"
+    },
+    {
+      "date": "261125",
+      "word": "promise",
+      "chinese": "承諾",
+      "example_1": "My dad promises me ice cream.",
+      "example_2": "My parents promise me to take me to Disneyland.",
+      "trans_1": "我爸爸答應買冰淇淋給我。",
+      "trans_2": "我父母答應帶我去迪士尼樂園。"
+    },
+    {
+      "date": "261125",
+      "word": "traditional",
+      "chinese": "傳統的",
+      "example_1": "We eat a traditional meal at Chinese New Year.",
+      "example_2": "It is traditional for parents to give kids red envelops at Chinese New Year.",
+      "trans_1": "我們春節期間吃傳統菜餚。",
+      "trans_2": "春節期間，父母給孩子發紅包是傳統習俗。"
+    },
+    {
+      "date": "261125",
+      "word": "signal",
+      "chinese": "訊號",
+      "example_1": "The teacher gave us a signal to line up.",
+      "example_2": "We wait for the signal to turn green to cross the street.",
+      "trans_1": "老師示意我們排隊。",
+      "trans_2": "我們等號誌燈變成綠燈才過馬路。"
+    },
+    {
+      "date": "261125",
+      "word": "take turn",
+      "chinese": "輪流",
+      "example_1": "We take turns going on the swing at the park.",
+      "example_2": "My sister and I take turns doing the dishes at home.",
+      "trans_1": "我們在公園裡輪流盪鞦韆。",
+      "trans_2": "我和姐姐輪流在家洗碗。"
     }
   ],
   "level3": [
@@ -3973,7 +4162,7 @@
       "example_1": "We need to review our spelling words before the quiz tomorrow.",
       "example_2": "We should review our vocabulary words before tomorrow's test.",
       "trans_1": "明天有小測驗，我們需要複習一下拼字單字。",
-      "trans_2": "我們應該在明天考試前複習一下詞彙。"
+      "trans_2": "我們應該在明天的考試前複習一下詞彙。"
     },
     {
       "date": "261119",
