@@ -1142,6 +1142,96 @@
       "example_2": "There are 10 eggs in the box.",
       "trans_1": "我會數到十。",
       "trans_2": "盒子裡有10顆雞蛋。"
+    },
+    {
+      "date": "261203",
+      "word": "key",
+      "chinese": "鑰匙",
+      "example_1": "I have the key to my home.",
+      "example_2": "Our car key is on the table",
+      "trans_1": "我有我家鑰匙。",
+      "trans_2": "我們的車鑰匙在桌上。"
+    },
+    {
+      "date": "261203",
+      "word": "naughty",
+      "chinese": "淘氣",
+      "example_1": "That boy is the naughty kid in our class.",
+      "example_2": "Naughty kids don't get gifts.",
+      "trans_1": "那個男孩是我們班上的調皮小孩。",
+      "trans_2": "淘氣的孩子得不到禮物。"
+    },
+    {
+      "date": "261203",
+      "word": "rock",
+      "chinese": "岩石",
+      "example_1": "There is a small rock in my shoe.",
+      "example_2": "I can skip rocks across the water.",
+      "trans_1": "我的鞋子裡有一顆小石子。",
+      "trans_2": "我可以把石頭打水漂。"
+    },
+    {
+      "date": "261203",
+      "word": "sock",
+      "chinese": "襪",
+      "example_1": "My socks are black.",
+      "example_2": "Black socks don't get dirty.",
+      "trans_1": "我的襪子是黑色的。",
+      "trans_2": "黑色襪子不容易髒。"
+    },
+    {
+      "date": "261203",
+      "word": "clock",
+      "chinese": "鐘",
+      "example_1": "I can see the clock on the wall.",
+      "example_2": "The clock says it's 11:00 am.",
+      "trans_1": "我能看到牆上的鐘。",
+      "trans_2": "時鐘顯示現在是上午11點。"
+    },
+    {
+      "date": "261203",
+      "word": "lock",
+      "chinese": "鎖",
+      "example_1": "I lock the windows.",
+      "example_2": "I can open the lock with this key.",
+      "trans_1": "我把窗戶鎖上了。",
+      "trans_2": "我可以用這把鑰匙打開鎖。"
+    },
+    {
+      "date": "261203",
+      "word": "hungry",
+      "chinese": "餓",
+      "example_1": "I am hungry at 11:00 am.",
+      "example_2": "My cat is meowing because she is hungry.",
+      "trans_1": "上午11點，我餓了。",
+      "trans_2": "我的貓咪喵喵叫是因為它餓了。"
+    },
+    {
+      "date": "261203",
+      "word": "tired",
+      "chinese": "累",
+      "example_1": "I am tired after P.E.",
+      "example_2": "After a long run, I am tired.",
+      "trans_1": "體育課後我很累。",
+      "trans_2": "長跑之後，我累了。"
+    },
+    {
+      "date": "261203",
+      "word": "again",
+      "chinese": "再次",
+      "example_1": "I love to have ice cream again.",
+      "example_2": "I watch that movie again.",
+      "trans_1": "我好想再吃一次冰淇淋。",
+      "trans_2": "我又看了一遍那部電影。"
+    },
+    {
+      "date": "261203",
+      "word": "nice",
+      "chinese": "好的",
+      "example_1": "Our new car is nice.",
+      "example_2": "Be nice to your friends.",
+      "trans_1": "我們的新車很棒。",
+      "trans_2": "善待你的朋友。"
     }
   ],
   "level1": [
@@ -2062,6 +2152,204 @@
       "example_2": "How much is that toy?",
       "trans_1": "你想要多少牛奶？",
       "trans_2": "這個玩具多少錢？"
+    },
+    {
+      "date": "261127",
+      "word": "insecure",
+      "chinese": "不安全",
+      "example_1": "She is insecure about her clothes.",
+      "example_2": "I felt insecure on my first day of school.",
+      "trans_1": "她對自己的穿著沒有自信。",
+      "trans_2": "開學第一天，我感到很沒有安全感。"
+    },
+    {
+      "date": "261127",
+      "word": "astronaut",
+      "chinese": "太空人",
+      "example_1": "The astronaut wears a space suit.",
+      "example_2": "I want to be an astronaut when I grow up.",
+      "trans_1": "太空人穿著太空衣。",
+      "trans_2": "我長大後想當太空人。"
+    },
+    {
+      "date": "261127",
+      "word": "delicious",
+      "chinese": "可口的",
+      "example_1": "The cake is delicious.",
+      "example_2": "My mom's cooking is delicious.",
+      "trans_1": "蛋糕很好吃。",
+      "trans_2": "我媽媽做的飯菜很好吃。"
+    },
+    {
+      "date": "261127",
+      "word": "spoon",
+      "chinese": "湯匙",
+      "example_1": "I need a spoon to eat my lunch.",
+      "example_2": "I use a spoon to eat soup.",
+      "trans_1": "我需要一把湯匙來吃午餐。",
+      "trans_2": "我用湯匙喝湯。"
+    },
+    {
+      "date": "261127",
+      "word": "born",
+      "chinese": "出生",
+      "example_1": "I was born in the summer.",
+      "example_2": "My baby brother was born last year.",
+      "trans_1": "我出生在夏天。",
+      "trans_2": "我的弟弟是去年出生的。"
+    },
+    {
+      "date": "261127",
+      "word": "month",
+      "chinese": "月",
+      "example_1": "May is my favorite month.",
+      "example_2": "There are 12 months in a year.",
+      "trans_1": "五月是我最喜歡的月份。",
+      "trans_2": "一年有12個月。"
+    },
+    {
+      "date": "261127",
+      "word": "feed",
+      "chinese": "餵食",
+      "example_1": "I feed my dog every day.",
+      "example_2": "I love to feed animals at petting zoo.",
+      "trans_1": "我每天都餵我的狗。",
+      "trans_2": "我喜歡在寵物動物園餵動物。"
+    },
+    {
+      "date": "261127",
+      "word": "describe",
+      "chinese": "描述",
+      "example_1": "I can describe my favorite toy.",
+      "example_2": "Describe your family.",
+      "trans_1": "我可以描述一下我最喜歡的玩具。",
+      "trans_2": "請描述一下你的家庭。"
+    },
+    {
+      "date": "261127",
+      "word": "hundred",
+      "chinese": "百",
+      "example_1": "There are one hundred crayons in the box.",
+      "example_2": "I got one hundred on my English test.",
+      "trans_1": "盒子裡有一百支蠟筆。",
+      "trans_2": "我英文考試得了100分。"
+    },
+    {
+      "date": "261127",
+      "word": "thousand",
+      "chinese": "千",
+      "example_1": "This thick book has a thousand pages.",
+      "example_2": "A thousand is a very big number.",
+      "trans_1": "這本厚厚的書有上千頁。",
+      "trans_2": "一千是一個非常大的數字。"
+    },
+    {
+      "date": "261127",
+      "word": "less than",
+      "chinese": "少於",
+      "example_1": "Four is less than five.",
+      "example_2": "The number of people here is less than 50.",
+      "trans_1": "四比五小。",
+      "trans_2": "這裡人數不到50人。"
+    },
+    {
+      "date": "261204",
+      "word": "laugh",
+      "chinese": "笑",
+      "example_1": "The joke made me laugh.",
+      "example_2": "I laugh when I watch funny cartoons.",
+      "trans_1": "這個笑話逗笑了我。",
+      "trans_2": "我看搞笑卡通的時候會笑。"
+    },
+    {
+      "date": "261204",
+      "word": "between",
+      "chinese": "之間",
+      "example_1": "The ball is between two chairs.",
+      "example_2": "I sit between two trees.",
+      "trans_1": "球在兩張椅子之間。",
+      "trans_2": "我坐在兩棵樹之間。"
+    },
+    {
+      "date": "261204",
+      "word": "loud",
+      "chinese": "大聲",
+      "example_1": "The dog made a loud bark.",
+      "example_2": "I don't like loud music.",
+      "trans_1": "狗發出了一聲響亮的吠叫。",
+      "trans_2": "我不喜歡吵鬧的音樂。"
+    },
+    {
+      "date": "261204",
+      "word": "instead",
+      "chinese": "取代",
+      "example_1": "I ate an apple instead of candy.",
+      "example_2": "Due to the rain, we went to a movie instead.",
+      "trans_1": "我吃了一個蘋果而不是糖果。",
+      "trans_2": "因為下雨，我們改去看電影了。"
+    },
+    {
+      "date": "261204",
+      "word": "museum",
+      "chinese": "博物館",
+      "example_1": "We saw dinosaurs at the museum.",
+      "example_2": "I don't like to go to museums.",
+      "trans_1": "我們在博物館看到了恐龍。",
+      "trans_2": "我不喜歡去博物館。"
+    },
+    {
+      "date": "261204",
+      "word": "correct",
+      "chinese": "正確, 訂正",
+      "example_1": "Your answer is correct.",
+      "example_2": "I need to correct my mistakes.",
+      "trans_1": "你的答案正確。",
+      "trans_2": "我需要改正我的錯誤。"
+    },
+    {
+      "date": "261204",
+      "word": "speak",
+      "chinese": "說話",
+      "example_1": "Please speak in a quiet voice.",
+      "example_2": "The teacher tells us to speak our minds.",
+      "trans_1": "請輕聲細語。",
+      "trans_2": "老師告訴我們要暢所欲言。"
+    },
+    {
+      "date": "261204",
+      "word": "sibling",
+      "chinese": "兄弟姊妹",
+      "example_1": "My sibling is my little brother.",
+      "example_2": "My dad has many siblings.",
+      "trans_1": "我的兄弟姊妹是我的弟弟。",
+      "trans_2": "我爸爸有很多兄弟姊妹。"
+    },
+    {
+      "date": "261204",
+      "word": "understand",
+      "chinese": "理解",
+      "example_1": "I understand the story.",
+      "example_2": "This math problem is hard to understand.",
+      "trans_1": "我明白這個故事。",
+      "trans_2": "這道數學題很難理解。"
+    },
+    {
+      "date": "261204",
+      "word": "guess",
+      "chinese": "猜測",
+      "example_1": "I guess there are ten apples in the basket.",
+      "example_2": "He can guess your age.",
+      "trans_1": "我猜籃子裡有十個蘋果。",
+      "trans_2": "他能猜出你的年齡。"
+    },
+    {
+      "date": "261204",
+      "word": "happy holidays",
+      "chinese": "節日快樂",
+      "example_1": "Happy holidays to you and your family!",
+      "example_2": "We wish you happy holidays.",
+      "trans_1": "祝您和您的家人節日快樂！",
+      "trans_2": "祝您節日快樂。"
     }
   ],
   "level2": [
@@ -3179,7 +3467,7 @@
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
       "trans_1": "我會考慮讀一本新書。",
-      "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
+      "trans_2": "考慮到天氣轉冷，我這次旅行帶了額外的衣服。"
     },
     {
       "date": "261125",
@@ -3270,6 +3558,105 @@
       "example_2": "My sister and I take turns doing the dishes at home.",
       "trans_1": "我們在公園裡輪流盪鞦韆。",
       "trans_2": "我和姐姐輪流在家洗碗。"
+    },
+    {
+      "date": "261202",
+      "word": "legend",
+      "chinese": "傳說",
+      "example_1": "The legend says a dragon lives in the mountain.",
+      "example_2": "My grandmother told us an old legend about a brave hero who saved the village.",
+      "trans_1": "傳說山裡住著一條龍。",
+      "trans_2": "我奶奶給我們講了一個古老的傳說，講述的是一位勇敢的英雄拯救了村莊。"
+    },
+    {
+      "date": "261202",
+      "word": "risk",
+      "chinese": "風險",
+      "example_1": "It is a risk to run across the street.",
+      "example_2": "There is a risk of getting hurt if you climb the tall tree without help.",
+      "trans_1": "橫越馬路是有風險的。",
+      "trans_2": "如果沒有人幫助，爬高樹有受傷的風險。"
+    },
+    {
+      "date": "261202",
+      "word": "purpose",
+      "chinese": "目的",
+      "example_1": "The purpose of a map is to help us find places.",
+      "example_2": "The purpose of wearing a helmet is to keep your head safe while riding a bike.",
+      "trans_1": "地圖的目的是幫助我們找到地方。",
+      "trans_2": "戴安全帽的目的是在騎自行車時保護頭部安全。"
+    },
+    {
+      "date": "261202",
+      "word": "eclipse",
+      "chinese": "蝕",
+      "example_1": "We watched the eclipse of the sun.",
+      "example_2": "During the eclipse, the moon slowly covered part of the bright sun.",
+      "trans_1": "我們觀看了日食。",
+      "trans_2": "日食期間，月亮慢慢遮住了部分明亮的太陽。"
+    },
+    {
+      "date": "261202",
+      "word": "locate",
+      "chinese": "定位",
+      "example_1": "I can locate my school on the map.",
+      "example_2": "We used a map to locate the library near our neighborhood.",
+      "trans_1": "我可以在地圖上找到我的學校。",
+      "trans_2": "我們利用地圖找到了離家最近的圖書館。"
+    },
+    {
+      "date": "261202",
+      "word": "myth",
+      "chinese": "神話",
+      "example_1": "The myth tells how the moon got its light.",
+      "example_2": "The ancient myth explains why the moon changes shape in the night sky.",
+      "trans_1": "這個神話講述了月亮是如何發光的。",
+      "trans_2": "這個古老的神話解釋了為什麼月亮在夜空中會改變形狀。"
+    },
+    {
+      "date": "261202",
+      "word": "belong",
+      "chinese": "屬於",
+      "example_1": "This red crayon belongs to me.",
+      "example_2": "Those colorful books belong in the classroom library, not on the floor.",
+      "trans_1": "這支紅色蠟筆是我的。",
+      "trans_2": "那些色彩鮮豔的書籍應該放在教室的書角，而不是放在地板上。"
+    },
+    {
+      "date": "261202",
+      "word": "tight",
+      "chinese": "緊的",
+      "example_1": "My shoes are too tight.",
+      "example_2": "After wearing my winter coat all day, my sleeves felt tight around my wrists.",
+      "trans_1": "我的鞋子太緊了。",
+      "trans_2": "穿了一整天的冬衣後，袖子勒得手腕很緊。"
+    },
+    {
+      "date": "261202",
+      "word": "typical",
+      "chinese": "典型的",
+      "example_1": "It is typical for us to eat lunch at noon.",
+      "example_2": "It is typical for students to bring their homework to school every morning.",
+      "trans_1": "我們通常在中午吃午餐。",
+      "trans_2": "學生每天早上把作業帶到學校是很常見的。"
+    },
+    {
+      "date": "261202",
+      "word": "apartment",
+      "chinese": "公寓",
+      "example_1": "My friend lives in an apartment.",
+      "example_2": "My cousin lives in a small apartment on the third floor of a tall building.",
+      "trans_1": "我的朋友住在公寓裡。",
+      "trans_2": "我表哥住在一棟高樓三樓的一間小公寓裡。"
+    },
+    {
+      "date": "261202",
+      "word": "around the corner",
+      "chinese": "既將來臨",
+      "example_1": "It's December now, the new year is just around the corner.",
+      "example_2": "After the final exam, graduation is just around the corner.",
+      "trans_1": "現在已經是十二月了，新年即將到來。",
+      "trans_2": "期末考結束後，畢業典禮就近在眼前了。"
     }
   ],
   "level3": [
@@ -4162,7 +4549,7 @@
       "example_1": "We need to review our spelling words before the quiz tomorrow.",
       "example_2": "We should review our vocabulary words before tomorrow's test.",
       "trans_1": "明天有小測驗，我們需要複習一下拼字單字。",
-      "trans_2": "我們應該在明天的考試前複習一下詞彙。"
+      "trans_2": "我們應該在明天考試前複習一下詞彙。"
     },
     {
       "date": "261119",
@@ -4172,6 +4559,150 @@
       "example_2": "My family went to the department store to buy new shoes.",
       "trans_1": "我們在百貨公司買了新鞋和衣服。",
       "trans_2": "我家去百貨公司買新鞋。"
+    },
+    {
+      "date": "261203",
+      "word": "decade",
+      "chinese": "十年",
+      "example_1": "There are 10 decades in century.",
+      "example_2": "AI has become popular this decade.",
+      "trans_1": "一個世紀有十個十年。",
+      "trans_2": "人工智慧在本世紀已經變得非常流行。"
+    },
+    {
+      "date": "261203",
+      "word": "attach",
+      "chinese": "附",
+      "example_1": "The teller attached the recept to the statement.",
+      "example_2": "Please attach a photo to your application.",
+      "trans_1": "櫃員將收據附在了帳單上。",
+      "trans_2": "請在申請中附上照片。"
+    },
+    {
+      "date": "261203",
+      "word": "announcement",
+      "chinese": "公告",
+      "example_1": "Our school made an announcement about the upcoming graduation trip.",
+      "example_2": "The announcement of the election results will be available after all the votes had been counted.",
+      "trans_1": "學校發布了關於即將舉行的畢業旅行的公告。",
+      "trans_2": "選舉結果將在所有選票清點完畢後公佈。"
+    },
+    {
+      "date": "261203",
+      "word": "order",
+      "chinese": "命令",
+      "example_1": "I ordered dinner for my family at the new restaurant.",
+      "example_2": "‘Sit down and be quiet,’ the teacher ordered.",
+      "trans_1": "我在新開的餐廳為家人點了晚餐。",
+      "trans_2": "「坐下，保持安靜。」老師命令道。"
+    },
+    {
+      "date": "261203",
+      "word": "circular",
+      "chinese": "圓",
+      "example_1": "Apple's new headquarter is circular.",
+      "example_2": "The world is curcular, not flat.",
+      "trans_1": "蘋果公司的新總部是圓形的。",
+      "trans_2": "世界是圓的，不是平的。"
+    },
+    {
+      "date": "261203",
+      "word": "release",
+      "chinese": "發布",
+      "example_1": "Rose from BlackPink is planning to release a solo album.",
+      "example_2": "The school released the Spring class schedule last week.",
+      "trans_1": "BlackPink成員Rose計劃發行個人專輯。",
+      "trans_2": "學校上周公布了春季課程表。"
+    },
+    {
+      "date": "261203",
+      "word": "guarantee",
+      "chinese": "保證",
+      "example_1": "The company guarantees their product to work for 2 years.",
+      "example_2": "Try that dish, I guarantee you will like it.",
+      "trans_1": "該公司保證其產品有效期為兩年。",
+      "trans_2": "試試這道菜，我保證你會喜歡。"
+    },
+    {
+      "date": "261203",
+      "word": "hesitate",
+      "chinese": "猶豫",
+      "example_1": "I didn't hesitate for a moment about taking the job.",
+      "example_2": "When she hesitated over her order, the waiter gave her an impatient look.",
+      "trans_1": "我毫不猶豫地接受了這份工作。",
+      "trans_2": "當她猶豫不決該點什麼菜時，服務生不耐煩地看了她一眼。"
+    },
+    {
+      "date": "261203",
+      "word": "include",
+      "chinese": "包括",
+      "example_1": "This combo order includes a burger, fries, and a drink.",
+      "example_2": "You should include some examples in your essay.",
+      "trans_1": "這份套餐包括一個漢堡、一份薯條和一杯飲料。",
+      "trans_2": "你的文章中應該包含一些例子。"
+    },
+    {
+      "date": "261203",
+      "word": "pause",
+      "chinese": "暫停",
+      "example_1": "Please pause the movie while I go to the restroom.",
+      "example_2": "The woman spoke almost without pausing for breath",
+      "trans_1": "請暫停電影，我去趟洗手間。",
+      "trans_2": "女人幾乎一口氣說完，沒有絲毫停頓。"
+    },
+    {
+      "date": "261203",
+      "word": "straight",
+      "chinese": "直的",
+      "example_1": "He was too tired to walk straight.",
+      "example_2": "Please go straight home after school.",
+      "trans_1": "他太累了，走不動路了。",
+      "trans_2": "放學後請直接回家。"
+    },
+    {
+      "date": "261203",
+      "word": "oxygen",
+      "chinese": "氧",
+      "example_1": "We all need oxygen to live.",
+      "example_2": "The teacher explained how oxygen is produced in science class.",
+      "trans_1": "我們都需要氧氣才能生存。",
+      "trans_2": "在科學課上，老師講解了氧氣的產生過程。"
+    },
+    {
+      "date": "261203",
+      "word": "carbon dioxide",
+      "chinese": "二氧化碳",
+      "example_1": "Trees absorb carbon dioxide and produce oxygen.",
+      "example_2": "Too much carbon dioxide in the air is dangerous.",
+      "trans_1": "樹木吸收二氧化碳並產生氧氣。",
+      "trans_2": "空氣中二氧化碳含量過高是有害的。"
+    },
+    {
+      "date": "261203",
+      "word": "ideal",
+      "chinese": "理想的",
+      "example_1": "This park is ideal for children.",
+      "example_2": "The trip to Paris will be an ideal opportunity to practise my French.",
+      "trans_1": "這個公園非常適合兒童。",
+      "trans_2": "這次巴黎之行將是練習法語的絕佳機會。"
+    },
+    {
+      "date": "261203",
+      "word": "violent",
+      "chinese": "暴力",
+      "example_1": "They don't allow their kids to play violent video games",
+      "example_2": "Students were involved in violent clashes with the police.",
+      "trans_1": "他們不允許孩子玩暴力電子遊戲。",
+      "trans_2": "學生與警方發生暴力衝突。"
+    },
+    {
+      "date": "261203",
+      "word": "be able to",
+      "chinese": "能夠",
+      "example_1": "I will be able to drive in a few year.",
+      "example_2": "I was able to catch the last train because I ran the whole way.",
+      "trans_1": "幾年後我就能開車了。",
+      "trans_2": "我一路跑，所以我趕上了末班車。"
     }
   ],
   "level4": [
@@ -5208,7 +5739,7 @@
       "example_1": "It is unkind to insult someone when they make a mistake.",
       "example_2": "It is not nice to insult others when they make a mistake.",
       "trans_1": "當別人犯錯時，出言侮辱是不友善的。",
-      "trans_2": "別人犯錯時，不該出言侮辱。"
+      "trans_2": "當別人犯錯時，侮辱他們是不禮貌的。"
     },
     {
       "date": "261119",
@@ -5307,7 +5838,7 @@
       "example_1": "We saw the small snake slither into the garden bushes.",
       "example_2": "We watched the garden snake slither quietly through the green grass.",
       "trans_1": "我們看到那條小蛇溜進了花園的灌木叢裡。",
-      "trans_2": "我們看著花園蛇悄無聲息地在綠草叢中滑行。"
+      "trans_2": "我們看著花園裡的蛇悄無聲息地在綠草叢中滑行。"
     },
     {
       "date": "261119",

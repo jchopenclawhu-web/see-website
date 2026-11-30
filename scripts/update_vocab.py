@@ -99,7 +99,18 @@ def fetch_sheet(access_token, sheet_id):
                 'trans_1':   row[5].strip() if len(row) > 5 else '',
                 'trans_2':   row[6].strip() if len(row) > 6 else '',
             })
-    return words
+    # Skip INCOMPLETE rows: a word with no example sentence in either slot
+    # renders as a card with a blank back (parents see a word and nothing
+    # else). These are half-finished Sheet edits by the teacher — the word
+    # and Chinese gloss are in, the examples/translations are not. Once the
+    # examples are filled in, the row passes this filter and publishes on
+    # the next run automatically. Do not hand-edit the JSON to drop them:
+    # the JSON is a build artefact and the next refresh overwrites it.
+    complete = [w for w in words if w['example_1'] or w['example_2']]
+    if len(complete) != len(words):
+        dropped = [w['word'] for w in words if not (w['example_1'] or w['example_2'])]
+        print(f"    ⏸ {len(dropped)} incomplete row(s) held back (no examples): {', '.join(dropped)}")
+    return complete
 
 
 def fetch_all_from(access_token, id_map, label):
