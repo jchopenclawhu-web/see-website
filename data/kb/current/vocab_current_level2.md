@@ -985,7 +985,7 @@
 - Example 1: This red crayon belongs to me.
 - Translation 1: 這支紅色蠟筆是我的。
 - Example 2: Those colorful books belong in the classroom library, not on the floor.
-- Translation 2: 那些色彩鮮豔的書籍應該放在教室的書角，而不是放在地板上。
+- Translation 2: 那些色彩鮮豔的書籍應該放在教室的書櫃，而不是放在地板上。
 
 ## tight
 - Chinese: 緊的

@@ -1148,7 +1148,7 @@
       "word": "key",
       "chinese": "鑰匙",
       "example_1": "I have the key to my home.",
-      "example_2": "Our car key is on the table",
+      "example_2": "Our car key is on the table.",
       "trans_1": "我有我家鑰匙。",
       "trans_2": "我們的車鑰匙在桌上。"
     },
@@ -3620,7 +3620,7 @@
       "example_1": "This red crayon belongs to me.",
       "example_2": "Those colorful books belong in the classroom library, not on the floor.",
       "trans_1": "這支紅色蠟筆是我的。",
-      "trans_2": "那些色彩鮮豔的書籍應該放在教室的書角，而不是放在地板上。"
+      "trans_2": "那些色彩鮮豔的書籍應該放在教室的書櫃，而不是放在地板上。"
     },
     {
       "date": "261202",
@@ -4573,7 +4573,7 @@
       "date": "261203",
       "word": "attach",
       "chinese": "附",
-      "example_1": "The teller attached the recept to the statement.",
+      "example_1": "The teller attached the receipt to the statement.",
       "example_2": "Please attach a photo to your application.",
       "trans_1": "櫃員將收據附在了帳單上。",
       "trans_2": "請在申請中附上照片。"
@@ -4584,7 +4584,7 @@
       "chinese": "公告",
       "example_1": "Our school made an announcement about the upcoming graduation trip.",
       "example_2": "The announcement of the election results will be available after all the votes had been counted.",
-      "trans_1": "學校發布了關於即將舉行的畢業旅行的公告。",
+      "trans_1": "學校發佈了關於即將舉行的畢業旅行的公告。",
       "trans_2": "選舉結果將在所有選票清點完畢後公佈。"
     },
     {
@@ -4601,9 +4601,9 @@
       "word": "circular",
       "chinese": "圓",
       "example_1": "Apple's new headquarter is circular.",
-      "example_2": "The world is curcular, not flat.",
+      "example_2": "The world is circular, not flat.",
       "trans_1": "蘋果公司的新總部是圓形的。",
-      "trans_2": "世界是圓的，不是平的。"
+      "trans_2": "地球是圓的，不是平的。"
     },
     {
       "date": "261203",
@@ -4612,7 +4612,7 @@
       "example_1": "Rose from BlackPink is planning to release a solo album.",
       "example_2": "The school released the Spring class schedule last week.",
       "trans_1": "BlackPink成員Rose計劃發行個人專輯。",
-      "trans_2": "學校上周公布了春季課程表。"
+      "trans_2": "學校上周公佈了春季課程表。"
     },
     {
       "date": "261203",
@@ -4646,9 +4646,9 @@
       "word": "pause",
       "chinese": "暫停",
       "example_1": "Please pause the movie while I go to the restroom.",
-      "example_2": "The woman spoke almost without pausing for breath",
+      "example_2": "The woman spoke almost without pausing for breath.",
       "trans_1": "請暫停電影，我去趟洗手間。",
-      "trans_2": "女人幾乎一口氣說完，沒有絲毫停頓。"
+      "trans_2": "女人一口氣說完，幾乎沒有停頓。"
     },
     {
       "date": "261203",
@@ -4690,7 +4690,7 @@
       "date": "261203",
       "word": "violent",
       "chinese": "暴力",
-      "example_1": "They don't allow their kids to play violent video games",
+      "example_1": "They don't allow their kids to play violent video games.",
       "example_2": "Students were involved in violent clashes with the police.",
       "trans_1": "他們不允許孩子玩暴力電子遊戲。",
       "trans_2": "學生與警方發生暴力衝突。"
@@ -4699,7 +4699,7 @@
       "date": "261203",
       "word": "be able to",
       "chinese": "能夠",
-      "example_1": "I will be able to drive in a few year.",
+      "example_1": "I will be able to drive in a few years.",
       "example_2": "I was able to catch the last train because I ran the whole way.",
       "trans_1": "幾年後我就能開車了。",
       "trans_2": "我一路跑，所以我趕上了末班車。"
@@ -5866,6 +5866,195 @@
       "example_2": "Earth is the third planet from the sun in our Solar System.",
       "trans_1": "我們太陽系中的行星都繞著太陽運行。",
       "trans_2": "地球是太陽系中距離太陽第三近的行星。"
+    },
+    {
+      "date": "261203",
+      "word": "quality",
+      "chinese": "品質",
+      "example_1": "This tea has a very good quality.",
+      "example_2": "Our new TV has an excellent picture quality.",
+      "trans_1": "這種茶的品質非常好。",
+      "trans_2": "我們的新電視有極好的畫質。"
+    },
+    {
+      "date": "261203",
+      "word": "capable",
+      "chinese": "有能力的",
+      "example_1": "My sister is capable of winning the race.",
+      "example_2": "She is a capable student, so she can learn almost anything.",
+      "trans_1": "我姐姐有能力贏得這場比賽。",
+      "trans_2": "她是有能力的學生，所以她幾乎可以學會任何東西。"
+    },
+    {
+      "date": "261203",
+      "word": "automatically",
+      "chinese": "自動地",
+      "example_1": "The classroom lights turn on automatically at six.",
+      "example_2": "This door closes automatically to keep the warm air inside the room.",
+      "trans_1": "教室的燈會在六點自動打開。",
+      "trans_2": "這扇門會自動關上，讓暖氣留在室內。"
+    },
+    {
+      "date": "261203",
+      "word": "alternative",
+      "chinese": "選擇",
+      "example_1": "If it rains tomorrow, we can take the bus as an alternative.",
+      "example_2": "We need an alternative plan because the park is closed today.",
+      "trans_1": "如果明天下雨，我們可以搭公車作為另一個選擇。",
+      "trans_2": "因為公園今天關閉，我們需要另一個替代方案。"
+    },
+    {
+      "date": "261203",
+      "word": "experiment",
+      "chinese": "實驗",
+      "example_1": "We did a fun science experiment in class today.",
+      "example_2": "The failed experiment taught the students something new.",
+      "trans_1": "我們今天在課堂上做了一個有趣的科學實驗。",
+      "trans_2": "這個失敗的實驗讓學生學到了新的東西。"
+    },
+    {
+      "date": "261203",
+      "word": "classical",
+      "chinese": "古典",
+      "example_1": "My mom likes classical music while she is cooking.",
+      "example_2": "The concert mixed classical music with modern pop songs.",
+      "trans_1": "我媽媽煮飯時喜歡聽古典音樂。",
+      "trans_2": "這場音樂會把古典音樂和現代流行歌曲混合在一起。"
+    },
+    {
+      "date": "261203",
+      "word": "improve",
+      "chinese": "提升",
+      "example_1": "Reading every day can improve your English.",
+      "example_2": "She practices the piano to improve her skills for the school show.",
+      "trans_1": "每天閱讀可以提升你的英文程度。",
+      "trans_2": "她練習鋼琴，為的是提升在校園演出中的技巧。"
+    },
+    {
+      "date": "261203",
+      "word": "broadcast",
+      "chinese": "pod送",
+      "example_1": "The school will broadcast the concert on Friday.",
+      "example_2": "They broadcast the news from the school studio every morning.",
+      "trans_1": "學校將在星期五轉播音樂會。",
+      "trans_2": "他們每天早上從學校播音室播送新聞。"
+    },
+    {
+      "date": "261203",
+      "word": "network",
+      "chinese": "網路",
+      "example_1": "The Wi-Fi network at school is slow today.",
+      "example_2": "A computer network lets many computers share the same information.",
+      "trans_1": "學校的無線網路今天很慢。",
+      "trans_2": "電腦網路讓許多電腦可以共用相同的資訊。"
+    },
+    {
+      "date": "261203",
+      "word": "miserable",
+      "chinese": "悲慘的",
+      "example_1": "The weather was miserable, so we stayed inside all day.",
+      "example_2": "He looked miserable after his team lost the game.",
+      "trans_1": "天氣很糟糕，所以我們整天待在家裡。",
+      "trans_2": "他的隊伍輸掉比賽後，他看起來很沮喪。"
+    },
+    {
+      "date": "261203",
+      "word": "participate",
+      "chinese": "參加",
+      "example_1": "All the students participated in the sports day.",
+      "example_2": "Children can participate in the art class if they sign up first.",
+      "trans_1": "所有學生都參加了運動會。",
+      "trans_2": "孩子們如果先報名，就可以參加美術班。"
+    },
+    {
+      "date": "261203",
+      "word": "portion",
+      "chinese": "部分",
+      "example_1": "I ate a small portion of rice for lunch.",
+      "example_2": "A large portion of the money was spent on books.",
+      "trans_1": "我午餐吃了一小部分飯。",
+      "trans_2": "很大一部分的錢花在書上。"
+    },
+    {
+      "date": "261203",
+      "word": "prediction",
+      "chinese": "預言",
+      "example_1": "My teacher's prediction about the test was correct.",
+      "example_2": "Nobody knows the future, so any prediction may be wrong.",
+      "trans_1": "老師對考試的預測是正確的。",
+      "trans_2": "沒有人知道未來，所以任何預言都可能是錯的。"
+    },
+    {
+      "date": "261203",
+      "word": "adequate",
+      "chinese": "足夠的",
+      "example_1": "We have adequate time to finish the test.",
+      "example_2": "The room was small, but it was adequate for our whole class.",
+      "trans_1": "我們有足夠的時間完成考試。",
+      "trans_2": "房間很小，但對我們整個班級來說是足夠的。"
+    },
+    {
+      "date": "261203",
+      "word": "impressive",
+      "chinese": "感人的",
+      "example_1": "Her singing on the stage was really impressive.",
+      "example_2": "The students gave an impressive performance at the school festival.",
+      "trans_1": "她在舞台上的歌聲真的令人印象深刻。",
+      "trans_2": "學生們在學校祭的表演非常令人印象深刻。"
+    },
+    {
+      "date": "261203",
+      "word": "potential",
+      "chinese": "潛在的",
+      "example_1": "He has the potential to become a great doctor.",
+      "example_2": "The doctor told me about the potential risks of the medicine.",
+      "trans_1": "他有成為優秀醫生的潛力。",
+      "trans_2": "醫生告訴我這種藥物潛在的風險。"
+    },
+    {
+      "date": "261203",
+      "word": "mishap",
+      "chinese": "意外",
+      "example_1": "The cake fell on the floor, but it was only a small mishap.",
+      "example_2": "The trip began with a mishap when the bus broke down.",
+      "trans_1": "蛋糕掉到地上，但那只是個小意外。",
+      "trans_2": "這趟旅程一開始就出狀況，公車拋錨了。"
+    },
+    {
+      "date": "261203",
+      "word": "define",
+      "chinese": "定義",
+      "example_1": "It is hard to define happiness.",
+      "example_2": "The dictionary defines each new word in simple English.",
+      "trans_1": "很難為幸福下定義。",
+      "trans_2": "這本字典用簡單的英文解釋每個新字。"
+    },
+    {
+      "date": "261203",
+      "word": "flexible",
+      "chinese": "靈活的",
+      "example_1": "My school time is flexible, so I can study at night.",
+      "example_2": "Rubber is flexible, so it can stretch a long way without breaking.",
+      "trans_1": "我的上學時間很彈性，所以我可以晚上讀書。",
+      "trans_2": "橡膠很有彈性，所以可以拉很長而不會斷掉。"
+    },
+    {
+      "date": "261203",
+      "word": "incoherent",
+      "chinese": "語無倫次",
+      "example_1": "He was so sleepy that his answer was incoherent.",
+      "example_2": "When she was very tired, her writing became incoherent and hard to read.",
+      "trans_1": "他太睏了，所以回答得語無倫次。",
+      "trans_2": "當她非常疲倦時，她的寫作變得語無倫次，難以閱讀。"
+    },
+    {
+      "date": "261203",
+      "word": "state of the art",
+      "chinese": "最先進的",
+      "example_1": "The new phone has a state of the art camera.",
+      "example_2": "The hospital uses state of the art machines to help sick people.",
+      "trans_1": "新手機有最先進的相機。",
+      "trans_2": "醫院使用最先進的機器來幫助病人。"
     }
   ],
   "current_label": "2026 Fall"

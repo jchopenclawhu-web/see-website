@@ -893,7 +893,7 @@
 - Chinese: 鑰匙
 - Example 1: I have the key to my home.
 - Translation 1: 我有我家鑰匙。
-- Example 2: Our car key is on the table
+- Example 2: Our car key is on the table.
 - Translation 2: 我們的車鑰匙在桌上。
 
 ## naughty

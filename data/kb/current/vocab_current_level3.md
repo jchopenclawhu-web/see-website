@@ -709,7 +709,7 @@
 
 ## attach
 - Chinese: 附
-- Example 1: The teller attached the recept to the statement.
+- Example 1: The teller attached the receipt to the statement.
 - Translation 1: 櫃員將收據附在了帳單上。
 - Example 2: Please attach a photo to your application.
 - Translation 2: 請在申請中附上照片。
@@ -717,7 +717,7 @@
 ## announcement
 - Chinese: 公告
 - Example 1: Our school made an announcement about the upcoming graduation trip.
-- Translation 1: 學校發布了關於即將舉行的畢業旅行的公告。
+- Translation 1: 學校發佈了關於即將舉行的畢業旅行的公告。
 - Example 2: The announcement of the election results will be available after all the votes had been counted.
 - Translation 2: 選舉結果將在所有選票清點完畢後公佈。
 
@@ -732,15 +732,15 @@
 - Chinese: 圓
 - Example 1: Apple's new headquarter is circular.
 - Translation 1: 蘋果公司的新總部是圓形的。
-- Example 2: The world is curcular, not flat.
-- Translation 2: 世界是圓的，不是平的。
+- Example 2: The world is circular, not flat.
+- Translation 2: 地球是圓的，不是平的。
 
 ## release
 - Chinese: 發布
 - Example 1: Rose from BlackPink is planning to release a solo album.
 - Translation 1: BlackPink成員Rose計劃發行個人專輯。
 - Example 2: The school released the Spring class schedule last week.
-- Translation 2: 學校上周公布了春季課程表。
+- Translation 2: 學校上周公佈了春季課程表。
 
 ## guarantee
 - Chinese: 保證
@@ -767,8 +767,8 @@
 - Chinese: 暫停
 - Example 1: Please pause the movie while I go to the restroom.
 - Translation 1: 請暫停電影，我去趟洗手間。
-- Example 2: The woman spoke almost without pausing for breath
-- Translation 2: 女人幾乎一口氣說完，沒有絲毫停頓。
+- Example 2: The woman spoke almost without pausing for breath.
+- Translation 2: 女人一口氣說完，幾乎沒有停頓。
 
 ## straight
 - Chinese: 直的
@@ -800,14 +800,14 @@
 
 ## violent
 - Chinese: 暴力
-- Example 1: They don't allow their kids to play violent video games
+- Example 1: They don't allow their kids to play violent video games.
 - Translation 1: 他們不允許孩子玩暴力電子遊戲。
 - Example 2: Students were involved in violent clashes with the police.
 - Translation 2: 學生與警方發生暴力衝突。
 
 ## be able to
 - Chinese: 能夠
-- Example 1: I will be able to drive in a few year.
+- Example 1: I will be able to drive in a few years.
 - Translation 1: 幾年後我就能開車了。
 - Example 2: I was able to catch the last train because I ran the whole way.
 - Translation 2: 我一路跑，所以我趕上了末班車。

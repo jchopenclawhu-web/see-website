@@ -903,3 +903,150 @@
 - Example 2: Earth is the third planet from the sun in our Solar System.
 - Translation 2: 地球是太陽系中距離太陽第三近的行星。
 
+## quality
+- Chinese: 品質
+- Example 1: This tea has a very good quality.
+- Translation 1: 這種茶的品質非常好。
+- Example 2: Our new TV has an excellent picture quality.
+- Translation 2: 我們的新電視有極好的畫質。
+
+## capable
+- Chinese: 有能力的
+- Example 1: My sister is capable of winning the race.
+- Translation 1: 我姐姐有能力贏得這場比賽。
+- Example 2: She is a capable student, so she can learn almost anything.
+- Translation 2: 她是有能力的學生，所以她幾乎可以學會任何東西。
+
+## automatically
+- Chinese: 自動地
+- Example 1: The classroom lights turn on automatically at six.
+- Translation 1: 教室的燈會在六點自動打開。
+- Example 2: This door closes automatically to keep the warm air inside the room.
+- Translation 2: 這扇門會自動關上，讓暖氣留在室內。
+
+## alternative
+- Chinese: 選擇
+- Example 1: If it rains tomorrow, we can take the bus as an alternative.
+- Translation 1: 如果明天下雨，我們可以搭公車作為另一個選擇。
+- Example 2: We need an alternative plan because the park is closed today.
+- Translation 2: 因為公園今天關閉，我們需要另一個替代方案。
+
+## experiment
+- Chinese: 實驗
+- Example 1: We did a fun science experiment in class today.
+- Translation 1: 我們今天在課堂上做了一個有趣的科學實驗。
+- Example 2: The failed experiment taught the students something new.
+- Translation 2: 這個失敗的實驗讓學生學到了新的東西。
+
+## classical
+- Chinese: 古典
+- Example 1: My mom likes classical music while she is cooking.
+- Translation 1: 我媽媽煮飯時喜歡聽古典音樂。
+- Example 2: The concert mixed classical music with modern pop songs.
+- Translation 2: 這場音樂會把古典音樂和現代流行歌曲混合在一起。
+
+## improve
+- Chinese: 提升
+- Example 1: Reading every day can improve your English.
+- Translation 1: 每天閱讀可以提升你的英文程度。
+- Example 2: She practices the piano to improve her skills for the school show.
+- Translation 2: 她練習鋼琴，為的是提升在校園演出中的技巧。
+
+## broadcast
+- Chinese: pod送
+- Example 1: The school will broadcast the concert on Friday.
+- Translation 1: 學校將在星期五轉播音樂會。
+- Example 2: They broadcast the news from the school studio every morning.
+- Translation 2: 他們每天早上從學校播音室播送新聞。
+
+## network
+- Chinese: 網路
+- Example 1: The Wi-Fi network at school is slow today.
+- Translation 1: 學校的無線網路今天很慢。
+- Example 2: A computer network lets many computers share the same information.
+- Translation 2: 電腦網路讓許多電腦可以共用相同的資訊。
+
+## miserable
+- Chinese: 悲慘的
+- Example 1: The weather was miserable, so we stayed inside all day.
+- Translation 1: 天氣很糟糕，所以我們整天待在家裡。
+- Example 2: He looked miserable after his team lost the game.
+- Translation 2: 他的隊伍輸掉比賽後，他看起來很沮喪。
+
+## participate
+- Chinese: 參加
+- Example 1: All the students participated in the sports day.
+- Translation 1: 所有學生都參加了運動會。
+- Example 2: Children can participate in the art class if they sign up first.
+- Translation 2: 孩子們如果先報名，就可以參加美術班。
+
+## portion
+- Chinese: 部分
+- Example 1: I ate a small portion of rice for lunch.
+- Translation 1: 我午餐吃了一小部分飯。
+- Example 2: A large portion of the money was spent on books.
+- Translation 2: 很大一部分的錢花在書上。
+
+## prediction
+- Chinese: 預言
+- Example 1: My teacher's prediction about the test was correct.
+- Translation 1: 老師對考試的預測是正確的。
+- Example 2: Nobody knows the future, so any prediction may be wrong.
+- Translation 2: 沒有人知道未來，所以任何預言都可能是錯的。
+
+## adequate
+- Chinese: 足夠的
+- Example 1: We have adequate time to finish the test.
+- Translation 1: 我們有足夠的時間完成考試。
+- Example 2: The room was small, but it was adequate for our whole class.
+- Translation 2: 房間很小，但對我們整個班級來說是足夠的。
+
+## impressive
+- Chinese: 感人的
+- Example 1: Her singing on the stage was really impressive.
+- Translation 1: 她在舞台上的歌聲真的令人印象深刻。
+- Example 2: The students gave an impressive performance at the school festival.
+- Translation 2: 學生們在學校祭的表演非常令人印象深刻。
+
+## potential
+- Chinese: 潛在的
+- Example 1: He has the potential to become a great doctor.
+- Translation 1: 他有成為優秀醫生的潛力。
+- Example 2: The doctor told me about the potential risks of the medicine.
+- Translation 2: 醫生告訴我這種藥物潛在的風險。
+
+## mishap
+- Chinese: 意外
+- Example 1: The cake fell on the floor, but it was only a small mishap.
+- Translation 1: 蛋糕掉到地上，但那只是個小意外。
+- Example 2: The trip began with a mishap when the bus broke down.
+- Translation 2: 這趟旅程一開始就出狀況，公車拋錨了。
+
+## define
+- Chinese: 定義
+- Example 1: It is hard to define happiness.
+- Translation 1: 很難為幸福下定義。
+- Example 2: The dictionary defines each new word in simple English.
+- Translation 2: 這本字典用簡單的英文解釋每個新字。
+
+## flexible
+- Chinese: 靈活的
+- Example 1: My school time is flexible, so I can study at night.
+- Translation 1: 我的上學時間很彈性，所以我可以晚上讀書。
+- Example 2: Rubber is flexible, so it can stretch a long way without breaking.
+- Translation 2: 橡膠很有彈性，所以可以拉很長而不會斷掉。
+
+## incoherent
+- Chinese: 語無倫次
+- Example 1: He was so sleepy that his answer was incoherent.
+- Translation 1: 他太睏了，所以回答得語無倫次。
+- Example 2: When she was very tired, her writing became incoherent and hard to read.
+- Translation 2: 當她非常疲倦時，她的寫作變得語無倫次，難以閱讀。
+
+## state of the art
+- Chinese: 最先進的
+- Example 1: The new phone has a state of the art camera.
+- Translation 1: 新手機有最先進的相機。
+- Example 2: The hospital uses state of the art machines to help sick people.
+- Translation 2: 醫院使用最先進的機器來幫助病人。
+
