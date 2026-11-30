@@ -889,3 +889,73 @@
 - Example 2: There are 10 eggs in the box.
 - Translation 2: 盒子裡有10顆雞蛋。
 
+## key
+- Chinese: 鑰匙
+- Example 1: I have the key to my home.
+- Translation 1: 我有我家鑰匙。
+- Example 2: Our car key is on the table
+- Translation 2: 我們的車鑰匙在桌上。
+
+## naughty
+- Chinese: 淘氣
+- Example 1: That boy is the naughty kid in our class.
+- Translation 1: 那個男孩是我們班上的調皮小孩。
+- Example 2: Naughty kids don't get gifts.
+- Translation 2: 淘氣的孩子得不到禮物。
+
+## rock
+- Chinese: 岩石
+- Example 1: There is a small rock in my shoe.
+- Translation 1: 我的鞋子裡有一顆小石子。
+- Example 2: I can skip rocks across the water.
+- Translation 2: 我可以把石頭打水漂。
+
+## sock
+- Chinese: 襪
+- Example 1: My socks are black.
+- Translation 1: 我的襪子是黑色的。
+- Example 2: Black socks don't get dirty.
+- Translation 2: 黑色襪子不容易髒。
+
+## clock
+- Chinese: 鐘
+- Example 1: I can see the clock on the wall.
+- Translation 1: 我能看到牆上的鐘。
+- Example 2: The clock says it's 11:00 am.
+- Translation 2: 時鐘顯示現在是上午11點。
+
+## lock
+- Chinese: 鎖
+- Example 1: I lock the windows.
+- Translation 1: 我把窗戶鎖上了。
+- Example 2: I can open the lock with this key.
+- Translation 2: 我可以用這把鑰匙打開鎖。
+
+## hungry
+- Chinese: 餓
+- Example 1: I am hungry at 11:00 am.
+- Translation 1: 上午11點，我餓了。
+- Example 2: My cat is meowing because she is hungry.
+- Translation 2: 我的貓咪喵喵叫是因為它餓了。
+
+## tired
+- Chinese: 累
+- Example 1: I am tired after P.E.
+- Translation 1: 體育課後我很累。
+- Example 2: After a long run, I am tired.
+- Translation 2: 長跑之後，我累了。
+
+## again
+- Chinese: 再次
+- Example 1: I love to have ice cream again.
+- Translation 1: 我好想再吃一次冰淇淋。
+- Example 2: I watch that movie again.
+- Translation 2: 我又看了一遍那部電影。
+
+## nice
+- Chinese: 好的
+- Example 1: Our new car is nice.
+- Translation 1: 我們的新車很棒。
+- Example 2: Be nice to your friends.
+- Translation 2: 善待你的朋友。
+

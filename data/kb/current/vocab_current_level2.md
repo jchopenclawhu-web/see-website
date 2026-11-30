@@ -866,7 +866,7 @@
 - Example 1: I will consider a new book to read.
 - Translation 1: 我會考慮讀一本新書。
 - Example 2: Considering it is getting cold, I brought extra clothes for the trip.
-- Translation 2: 考慮到天氣轉冷，我為這次旅行帶了額外的衣服。
+- Translation 2: 考慮到天氣轉冷，我這次旅行帶了額外的衣服。
 
 ## insist
 - Chinese: 堅持
@@ -937,4 +937,81 @@
 - Translation 1: 我們在公園裡輪流盪鞦韆。
 - Example 2: My sister and I take turns doing the dishes at home.
 - Translation 2: 我和姐姐輪流在家洗碗。
+
+## legend
+- Chinese: 傳說
+- Example 1: The legend says a dragon lives in the mountain.
+- Translation 1: 傳說山裡住著一條龍。
+- Example 2: My grandmother told us an old legend about a brave hero who saved the village.
+- Translation 2: 我奶奶給我們講了一個古老的傳說，講述的是一位勇敢的英雄拯救了村莊。
+
+## risk
+- Chinese: 風險
+- Example 1: It is a risk to run across the street.
+- Translation 1: 橫越馬路是有風險的。
+- Example 2: There is a risk of getting hurt if you climb the tall tree without help.
+- Translation 2: 如果沒有人幫助，爬高樹有受傷的風險。
+
+## purpose
+- Chinese: 目的
+- Example 1: The purpose of a map is to help us find places.
+- Translation 1: 地圖的目的是幫助我們找到地方。
+- Example 2: The purpose of wearing a helmet is to keep your head safe while riding a bike.
+- Translation 2: 戴安全帽的目的是在騎自行車時保護頭部安全。
+
+## eclipse
+- Chinese: 蝕
+- Example 1: We watched the eclipse of the sun.
+- Translation 1: 我們觀看了日食。
+- Example 2: During the eclipse, the moon slowly covered part of the bright sun.
+- Translation 2: 日食期間，月亮慢慢遮住了部分明亮的太陽。
+
+## locate
+- Chinese: 定位
+- Example 1: I can locate my school on the map.
+- Translation 1: 我可以在地圖上找到我的學校。
+- Example 2: We used a map to locate the library near our neighborhood.
+- Translation 2: 我們利用地圖找到了離家最近的圖書館。
+
+## myth
+- Chinese: 神話
+- Example 1: The myth tells how the moon got its light.
+- Translation 1: 這個神話講述了月亮是如何發光的。
+- Example 2: The ancient myth explains why the moon changes shape in the night sky.
+- Translation 2: 這個古老的神話解釋了為什麼月亮在夜空中會改變形狀。
+
+## belong
+- Chinese: 屬於
+- Example 1: This red crayon belongs to me.
+- Translation 1: 這支紅色蠟筆是我的。
+- Example 2: Those colorful books belong in the classroom library, not on the floor.
+- Translation 2: 那些色彩鮮豔的書籍應該放在教室的書角，而不是放在地板上。
+
+## tight
+- Chinese: 緊的
+- Example 1: My shoes are too tight.
+- Translation 1: 我的鞋子太緊了。
+- Example 2: After wearing my winter coat all day, my sleeves felt tight around my wrists.
+- Translation 2: 穿了一整天的冬衣後，袖子勒得手腕很緊。
+
+## typical
+- Chinese: 典型的
+- Example 1: It is typical for us to eat lunch at noon.
+- Translation 1: 我們通常在中午吃午餐。
+- Example 2: It is typical for students to bring their homework to school every morning.
+- Translation 2: 學生每天早上把作業帶到學校是很常見的。
+
+## apartment
+- Chinese: 公寓
+- Example 1: My friend lives in an apartment.
+- Translation 1: 我的朋友住在公寓裡。
+- Example 2: My cousin lives in a small apartment on the third floor of a tall building.
+- Translation 2: 我表哥住在一棟高樓三樓的一間小公寓裡。
+
+## around the corner
+- Chinese: 既將來臨
+- Example 1: It's December now, the new year is just around the corner.
+- Translation 1: 現在已經是十二月了，新年即將到來。
+- Example 2: After the final exam, graduation is just around the corner.
+- Translation 2: 期末考結束後，畢業典禮就近在眼前了。
 

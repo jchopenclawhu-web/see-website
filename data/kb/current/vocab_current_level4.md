@@ -803,7 +803,7 @@
 - Example 1: It is unkind to insult someone when they make a mistake.
 - Translation 1: 當別人犯錯時，出言侮辱是不友善的。
 - Example 2: It is not nice to insult others when they make a mistake.
-- Translation 2: 別人犯錯時，不該出言侮辱。
+- Translation 2: 當別人犯錯時，侮辱他們是不禮貌的。
 
 ## dwarf
 - Chinese: 矮人
@@ -880,7 +880,7 @@
 - Example 1: We saw the small snake slither into the garden bushes.
 - Translation 1: 我們看到那條小蛇溜進了花園的灌木叢裡。
 - Example 2: We watched the garden snake slither quietly through the green grass.
-- Translation 2: 我們看著花園蛇悄無聲息地在綠草叢中滑行。
+- Translation 2: 我們看著花園裡的蛇悄無聲息地在綠草叢中滑行。
 
 ## gibber
 - Chinese: 胡言亂語

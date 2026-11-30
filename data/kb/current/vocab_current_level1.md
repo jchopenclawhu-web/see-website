@@ -714,3 +714,157 @@
 - Example 2: How much is that toy?
 - Translation 2: 這個玩具多少錢？
 
+## insecure
+- Chinese: 不安全
+- Example 1: She is insecure about her clothes.
+- Translation 1: 她對自己的穿著沒有自信。
+- Example 2: I felt insecure on my first day of school.
+- Translation 2: 開學第一天，我感到很沒有安全感。
+
+## astronaut
+- Chinese: 太空人
+- Example 1: The astronaut wears a space suit.
+- Translation 1: 太空人穿著太空衣。
+- Example 2: I want to be an astronaut when I grow up.
+- Translation 2: 我長大後想當太空人。
+
+## delicious
+- Chinese: 可口的
+- Example 1: The cake is delicious.
+- Translation 1: 蛋糕很好吃。
+- Example 2: My mom's cooking is delicious.
+- Translation 2: 我媽媽做的飯菜很好吃。
+
+## spoon
+- Chinese: 湯匙
+- Example 1: I need a spoon to eat my lunch.
+- Translation 1: 我需要一把湯匙來吃午餐。
+- Example 2: I use a spoon to eat soup.
+- Translation 2: 我用湯匙喝湯。
+
+## born
+- Chinese: 出生
+- Example 1: I was born in the summer.
+- Translation 1: 我出生在夏天。
+- Example 2: My baby brother was born last year.
+- Translation 2: 我的弟弟是去年出生的。
+
+## month
+- Chinese: 月
+- Example 1: May is my favorite month.
+- Translation 1: 五月是我最喜歡的月份。
+- Example 2: There are 12 months in a year.
+- Translation 2: 一年有12個月。
+
+## feed
+- Chinese: 餵食
+- Example 1: I feed my dog every day.
+- Translation 1: 我每天都餵我的狗。
+- Example 2: I love to feed animals at petting zoo.
+- Translation 2: 我喜歡在寵物動物園餵動物。
+
+## describe
+- Chinese: 描述
+- Example 1: I can describe my favorite toy.
+- Translation 1: 我可以描述一下我最喜歡的玩具。
+- Example 2: Describe your family.
+- Translation 2: 請描述一下你的家庭。
+
+## hundred
+- Chinese: 百
+- Example 1: There are one hundred crayons in the box.
+- Translation 1: 盒子裡有一百支蠟筆。
+- Example 2: I got one hundred on my English test.
+- Translation 2: 我英文考試得了100分。
+
+## thousand
+- Chinese: 千
+- Example 1: This thick book has a thousand pages.
+- Translation 1: 這本厚厚的書有上千頁。
+- Example 2: A thousand is a very big number.
+- Translation 2: 一千是一個非常大的數字。
+
+## less than
+- Chinese: 少於
+- Example 1: Four is less than five.
+- Translation 1: 四比五小。
+- Example 2: The number of people here is less than 50.
+- Translation 2: 這裡人數不到50人。
+
+## laugh
+- Chinese: 笑
+- Example 1: The joke made me laugh.
+- Translation 1: 這個笑話逗笑了我。
+- Example 2: I laugh when I watch funny cartoons.
+- Translation 2: 我看搞笑卡通的時候會笑。
+
+## between
+- Chinese: 之間
+- Example 1: The ball is between two chairs.
+- Translation 1: 球在兩張椅子之間。
+- Example 2: I sit between two trees.
+- Translation 2: 我坐在兩棵樹之間。
+
+## loud
+- Chinese: 大聲
+- Example 1: The dog made a loud bark.
+- Translation 1: 狗發出了一聲響亮的吠叫。
+- Example 2: I don't like loud music.
+- Translation 2: 我不喜歡吵鬧的音樂。
+
+## instead
+- Chinese: 取代
+- Example 1: I ate an apple instead of candy.
+- Translation 1: 我吃了一個蘋果而不是糖果。
+- Example 2: Due to the rain, we went to a movie instead.
+- Translation 2: 因為下雨，我們改去看電影了。
+
+## museum
+- Chinese: 博物館
+- Example 1: We saw dinosaurs at the museum.
+- Translation 1: 我們在博物館看到了恐龍。
+- Example 2: I don't like to go to museums.
+- Translation 2: 我不喜歡去博物館。
+
+## correct
+- Chinese: 正確, 訂正
+- Example 1: Your answer is correct.
+- Translation 1: 你的答案正確。
+- Example 2: I need to correct my mistakes.
+- Translation 2: 我需要改正我的錯誤。
+
+## speak
+- Chinese: 說話
+- Example 1: Please speak in a quiet voice.
+- Translation 1: 請輕聲細語。
+- Example 2: The teacher tells us to speak our minds.
+- Translation 2: 老師告訴我們要暢所欲言。
+
+## sibling
+- Chinese: 兄弟姊妹
+- Example 1: My sibling is my little brother.
+- Translation 1: 我的兄弟姊妹是我的弟弟。
+- Example 2: My dad has many siblings.
+- Translation 2: 我爸爸有很多兄弟姊妹。
+
+## understand
+- Chinese: 理解
+- Example 1: I understand the story.
+- Translation 1: 我明白這個故事。
+- Example 2: This math problem is hard to understand.
+- Translation 2: 這道數學題很難理解。
+
+## guess
+- Chinese: 猜測
+- Example 1: I guess there are ten apples in the basket.
+- Translation 1: 我猜籃子裡有十個蘋果。
+- Example 2: He can guess your age.
+- Translation 2: 他能猜出你的年齡。
+
+## happy holidays
+- Chinese: 節日快樂
+- Example 1: Happy holidays to you and your family!
+- Translation 1: 祝您和您的家人節日快樂！
+- Example 2: We wish you happy holidays.
+- Translation 2: 祝您節日快樂。
+

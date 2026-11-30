@@ -691,7 +691,7 @@
 - Example 1: We need to review our spelling words before the quiz tomorrow.
 - Translation 1: 明天有小測驗，我們需要複習一下拼字單字。
 - Example 2: We should review our vocabulary words before tomorrow's test.
-- Translation 2: 我們應該在明天的考試前複習一下詞彙。
+- Translation 2: 我們應該在明天考試前複習一下詞彙。
 
 ## department store
 - Chinese: 百貨公司
@@ -699,4 +699,116 @@
 - Translation 1: 我們在百貨公司買了新鞋和衣服。
 - Example 2: My family went to the department store to buy new shoes.
 - Translation 2: 我家去百貨公司買新鞋。
+
+## decade
+- Chinese: 十年
+- Example 1: There are 10 decades in century.
+- Translation 1: 一個世紀有十個十年。
+- Example 2: AI has become popular this decade.
+- Translation 2: 人工智慧在本世紀已經變得非常流行。
+
+## attach
+- Chinese: 附
+- Example 1: The teller attached the recept to the statement.
+- Translation 1: 櫃員將收據附在了帳單上。
+- Example 2: Please attach a photo to your application.
+- Translation 2: 請在申請中附上照片。
+
+## announcement
+- Chinese: 公告
+- Example 1: Our school made an announcement about the upcoming graduation trip.
+- Translation 1: 學校發布了關於即將舉行的畢業旅行的公告。
+- Example 2: The announcement of the election results will be available after all the votes had been counted.
+- Translation 2: 選舉結果將在所有選票清點完畢後公佈。
+
+## order
+- Chinese: 命令
+- Example 1: I ordered dinner for my family at the new restaurant.
+- Translation 1: 我在新開的餐廳為家人點了晚餐。
+- Example 2: ‘Sit down and be quiet,’ the teacher ordered.
+- Translation 2: 「坐下，保持安靜。」老師命令道。
+
+## circular
+- Chinese: 圓
+- Example 1: Apple's new headquarter is circular.
+- Translation 1: 蘋果公司的新總部是圓形的。
+- Example 2: The world is curcular, not flat.
+- Translation 2: 世界是圓的，不是平的。
+
+## release
+- Chinese: 發布
+- Example 1: Rose from BlackPink is planning to release a solo album.
+- Translation 1: BlackPink成員Rose計劃發行個人專輯。
+- Example 2: The school released the Spring class schedule last week.
+- Translation 2: 學校上周公布了春季課程表。
+
+## guarantee
+- Chinese: 保證
+- Example 1: The company guarantees their product to work for 2 years.
+- Translation 1: 該公司保證其產品有效期為兩年。
+- Example 2: Try that dish, I guarantee you will like it.
+- Translation 2: 試試這道菜，我保證你會喜歡。
+
+## hesitate
+- Chinese: 猶豫
+- Example 1: I didn't hesitate for a moment about taking the job.
+- Translation 1: 我毫不猶豫地接受了這份工作。
+- Example 2: When she hesitated over her order, the waiter gave her an impatient look.
+- Translation 2: 當她猶豫不決該點什麼菜時，服務生不耐煩地看了她一眼。
+
+## include
+- Chinese: 包括
+- Example 1: This combo order includes a burger, fries, and a drink.
+- Translation 1: 這份套餐包括一個漢堡、一份薯條和一杯飲料。
+- Example 2: You should include some examples in your essay.
+- Translation 2: 你的文章中應該包含一些例子。
+
+## pause
+- Chinese: 暫停
+- Example 1: Please pause the movie while I go to the restroom.
+- Translation 1: 請暫停電影，我去趟洗手間。
+- Example 2: The woman spoke almost without pausing for breath
+- Translation 2: 女人幾乎一口氣說完，沒有絲毫停頓。
+
+## straight
+- Chinese: 直的
+- Example 1: He was too tired to walk straight.
+- Translation 1: 他太累了，走不動路了。
+- Example 2: Please go straight home after school.
+- Translation 2: 放學後請直接回家。
+
+## oxygen
+- Chinese: 氧
+- Example 1: We all need oxygen to live.
+- Translation 1: 我們都需要氧氣才能生存。
+- Example 2: The teacher explained how oxygen is produced in science class.
+- Translation 2: 在科學課上，老師講解了氧氣的產生過程。
+
+## carbon dioxide
+- Chinese: 二氧化碳
+- Example 1: Trees absorb carbon dioxide and produce oxygen.
+- Translation 1: 樹木吸收二氧化碳並產生氧氣。
+- Example 2: Too much carbon dioxide in the air is dangerous.
+- Translation 2: 空氣中二氧化碳含量過高是有害的。
+
+## ideal
+- Chinese: 理想的
+- Example 1: This park is ideal for children.
+- Translation 1: 這個公園非常適合兒童。
+- Example 2: The trip to Paris will be an ideal opportunity to practise my French.
+- Translation 2: 這次巴黎之行將是練習法語的絕佳機會。
+
+## violent
+- Chinese: 暴力
+- Example 1: They don't allow their kids to play violent video games
+- Translation 1: 他們不允許孩子玩暴力電子遊戲。
+- Example 2: Students were involved in violent clashes with the police.
+- Translation 2: 學生與警方發生暴力衝突。
+
+## be able to
+- Chinese: 能夠
+- Example 1: I will be able to drive in a few year.
+- Translation 1: 幾年後我就能開車了。
+- Example 2: I was able to catch the last train because I ran the whole way.
+- Translation 2: 我一路跑，所以我趕上了末班車。
 
