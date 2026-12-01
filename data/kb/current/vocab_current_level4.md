@@ -953,7 +953,7 @@
 - Translation 2: 她練習鋼琴，為的是提升在校園演出中的技巧。
 
 ## broadcast
-- Chinese: pod送
+- Chinese: 播送
 - Example 1: The school will broadcast the concert on Friday.
 - Translation 1: 學校將在星期五轉播音樂會。
 - Example 2: They broadcast the news from the school studio every morning.
