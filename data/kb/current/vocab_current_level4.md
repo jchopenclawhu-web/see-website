@@ -1002,7 +1002,7 @@
 - Translation 2: 房間很小，但對我們整個班級來說是足夠的。
 
 ## impressive
-- Chinese: 感人的
+- Chinese: 令人印象深刻
 - Example 1: Her singing on the stage was really impressive.
 - Translation 1: 她在舞台上的歌聲真的令人印象深刻。
 - Example 2: The students gave an impressive performance at the school festival.
