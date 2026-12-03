@@ -151,6 +151,10 @@ function speak(text) {
       currentAudio.onended = () => URL.revokeObjectURL(url);
     })
     .catch(() => {
+      // A failed /tts is usually the provider, not this turn: stop asking for
+      // that tutor's clone so later replies don't each pay a failed round-trip
+      // before falling back. The device voice takes over for the session.
+      delete serverVoices[who.value];
       if ('speechSynthesis' in window) {
         const u = new SpeechSynthesisUtterance(text);
         u.lang = 'en-US'; speechSynthesis.cancel(); speechSynthesis.speak(u);
