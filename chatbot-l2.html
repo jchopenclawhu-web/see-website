@@ -357,6 +357,8 @@
                 <option value="champ">💪 Champ (教练型)</option>
                 <option value="sakura">🌸 Sakura (温柔型)</option>
                 <option value="bot3000">🤖 Bot-3000 (机器人型)</option>
+                <option value="sandy">👩‍🏫 Sandy 老師 (真人聲音)</option>
+                <option value="chun">👨‍💻 Chun (真人聲音)</option>
             </select>
         </div>
         <div class="setting-group">
@@ -419,7 +421,50 @@
             champ:   { name: 'Champ 💪',   greeting: "💪 Hey champion! Coach Champ here! Let's train our English muscles!" },
             sakura:  { name: 'Sakura 🌸', greeting: "🌸 Hi sweetie! I'm Sakura. Let's learn English in a gentle, peaceful way." },
             bot3000: { name: 'Bot-3000 🤖', greeting: "🤖 GREETINGS STUDENT. I am Bot-3000. My circuits are ready to teach you ENGLISH." },
+            sandy:   { name: 'Sandy 👩‍🏫', greeting: "Hi there! 😊 I'm Ms. Sandy. Let's practice English together!" },
+            chun:    { name: 'Chun 👨‍💻',  greeting: "Hey! 👋 I'm Chun. Let's learn some English, fun style!" },
         };
+
+        // Tutors whose voice is a real cloned voice served by the API. A clone
+        // cannot come from the browser's speech engine — the audio has to be
+        // rendered by the server — so those replies are played as fetched MP3s
+        // instead of being read aloud locally.
+        let serverVoices = {};
+        let currentAudio = null;
+
+        async function loadServerVoices() {
+            try {
+                const r = await fetch(`${API_URL}/tts/voices`);
+                if (!r.ok) return;
+                const data = await r.json();
+                if (data.configured && data.voices) serverVoices = data.voices;
+            } catch (e) {
+                // No server voices — every reply stays text-only.
+            }
+        }
+
+        function speakReply(text, onDone) {
+            if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+            if (!serverVoices[currentPersonality]) { if (onDone) onDone(); return; }
+
+            fetch(`${API_URL}/tts`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ text: text, tutor: currentPersonality }),
+            })
+                .then(r => { if (!r.ok) throw new Error(`TTS HTTP ${r.status}`); return r.blob(); })
+                .then(blob => new Promise(resolve => {
+                    const url = URL.createObjectURL(blob);
+                    const audio = new Audio(url);
+                    currentAudio = audio;
+                    const done = () => { URL.revokeObjectURL(url); currentAudio = null; resolve(); };
+                    audio.onended = done;
+                    audio.onerror = done;
+                    audio.play().catch(done);
+                }))
+                .then(() => { if (onDone) onDone(); })
+                .catch(err => { console.warn('server TTS failed:', err); if (onDone) onDone(); });
+        }
 
         const personalitySelect = document.getElementById('personality');
         const translationSelect = document.getElementById('translation');
@@ -445,6 +490,9 @@
             const p = personalities[currentPersonality];
             botNameEl.textContent = p.name;
         });
+
+        // Which tutors have a real (cloned) voice available.
+        loadServerVoices();
 
         // Example buttons
         document.querySelectorAll('.example-btn').forEach(btn => {
@@ -504,6 +552,10 @@
                 history.push({ role: 'assistant', content: answer });
 
                 statusEl.textContent = `回覆時間 Response: ${data.latency_ms}ms · 角色 Personality: ${currentPersonality}`;
+
+                // Tutors with a cloned voice are spoken by the server; the
+                // rest of the roster is text-only on this page.
+                speakReply(answer);
 
             } catch (err) {
                 hideTyping();
