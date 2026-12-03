@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 英語助教 · 互動卡片 | 珊蒂美語教室 S.E.E</title>
+<meta name="description" content="珊蒂美語 AI 英語助教 — 用互動卡片學英文，隨時問問題、練口說。">
+<link rel="stylesheet" href="https://chat.enlighten-group.com/openui.css">
+<style>
+  :root {
+    --see-cream: #FFF8EE;
+    --see-ink: #2B2118;
+    --see-coral: #FF6B4A;
+    --see-teal: #1F8A80;
+    --see-line: #E8D9C4;
+    --see-card: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+    background: var(--see-cream); color: var(--see-ink);
+    min-height: 100dvh; display: flex; flex-direction: column;
+  }
+  header { padding: 14px 18px; border-bottom: 2px solid var(--see-line); display: flex; align-items: center; gap: 12px; background: #fff; }
+  header .logo { font-weight: 800; font-size: 18px; }
+  header .logo span { color: var(--see-coral); }
+  header .sub { font-size: 12px; color: #8A7B6A; }
+  header .spacer { flex: 1; }
+  select { font: inherit; padding: 6px 10px; border: 2px solid var(--see-line); border-radius: 10px; background: #fff; color: inherit; }
+  #log { flex: 1; overflow-y: auto; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+  .msg { max-width: 760px; width: 100%; margin: 0 auto; }
+  .user { background: var(--see-teal); color: #fff; padding: 10px 14px; border-radius: 16px 16px 4px 16px; align-self: flex-end; max-width: 86%; }
+  .bot { background: var(--see-card); border: 2px solid var(--see-line); border-radius: 4px 16px 16px 16px; padding: 14px 16px; }
+  .bot .spoke { font-size: 15px; line-height: 1.6; margin-bottom: 10px; }
+  .bot .card { font-size: 16px; }
+  .bot .card .openui-card { background: #FFFDF8; }
+  .see-btn { font: inherit; font-weight: 600; font-size: 15px; padding: 10px 16px; border-radius: 12px; border: 2px solid var(--see-teal); background: #fff; color: var(--see-teal); cursor: pointer; margin: 4px 6px 0 0; min-height: 44px; }
+  .see-btn:hover { background: #EAF6F4; }
+  .see-btn-primary { background: var(--see-teal); color: #fff; }
+  .see-btn-primary:hover { background: #17706A; }
+  .err { color: #B23A2A; font-size: 13px; margin-top: 8px; }
+  #bar { display: flex; gap: 10px; padding: 14px 18px; border-top: 2px solid var(--see-line); background: #fff; }
+  #bar input { flex: 1; font: inherit; padding: 12px 14px; border: 2px solid var(--see-line); border-radius: 14px; }
+  #bar input:focus { outline: 3px solid #FFD9CE; border-color: var(--see-coral); }
+  #bar button { font: inherit; font-weight: 700; padding: 12px 20px; border: none; border-radius: 14px; background: var(--see-coral); color: #fff; cursor: pointer; min-height: 48px; }
+  #bar button:disabled { opacity: .5; }
+  .thinking { color: #8A7B6A; font-size: 14px; font-style: italic; }
+  .openui-card { border-radius: 14px; }
+  .openui-header-top-left { font-weight: 700; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">珊蒂美語 <span>S.E.E</span></div>
+  <div class="sub">AI 英語助教 · 互動卡片版</div>
+  <div class="spacer"></div>
+  <label class="sub" for="who">老師</label>
+  <select id="who">
+    <option value="sandy">Sandy 老師 👩‍🏫</option>
+    <option value="chun">Chun 👨‍💻</option>
+    <option value="leo">Bryan 🦁</option>
+    <option value="cosmo">Chris 🚀</option>
+    <option value="winston">David 📚</option>
+    <option value="pixel">Eric 🎨</option>
+    <option value="champ">Coach Frank 💪</option>
+    <option value="sakura">Amy 🌸</option>
+    <option value="bot3000">Bot-3000 🤖</option>
+  </select>
+</header>
+
+<div id="log">
+  <div class="msg bot">
+    <div class="spoke">Hi! 👋 Ask me anything about English. I will answer with a card you can tap! 你可以問任何英文問題，我會用卡片回答你喔！</div>
+  </div>
+</div>
+
+<div id="bar">
+  <input id="q" placeholder="Ask a question…  問問題" autocomplete="off">
+  <button id="send">Send</button>
+</div>
+
+<script>
+const API = 'https://chat.enlighten-group.com';
+const log = document.getElementById('log');
+const input = document.getElementById('q');
+const sendBtn = document.getElementById('send');
+const who = document.getElementById('who');
+let history = [];
+
+function scroll() { log.scrollTop = log.scrollHeight; }
+
+function addUser(text) {
+  const d = document.createElement('div');
+  d.className = 'msg user';
+  d.textContent = text;
+  log.appendChild(d);
+  scroll();
+}
+
+function addBot() {
+  const d = document.createElement('div');
+  d.className = 'msg bot';
+  const spoke = document.createElement('div');
+  spoke.className = 'spoke';
+  const card = document.createElement('div');
+  card.className = 'card';
+  d.appendChild(spoke); d.appendChild(card);
+  log.appendChild(d);
+  scroll();
+  return { root: d, spoke, card };
+}
+
+async function ask(text) {
+  addUser(text);
+  const bot = addBot();
+  bot.spoke.innerHTML = '<span class="thinking">Thinking… 思考中…</span>';
+  sendBtn.disabled = true;
+  try {
+    const r = await fetch(API + '/chat/ui', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: text,
+        level: 'l2',
+        personality: who.value,
+        translation_level: '2',
+        history: history.slice(-6),
+      }),
+    });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const data = await r.json();
+    bot.spoke.textContent = data.answer || '';
+    if (data.html) {
+      bot.card.innerHTML = data.html;
+      // Wire the card buttons: each carries the follow-up message.
+      bot.card.querySelectorAll('button[data-action]').forEach(btn => {
+        let msg = '';
+        try {
+          const a = JSON.parse(btn.getAttribute('data-action'));
+          const step = (a.steps || []).find(s => s.type === 'continue_conversation');
+          if (step) msg = step.message;
+        } catch (e) { /* ignore */ }
+        if (!msg) return;
+        btn.addEventListener('click', () => ask(msg));
+      });
+      history.push({ role: 'assistant', content: data.answer + ' ' + data.html.replace(/<[^>]+>/g, ' ') });
+    } else if (data.errors && data.errors.length) {
+      const e = document.createElement('div');
+      e.className = 'err';
+      e.textContent = '(card error) ' + JSON.stringify(data.errors).slice(0, 200);
+      bot.root.appendChild(e);
+      history.push({ role: 'assistant', content: data.answer });
+    } else {
+      history.push({ role: 'assistant', content: data.answer });
+    }
+    // Speak the answer aloud.
+    if (data.answer && 'speechSynthesis' in window) {
+      const u = new SpeechSynthesisUtterance(data.answer);
+      u.lang = 'en-US'; u.rate = 0.95;
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }
+  } catch (err) {
+    bot.spoke.textContent = 'Sorry, something went wrong. 對不起，出錯了。(' + err.message + ')';
+  }
+  sendBtn.disabled = false;
+  scroll();
+}
+
+history.push({ role: 'assistant', content: 'Hi! Ask me anything about English.' });
+
+sendBtn.addEventListener('click', () => {
+  const t = input.value.trim();
+  if (!t) return;
+  input.value = '';
+  history.push({ role: 'user', content: t });
+  ask(t);
+});
+input.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendBtn.click(); }
+});
+</script>
+</body>
+</html>
