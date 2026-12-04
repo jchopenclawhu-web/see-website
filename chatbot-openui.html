@@ -120,26 +120,42 @@ function addBot() {
 // Every tutor is rendered by the server: a natural provider voice, cloned or
 // system. The browser's own engine is a fallback for when /tts is unconfigured.
 //
-// ONE reusable <audio> element on purpose. A fresh `new Audio()` built after an
-// `await fetch()` can be blocked by the phone's autoplay policy, because the
-// tap that started the turn is no longer fresh — the reply then appeared with
-// text only. An element that has already played inside a real gesture keeps
-// that permission, so the same element is reused for every reply and unlocked
-// by a silent blip on the first tap.
+// Playback goes through a single AudioContext, resumed on the first tap. Why
+// not `new Audio()` per reply: a phone only allows audio that follows a real
+// tap, and the TTS round trip takes ~4 s, so by the time the mp3 arrived the
+// tap was stale and the element was blocked — the reply appeared with text only,
+// sometimes. A context resumed inside a gesture stays usable for the whole
+// session, which is what makes the voice reliable instead of intermittent.
 let serverVoices = {};
-const player = new Audio();
+let actx = null;
+let srcNode = null;
+const player = new Audio();          // fallback for browsers without Web Audio
 player.preload = 'auto';
 let currentUrl = null;
-let unlocked = false;
 
-const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+function ensureCtx() {
+  if (!actx) {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    actx = new Ctx();
+  }
+  if (actx.state === 'suspended') actx.resume().catch(() => {});
+  return actx;
+}
+
 function unlockAudio() {
-  if (unlocked) return;
-  unlocked = true;
-  player.src = SILENT_WAV;
-  player.play().then(() => player.pause()).catch(() => { unlocked = false; });
+  const ctx = ensureCtx();
+  if (!ctx) return;
+  // A one-sample silent buffer inside the gesture is what actually unlocks it
+  // on iOS; resuming alone is not enough.
+  try {
+    const b = ctx.createBuffer(1, 1, 22050);
+    const s = ctx.createBufferSource();
+    s.buffer = b; s.connect(ctx.destination); s.start(0);
+  } catch (e) { /* already unlocked */ }
 }
 document.addEventListener('touchstart', unlockAudio, { passive: true });
+document.addEventListener('pointerdown', unlockAudio);
 document.addEventListener('click', unlockAudio);
 
 async function loadServerVoices() {
@@ -176,11 +192,11 @@ function speakWithDevice(text) {
   speechSynthesis.speak(u);
 }
 
-// Resolves when the audio has actually started, so the caller can tell whether
-// the turn was spoken or not.
+// Resolves true when the reply was actually played.
 async function speak(text, btn) {
   text = stripForSpeech(text);
   if (!text) return false;
+  if (srcNode) { try { srcNode.stop(); } catch (e) { /* done */ } srcNode = null; }
   try { player.pause(); } catch (e) { /* not playing */ }
   if (currentUrl) { URL.revokeObjectURL(currentUrl); currentUrl = null; }
   if (!serverVoices[who.value]) { speakWithDevice(text); return true; }
@@ -194,10 +210,20 @@ async function speak(text, btn) {
       });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const blob = await r.blob();
-      const url = URL.createObjectURL(blob);
-      currentUrl = url;
-      player.src = url;
-      await player.play();
+      const ctx = ensureCtx();
+      if (ctx) {
+        const audio = await ctx.decodeAudioData(await blob.arrayBuffer());
+        const node = ctx.createBufferSource();
+        node.buffer = audio;
+        node.connect(ctx.destination);
+        node.start(0);
+        srcNode = node;
+      } else {
+        const url = URL.createObjectURL(blob);
+        currentUrl = url;
+        player.src = url;
+        await player.play();
+      }
       if (btn) btn.classList.add('spoken');
       return true;
     } catch (e) {
@@ -213,8 +239,7 @@ async function speak(text, btn) {
 }
 
 // A per-reply 🔊 button: with the server voice it is a "hear it again" control,
-// and when autoplay was blocked it is the way to get the audio at all (a tap is
-// a fresh gesture).
+// and if playback was ever blocked it is the way to get the audio (a tap).
 function addSpeakButton(bot, text) {
   const row = document.createElement('div');
   row.className = 'say-row';
@@ -227,6 +252,7 @@ function addSpeakButton(bot, text) {
   bot.root.appendChild(row);
   return b;
 }
+
 async function ask(text) {
   addUser(text);
   const bot = addBot();
