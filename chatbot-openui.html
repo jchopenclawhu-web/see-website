@@ -126,7 +126,24 @@ async function loadServerVoices() {
   } catch (e) { /* device voice only */ }
 }
 
+// Emoji must never reach a speech engine: it reads the emoji's *name* aloud
+// ("lion face", "waving hand") in the middle of a sentence. Strip them (plus
+// markdown punctuation) for the spoken text only — the card keeps its emoji.
+const EMOJI_RE = /[\u{1F000}-\u{1FAFF}\u{2190}-\u{21FF}\u{2300}-\u{23FF}\u{25A0}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]+/gu;
+function stripForSpeech(text) {
+  if (!text) return '';
+  return text
+    .replace(/[（(]\s*[a-z\s-]{0,20}(emoji|emoticon|smiley|face)[a-z\s-]{0,20}\s*[)）]/gi, ' ')
+    .replace(EMOJI_RE, '')
+    .replace(/[*_`#>]+/g, '')
+    .replace(/^\s*[-•]\s*/gm, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^[ ,，、:：;；\-–—]+|[ ,，、:：;；\-–—]+$/g, '');
+}
+
 function speak(text) {
+  text = stripForSpeech(text);
   if (!text) return;
   if (currentAudio) { currentAudio.pause(); currentAudio = null; }
   if (!serverVoices[who.value]) {
