@@ -705,7 +705,7 @@
 - Example 1: There are 10 decades in century.
 - Translation 1: 一個世紀有十個十年。
 - Example 2: AI has become popular this decade.
-- Translation 2: 人工智慧在本世紀已經變得非常流行。
+- Translation 2: 人工智慧在本世紀變得非常流行。
 
 ## attach
 - Chinese: 附
@@ -745,7 +745,7 @@
 ## guarantee
 - Chinese: 保證
 - Example 1: The company guarantees their product to work for 2 years.
-- Translation 1: 該公司保證其產品有效期為兩年。
+- Translation 1: 該公司保證其產品使用壽命為兩年。
 - Example 2: Try that dish, I guarantee you will like it.
 - Translation 2: 試試這道菜，我保證你會喜歡。
 
@@ -773,7 +773,7 @@
 ## straight
 - Chinese: 直的
 - Example 1: He was too tired to walk straight.
-- Translation 1: 他太累了，走不動路了。
+- Translation 1: 他累得走不動路了。
 - Example 2: Please go straight home after school.
 - Translation 2: 放學後請直接回家。
 

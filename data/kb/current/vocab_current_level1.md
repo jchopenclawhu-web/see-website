@@ -791,6 +791,83 @@
 - Example 2: The number of people here is less than 50.
 - Translation 2: 這裡人數不到50人。
 
+## enough
+- Chinese: 足夠的
+- Example 1: There is enough water in my bottle
+- Translation 1: 我的瓶子裡有足夠的水。
+- Example 2: I don't have enough money to buy that toy.
+- Translation 2: 我沒有足夠的錢買那個玩具。
+
+## invite
+- Chinese: 邀請
+- Example 1: Let's invite your friends to our home.
+- Translation 1: 不如邀請你的朋友來我家玩吧。
+- Example 2: I want to invite my friends to my party.
+- Translation 2: 我想邀請我的朋友們來參加我的派對。
+
+## choice
+- Chinese: 選擇
+- Example 1: My choice is pizza for lunch.
+- Translation 1: 我午餐選擇吃披薩。
+- Example 2: There are too many choices to pick from.
+- Translation 2: 選擇太多，難以抉擇。
+
+## grammar
+- Chinese: 文法
+- Example 1: I learn grammar in class everyday.
+- Translation 1: 我每天上課都學習文法。
+- Example 2: I think English grammar is easy.
+- Translation 2: 我覺得英文文法很簡單。
+
+## parents
+- Chinese: 父母
+- Example 1: My parents are home.
+- Translation 1: 我父母在家。
+- Example 2: My parents work very hard.
+- Translation 2: 我的父母工作非常努力。
+
+## always
+- Chinese: 總是
+- Example 1: I always bring a bottle of water to school.
+- Translation 1: 我總是帶一瓶水去學校。
+- Example 2: I always get up at 7:00.
+- Translation 2: 我總是早上7點起床。
+
+## before
+- Chinese: 前
+- Example 1: I brush my teeth before going to sleep.
+- Translation 1: 我睡前會刷牙。
+- Example 2: I do my homework before dinner.
+- Translation 2: 我會在晚餐前做作業。
+
+## earthquake
+- Chinese: 地震
+- Example 1: We have earthquakes in Taiwan.
+- Translation 1: 台灣也會發生地震。
+- Example 2: How big is the earthquake?
+- Translation 2: 地震震級有多大？
+
+## shovel
+- Chinese: 鏟
+- Example 1: I bring a bucket and a shovel to the beach
+- Translation 1: 我帶著水桶和鏟子去海灘
+- Example 2: I need a shovel to dig.
+- Translation 2: 我需要一把鏟子來挖土。
+
+## bucket
+- Chinese: 桶
+- Example 1: I bring a bucket and a shovel to the beach
+- Translation 1: 我帶著水桶和鏟子去海灘
+- Example 2: I have a bucket and a mop.
+- Translation 2: 我有一個水桶和一個拖把。
+
+## lost and found
+- Chinese: 失物招領
+- Example 1: I can't find my bag, let's check with lost and found.
+- Translation 1: 我找不到我的包包了，我們去失物招領處看看吧。
+- Example 2: There are a lot of things at lost and found.
+- Translation 2: 失物招領處有很多東西。
+
 ## laugh
 - Chinese: 笑
 - Example 1: The joke made me laugh.
