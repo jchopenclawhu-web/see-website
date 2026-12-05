@@ -2256,7 +2256,7 @@
       "date": "261204",
       "word": "enough",
       "chinese": "足夠的",
-      "example_1": "There is enough water in my bottle",
+      "example_1": "There is enough water in my bottle.",
       "example_2": "I don't have enough money to buy that toy.",
       "trans_1": "我的瓶子裡有足夠的水。",
       "trans_2": "我沒有足夠的錢買那個玩具。"
@@ -2283,7 +2283,7 @@
       "date": "261204",
       "word": "grammar",
       "chinese": "文法",
-      "example_1": "I learn grammar in class everyday.",
+      "example_1": "I learn grammar in class every day.",
       "example_2": "I think English grammar is easy.",
       "trans_1": "我每天上課都學習文法。",
       "trans_2": "我覺得英文文法很簡單。"
@@ -2328,18 +2328,18 @@
       "date": "261204",
       "word": "shovel",
       "chinese": "鏟",
-      "example_1": "I bring a bucket and a shovel to the beach",
+      "example_1": "I bring a bucket and a shovel to the beach.",
       "example_2": "I need a shovel to dig.",
-      "trans_1": "我帶著水桶和鏟子去海灘",
+      "trans_1": "我帶著水桶和鏟子去海灘。",
       "trans_2": "我需要一把鏟子來挖土。"
     },
     {
       "date": "261204",
       "word": "bucket",
       "chinese": "桶",
-      "example_1": "I bring a bucket and a shovel to the beach",
+      "example_1": "I fill a bucket with water.",
       "example_2": "I have a bucket and a mop.",
-      "trans_1": "我帶著水桶和鏟子去海灘",
+      "trans_1": "我往桶子裡裝滿了水。",
       "trans_2": "我有一個水桶和一個拖把。"
     },
     {
@@ -3566,7 +3566,7 @@
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
       "trans_1": "我會考慮讀一本新書。",
-      "trans_2": "考慮到天氣轉冷，我這次旅行帶了額外的衣服。"
+      "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
     },
     {
       "date": "261125",
