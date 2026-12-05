@@ -793,7 +793,7 @@
 
 ## enough
 - Chinese: 足夠的
-- Example 1: There is enough water in my bottle
+- Example 1: There is enough water in my bottle.
 - Translation 1: 我的瓶子裡有足夠的水。
 - Example 2: I don't have enough money to buy that toy.
 - Translation 2: 我沒有足夠的錢買那個玩具。
@@ -814,7 +814,7 @@
 
 ## grammar
 - Chinese: 文法
-- Example 1: I learn grammar in class everyday.
+- Example 1: I learn grammar in class every day.
 - Translation 1: 我每天上課都學習文法。
 - Example 2: I think English grammar is easy.
 - Translation 2: 我覺得英文文法很簡單。
@@ -849,15 +849,15 @@
 
 ## shovel
 - Chinese: 鏟
-- Example 1: I bring a bucket and a shovel to the beach
-- Translation 1: 我帶著水桶和鏟子去海灘
+- Example 1: I bring a bucket and a shovel to the beach.
+- Translation 1: 我帶著水桶和鏟子去海灘。
 - Example 2: I need a shovel to dig.
 - Translation 2: 我需要一把鏟子來挖土。
 
 ## bucket
 - Chinese: 桶
-- Example 1: I bring a bucket and a shovel to the beach
-- Translation 1: 我帶著水桶和鏟子去海灘
+- Example 1: I fill a bucket with water.
+- Translation 1: 我往桶子裡裝滿了水。
 - Example 2: I have a bucket and a mop.
 - Translation 2: 我有一個水桶和一個拖把。
 
