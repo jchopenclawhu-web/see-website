@@ -2254,6 +2254,105 @@
     },
     {
       "date": "261204",
+      "word": "enough",
+      "chinese": "足夠的",
+      "example_1": "There is enough water in my bottle",
+      "example_2": "I don't have enough money to buy that toy.",
+      "trans_1": "我的瓶子裡有足夠的水。",
+      "trans_2": "我沒有足夠的錢買那個玩具。"
+    },
+    {
+      "date": "261204",
+      "word": "invite",
+      "chinese": "邀請",
+      "example_1": "Let's invite your friends to our home.",
+      "example_2": "I want to invite my friends to my party.",
+      "trans_1": "不如邀請你的朋友來我家玩吧。",
+      "trans_2": "我想邀請我的朋友們來參加我的派對。"
+    },
+    {
+      "date": "261204",
+      "word": "choice",
+      "chinese": "選擇",
+      "example_1": "My choice is pizza for lunch.",
+      "example_2": "There are too many choices to pick from.",
+      "trans_1": "我午餐選擇吃披薩。",
+      "trans_2": "選擇太多，難以抉擇。"
+    },
+    {
+      "date": "261204",
+      "word": "grammar",
+      "chinese": "文法",
+      "example_1": "I learn grammar in class everyday.",
+      "example_2": "I think English grammar is easy.",
+      "trans_1": "我每天上課都學習文法。",
+      "trans_2": "我覺得英文文法很簡單。"
+    },
+    {
+      "date": "261204",
+      "word": "parents",
+      "chinese": "父母",
+      "example_1": "My parents are home.",
+      "example_2": "My parents work very hard.",
+      "trans_1": "我父母在家。",
+      "trans_2": "我的父母工作非常努力。"
+    },
+    {
+      "date": "261204",
+      "word": "always",
+      "chinese": "總是",
+      "example_1": "I always bring a bottle of water to school.",
+      "example_2": "I always get up at 7:00.",
+      "trans_1": "我總是帶一瓶水去學校。",
+      "trans_2": "我總是早上7點起床。"
+    },
+    {
+      "date": "261204",
+      "word": "before",
+      "chinese": "前",
+      "example_1": "I brush my teeth before going to sleep.",
+      "example_2": "I do my homework before dinner.",
+      "trans_1": "我睡前會刷牙。",
+      "trans_2": "我會在晚餐前做作業。"
+    },
+    {
+      "date": "261204",
+      "word": "earthquake",
+      "chinese": "地震",
+      "example_1": "We have earthquakes in Taiwan.",
+      "example_2": "How big is the earthquake?",
+      "trans_1": "台灣也會發生地震。",
+      "trans_2": "地震震級有多大？"
+    },
+    {
+      "date": "261204",
+      "word": "shovel",
+      "chinese": "鏟",
+      "example_1": "I bring a bucket and a shovel to the beach",
+      "example_2": "I need a shovel to dig.",
+      "trans_1": "我帶著水桶和鏟子去海灘",
+      "trans_2": "我需要一把鏟子來挖土。"
+    },
+    {
+      "date": "261204",
+      "word": "bucket",
+      "chinese": "桶",
+      "example_1": "I bring a bucket and a shovel to the beach",
+      "example_2": "I have a bucket and a mop.",
+      "trans_1": "我帶著水桶和鏟子去海灘",
+      "trans_2": "我有一個水桶和一個拖把。"
+    },
+    {
+      "date": "261204",
+      "word": "lost and found",
+      "chinese": "失物招領",
+      "example_1": "I can't find my bag, let's check with lost and found.",
+      "example_2": "There are a lot of things at lost and found.",
+      "trans_1": "我找不到我的包包了，我們去失物招領處看看吧。",
+      "trans_2": "失物招領處有很多東西。"
+    },
+    {
+      "date": "261211",
       "word": "laugh",
       "chinese": "笑",
       "example_1": "The joke made me laugh.",
@@ -2262,7 +2361,7 @@
       "trans_2": "我看搞笑卡通的時候會笑。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "between",
       "chinese": "之間",
       "example_1": "The ball is between two chairs.",
@@ -2271,7 +2370,7 @@
       "trans_2": "我坐在兩棵樹之間。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "loud",
       "chinese": "大聲",
       "example_1": "The dog made a loud bark.",
@@ -2280,7 +2379,7 @@
       "trans_2": "我不喜歡吵鬧的音樂。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "instead",
       "chinese": "取代",
       "example_1": "I ate an apple instead of candy.",
@@ -2289,7 +2388,7 @@
       "trans_2": "因為下雨，我們改去看電影了。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "museum",
       "chinese": "博物館",
       "example_1": "We saw dinosaurs at the museum.",
@@ -2298,7 +2397,7 @@
       "trans_2": "我不喜歡去博物館。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "correct",
       "chinese": "正確, 訂正",
       "example_1": "Your answer is correct.",
@@ -2307,7 +2406,7 @@
       "trans_2": "我需要改正我的錯誤。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "speak",
       "chinese": "說話",
       "example_1": "Please speak in a quiet voice.",
@@ -2316,7 +2415,7 @@
       "trans_2": "老師告訴我們要暢所欲言。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "sibling",
       "chinese": "兄弟姊妹",
       "example_1": "My sibling is my little brother.",
@@ -2325,7 +2424,7 @@
       "trans_2": "我爸爸有很多兄弟姊妹。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "understand",
       "chinese": "理解",
       "example_1": "I understand the story.",
@@ -2334,7 +2433,7 @@
       "trans_2": "這道數學題很難理解。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "guess",
       "chinese": "猜測",
       "example_1": "I guess there are ten apples in the basket.",
@@ -2343,7 +2442,7 @@
       "trans_2": "他能猜出你的年齡。"
     },
     {
-      "date": "261204",
+      "date": "261211",
       "word": "happy holidays",
       "chinese": "節日快樂",
       "example_1": "Happy holidays to you and your family!",
@@ -4567,7 +4666,7 @@
       "example_1": "There are 10 decades in century.",
       "example_2": "AI has become popular this decade.",
       "trans_1": "一個世紀有十個十年。",
-      "trans_2": "人工智慧在本世紀已經變得非常流行。"
+      "trans_2": "人工智慧在本世紀變得非常流行。"
     },
     {
       "date": "261203",
@@ -4620,7 +4719,7 @@
       "chinese": "保證",
       "example_1": "The company guarantees their product to work for 2 years.",
       "example_2": "Try that dish, I guarantee you will like it.",
-      "trans_1": "該公司保證其產品有效期為兩年。",
+      "trans_1": "該公司保證其產品使用壽命為兩年。",
       "trans_2": "試試這道菜，我保證你會喜歡。"
     },
     {
@@ -4656,7 +4755,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他太累了，走不動路了。",
+      "trans_1": "他累得走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
