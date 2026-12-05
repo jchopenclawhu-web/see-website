@@ -104,6 +104,23 @@ html{color-scheme:light}
       <button id="gate-go" type="button" class="see-btn see-btn-primary">開始 Start</button>
       <div id="gate-err" class="err"></div>
     </div>
+    <div id="gate-teacher">
+      <button id="gate-teacher-open" type="button" class="see-btn see-btn-plain">老師登入 · Teacher</button>
+      <div id="gate-teacher-form" hidden>
+        <p class="gate-q">老師代碼 · Teacher code</p>
+        <input id="gate-teacher-code" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="代碼">
+        <p class="gate-q">測試哪一級 · Level to test</p>
+        <select id="gate-teacher-level">
+          <option value="basic">Basic</option>
+          <option value="l1">Level 1</option>
+          <option value="l2" selected>Level 2</option>
+          <option value="l3">Level 3</option>
+          <option value="l4">Level 4</option>
+        </select>
+        <button id="gate-teacher-go" type="button" class="see-btn see-btn-primary">進入 Go</button>
+        <div id="gate-teacher-err" class="err"></div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -313,6 +330,8 @@ function openGate() {
   gateLevels.hidden = false;
   gateErr.textContent = '';
   gatePin.value = '';
+  const tf = document.getElementById('gate-teacher-form');
+  if (tf) tf.hidden = true;
   gateLevels.innerHTML = '<p class="gate-q">你是哪一班？ Which class?</p>';
   roster().then(data => {
     Object.keys(data.levels || {}).forEach(label => {
@@ -393,6 +412,11 @@ function adopt(data, code) {
 function renderChip() {
   if (!me) { chip.textContent = ''; chip.hidden = true; return; }
   chip.hidden = false;
+  if (me.teacher) {
+    const lvl = (me.student && me.student.chat_level) || 'l2';
+    chip.textContent = '老師 Teacher · ' + (LEVEL_LABEL[lvl] || lvl) + ' · 點此換級';
+    return;
+  }
   const s = me.summary || {};
   const wk = (s.week_total ? ' · 本週 ' + s.week_practised + '/' + s.week_total : '');
   chip.textContent = (me.student.name_en || '') + ' · ' + (me.student.level || '') + wk;
@@ -409,10 +433,57 @@ const gateGo = document.getElementById('gate-go');
 if (gateGo) gateGo.addEventListener('click', submitCode);
 if (chip) chip.addEventListener('click', openGate);
 
+// --- Staff door -----------------------------------------------------------
+// One shared code from .env. It lets a teacher — or Chun testing the page —
+// walk the real student experience without typing a child's code. Nothing but
+// the chat page is granted: no progress is recorded.
+const tOpen = document.getElementById('gate-teacher-open');
+const tForm = document.getElementById('gate-teacher-form');
+const tCode = document.getElementById('gate-teacher-code');
+const tLevel = document.getElementById('gate-teacher-level');
+const tGo = document.getElementById('gate-teacher-go');
+const tErr = document.getElementById('gate-teacher-err');
+const LEVEL_LABEL = { basic: 'Basic', l1: 'L1', l2: 'L2', l3: 'L3', l4: 'L4' };
+
+if (tOpen) tOpen.addEventListener('click', () => {
+  tForm.hidden = !tForm.hidden;
+  tErr.textContent = '';
+  if (!tForm.hidden) tCode.focus();
+});
+
+async function submitTeacher() {
+  const code = (tCode.value || '').trim();
+  if (!code) { tErr.textContent = '請輸入代碼。'; return; }
+  try {
+    const r = await fetch(API + '/identify-teacher', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: code }),
+    });
+    if (!r.ok) {
+      tErr.textContent = r.status === 429 ? '太多次了，等一分鐘再試。'
+        : '代碼不對。 Code does not match.';
+      tCode.value = '';
+      return;
+    }
+    const data = await r.json();
+    const lvl = (tLevel && tLevel.value) || 'l2';
+    me = { teacher: true, code: code, summary: {},
+           student: Object.assign({}, data.teacher, { chat_level: lvl }) };
+    try { localStorage.removeItem(WHO_KEY); } catch (e) {}
+    gate.hidden = true;
+    renderChip();
+    scroll();
+  } catch (e) {
+    tErr.textContent = 'Network error — try again.';
+  }
+}
+if (tGo) tGo.addEventListener('click', submitTeacher);
+if (tCode) tCode.addEventListener('keydown', e => { if (e.key === 'Enter') submitTeacher(); });
+
 // One answered word = one row in the local progress table. The wording of the
 // button's follow-up message is what tells us whether it was right.
 function logAnswer(cardEl, message) {
-  if (!me) return;
+  if (!me || me.teacher) return;
   const head = cardEl.querySelector('.openui-header-top-left');
   const word = head ? head.textContent.trim() : '';
   if (!word) return;
