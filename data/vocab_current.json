@@ -1221,7 +1221,7 @@
       "chinese": "再次",
       "example_1": "I love to have ice cream again.",
       "example_2": "I watch that movie again.",
-      "trans_1": "我好想再吃一次冰淇淋。",
+      "trans_1": "我好想再吃冰淇淋。",
       "trans_2": "我又看了一遍那部電影。"
     },
     {
@@ -2449,6 +2449,15 @@
       "example_2": "We wish you happy holidays.",
       "trans_1": "祝您和您的家人節日快樂！",
       "trans_2": "祝您節日快樂。"
+    },
+    {
+      "date": "261211",
+      "word": "study hard",
+      "chinese": "努力學習",
+      "example_1": "I need to study hard to get good grades.",
+      "example_2": "He wants to be a doctor, so he studies hard.",
+      "trans_1": "我需要努力學習才能取得好成績。",
+      "trans_2": "他想當醫生，所以他努力學習。"
     }
   ],
   "level2": [
@@ -3756,6 +3765,105 @@
       "example_2": "After the final exam, graduation is just around the corner.",
       "trans_1": "現在已經是十二月了，新年即將到來。",
       "trans_2": "期末考結束後，畢業典禮就近在眼前了。"
+    },
+    {
+      "date": "261209",
+      "word": "destroy",
+      "chinese": "破壞",
+      "example_1": "The big wind could destroy our sandcastle.",
+      "example_2": "My baby brother is a tiny Godzilla who loves to destroy my block towers!",
+      "trans_1": "大風可能會摧毀我們的沙堡。",
+      "trans_2": "我的弟弟就像個小哥吉拉，他最喜歡摧毀我的積木塔！"
+    },
+    {
+      "date": "261209",
+      "word": "dangerous",
+      "chinese": "危險的",
+      "example_1": "Walking near the edge of the cliff is dangerous.",
+      "example_2": "Sneaking a cookie before dinner is a very dangerous mission when Mom is in the kitchen.",
+      "trans_1": "在懸崖邊行走很危險。",
+      "trans_2": "當媽媽在廚房時，晚餐前偷一塊餅乾是非常危險的。"
+    },
+    {
+      "date": "261209",
+      "word": "mature",
+      "chinese": "成熟",
+      "example_1": "Our puppy is growing up and acting very mature.",
+      "example_2": "My little sister thinks she is super mature just because she learned how to tie her own shoes.",
+      "trans_1": "我們的小狗長大了，行為舉止非常成熟。",
+      "trans_2": "我妹妹覺得自己很成熟，就因為她學會了自己綁鞋帶。"
+    },
+    {
+      "date": "261209",
+      "word": "mechanic",
+      "chinese": "機械",
+      "example_1": "The mechanic fixed the flat tire on my dad's car.",
+      "example_2": "Our dog tried to act like a mechanic, but chewing on the tire did not fix the car!",
+      "trans_1": "修車工修好了我爸車上的癟胎。",
+      "trans_2": "我們的狗想當修車工，但是啃輪胎並不能修好車子！"
+    },
+    {
+      "date": "261209",
+      "word": "palm",
+      "chinese": "棕櫚",
+      "example_1": "I held the tiny frog gently in the palm of my hand.",
+      "example_2": "The sneaky squirrel hid three acorns in the palm of my hand, thinking I was a tree.",
+      "trans_1": "我輕輕地把這隻小青蛙捧在手心裡。",
+      "trans_2": "狡猾的松鼠把三顆橡實藏在我的手掌裡，以為我是一棵樹。"
+    },
+    {
+      "date": "261209",
+      "word": "directly",
+      "chinese": "直接地",
+      "example_1": "After school, please walk directly home without stopping.",
+      "example_2": "Whenever I open a bag of treats, my cat teleports directly to my feet.",
+      "trans_1": "放學後請直接步行回家，不要停留。",
+      "trans_2": "每當我打開一袋貓糧，我的貓就會瞬間移動到我的腳邊。"
+    },
+    {
+      "date": "261209",
+      "word": "empty",
+      "chinese": "空的",
+      "example_1": "My water bottle is empty, so I need to fill it up.",
+      "example_2": "My tummy feels totally empty, like a giant cave echoing for pizza!",
+      "trans_1": "我的水瓶空了，需要把它裝滿。",
+      "trans_2": "我的肚子感覺空空如也，就像一個巨大的洞穴在迴盪著對披薩的渴望！"
+    },
+    {
+      "date": "261209",
+      "word": "accept",
+      "chinese": "接受",
+      "example_1": "I was happy to accept the birthday gift from my friend.",
+      "example_2": "Our picky cat will only accept belly rubs for exactly three seconds before running away.",
+      "trans_1": "我很高興收到朋友送的生日禮物。",
+      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。"
+    },
+    {
+      "date": "261209",
+      "word": "university",
+      "chinese": "大學",
+      "example_1": "My big sister goes to a university to study science.",
+      "example_2": "My goldfish is so smart that I think he is ready to go to university!",
+      "trans_1": "我姐姐在大學讀理科。",
+      "trans_2": "我的金魚太聰明了，我覺得它都準備好上大學了！"
+    },
+    {
+      "date": "261209",
+      "word": "situation",
+      "chinese": "情況",
+      "example_1": "Losing my backpack was a tricky situation, so I asked my teacher for help.",
+      "example_2": "Spilling blue slime on the white rug was a sticky situation that required ten rolls of paper towels.",
+      "trans_1": "背包丟了，情況很棘手，所以我向老師求助。",
+      "trans_2": "把藍色黏液灑在白色地毯上，真是個棘手的問題，用了十捲紙巾才解決。"
+    },
+    {
+      "date": "261209",
+      "word": "general store",
+      "chinese": "雜貨店",
+      "example_1": "We walked to the general store to buy milk, bread, and a new notebook.",
+      "example_2": "If I owned a general store, the only things on the shelves would be ice cream.",
+      "trans_1": "我們步行去雜貨店買了牛奶、麵包和一本新筆記本。",
+      "trans_2": "如果我擁有一家雜貨店，貨架上只會擺放冰淇淋。"
     }
   ],
   "level3": [
@@ -4747,7 +4855,7 @@
       "example_1": "Please pause the movie while I go to the restroom.",
       "example_2": "The woman spoke almost without pausing for breath.",
       "trans_1": "請暫停電影，我去趟洗手間。",
-      "trans_2": "女人一口氣說完，幾乎沒有停頓。"
+      "trans_2": "女人幾乎一口氣說完，沒有絲毫停頓。"
     },
     {
       "date": "261203",
@@ -5792,7 +5900,7 @@
       "chinese": "演算法",
       "example_1": "An algorithm is a set of step-by-step rules that a computer follows.",
       "example_2": "Our teacher explained that an algorithm is like a recipe for a computer to follow.",
-      "trans_1": "演算法是一組計算機遵循的逐步規則。",
+      "trans_1": "演算法是計算機遵循的一系列循序漸進的規則。",
       "trans_2": "我們的老師解釋說，演算法就像是給電腦遵循的食譜。"
     },
     {
@@ -5829,7 +5937,7 @@
       "example_1": "Please place each book into the correct category on the shelf.",
       "example_2": "You should sort your library books into the right category on the bookshelf.",
       "trans_1": "請將每本書放到書架上正確的類別。",
-      "trans_2": "你應該把從圖書館借來的書籍按類別擺放在書架上。"
+      "trans_2": "你應該把從圖書館借來的書籍按類別整理好，放在書架上。"
     },
     {
       "date": "261119",
