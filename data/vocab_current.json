@@ -3796,7 +3796,7 @@
     {
       "date": "261209",
       "word": "mechanic",
-      "chinese": "機械",
+      "chinese": "技師",
       "example_1": "The mechanic fixed the flat tire on my dad's car.",
       "example_2": "Our dog tried to act like a mechanic, but chewing on the tire did not fix the car!",
       "trans_1": "修車工修好了我爸車上的癟胎。",
@@ -3805,7 +3805,7 @@
     {
       "date": "261209",
       "word": "palm",
-      "chinese": "棕櫚",
+      "chinese": "手掌",
       "example_1": "I held the tiny frog gently in the palm of my hand.",
       "example_2": "The sneaky squirrel hid three acorns in the palm of my hand, thinking I was a tree.",
       "trans_1": "我輕輕地把這隻小青蛙捧在手心裡。",
@@ -5043,8 +5043,8 @@
       "date": "260901",
       "word": "firm",
       "chinese": "公司",
-      "example_1": "Dad drives to his firm every weekday morning",
-      "example_2": "Mom asked the travel firm to plan our summer trip",
+      "example_1": "Dad drives to his firm every weekday morning.",
+      "example_2": "Mom asked the travel firm to plan our summer trip.",
       "trans_1": "爸爸每個工作日早上都會開車去公司。",
       "trans_2": "媽媽請旅行社安排我們的暑假旅行。"
     },
