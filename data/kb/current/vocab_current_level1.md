@@ -945,3 +945,10 @@
 - Example 2: We wish you happy holidays.
 - Translation 2: 祝您節日快樂。
 
+## study hard
+- Chinese: 努力學習
+- Example 1: I need to study hard to get good grades.
+- Translation 1: 我需要努力學習才能取得好成績。
+- Example 2: He wants to be a doctor, so he studies hard.
+- Translation 2: 他想當醫生，所以他努力學習。
+

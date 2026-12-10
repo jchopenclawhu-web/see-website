@@ -1015,3 +1015,80 @@
 - Example 2: After the final exam, graduation is just around the corner.
 - Translation 2: 期末考結束後，畢業典禮就近在眼前了。
 
+## destroy
+- Chinese: 破壞
+- Example 1: The big wind could destroy our sandcastle.
+- Translation 1: 大風可能會摧毀我們的沙堡。
+- Example 2: My baby brother is a tiny Godzilla who loves to destroy my block towers!
+- Translation 2: 我的弟弟就像個小哥吉拉，他最喜歡摧毀我的積木塔！
+
+## dangerous
+- Chinese: 危險的
+- Example 1: Walking near the edge of the cliff is dangerous.
+- Translation 1: 在懸崖邊行走很危險。
+- Example 2: Sneaking a cookie before dinner is a very dangerous mission when Mom is in the kitchen.
+- Translation 2: 當媽媽在廚房時，晚餐前偷一塊餅乾是非常危險的。
+
+## mature
+- Chinese: 成熟
+- Example 1: Our puppy is growing up and acting very mature.
+- Translation 1: 我們的小狗長大了，行為舉止非常成熟。
+- Example 2: My little sister thinks she is super mature just because she learned how to tie her own shoes.
+- Translation 2: 我妹妹覺得自己很成熟，就因為她學會了自己綁鞋帶。
+
+## mechanic
+- Chinese: 機械
+- Example 1: The mechanic fixed the flat tire on my dad's car.
+- Translation 1: 修車工修好了我爸車上的癟胎。
+- Example 2: Our dog tried to act like a mechanic, but chewing on the tire did not fix the car!
+- Translation 2: 我們的狗想當修車工，但是啃輪胎並不能修好車子！
+
+## palm
+- Chinese: 棕櫚
+- Example 1: I held the tiny frog gently in the palm of my hand.
+- Translation 1: 我輕輕地把這隻小青蛙捧在手心裡。
+- Example 2: The sneaky squirrel hid three acorns in the palm of my hand, thinking I was a tree.
+- Translation 2: 狡猾的松鼠把三顆橡實藏在我的手掌裡，以為我是一棵樹。
+
+## directly
+- Chinese: 直接地
+- Example 1: After school, please walk directly home without stopping.
+- Translation 1: 放學後請直接步行回家，不要停留。
+- Example 2: Whenever I open a bag of treats, my cat teleports directly to my feet.
+- Translation 2: 每當我打開一袋貓糧，我的貓就會瞬間移動到我的腳邊。
+
+## empty
+- Chinese: 空的
+- Example 1: My water bottle is empty, so I need to fill it up.
+- Translation 1: 我的水瓶空了，需要把它裝滿。
+- Example 2: My tummy feels totally empty, like a giant cave echoing for pizza!
+- Translation 2: 我的肚子感覺空空如也，就像一個巨大的洞穴在迴盪著對披薩的渴望！
+
+## accept
+- Chinese: 接受
+- Example 1: I was happy to accept the birthday gift from my friend.
+- Translation 1: 我很高興收到朋友送的生日禮物。
+- Example 2: Our picky cat will only accept belly rubs for exactly three seconds before running away.
+- Translation 2: 我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。
+
+## university
+- Chinese: 大學
+- Example 1: My big sister goes to a university to study science.
+- Translation 1: 我姐姐在大學讀理科。
+- Example 2: My goldfish is so smart that I think he is ready to go to university!
+- Translation 2: 我的金魚太聰明了，我覺得它都準備好上大學了！
+
+## situation
+- Chinese: 情況
+- Example 1: Losing my backpack was a tricky situation, so I asked my teacher for help.
+- Translation 1: 背包丟了，情況很棘手，所以我向老師求助。
+- Example 2: Spilling blue slime on the white rug was a sticky situation that required ten rolls of paper towels.
+- Translation 2: 把藍色黏液灑在白色地毯上，真是個棘手的問題，用了十捲紙巾才解決。
+
+## general store
+- Chinese: 雜貨店
+- Example 1: We walked to the general store to buy milk, bread, and a new notebook.
+- Translation 1: 我們步行去雜貨店買了牛奶、麵包和一本新筆記本。
+- Example 2: If I owned a general store, the only things on the shelves would be ice cream.
+- Translation 2: 如果我擁有一家雜貨店，貨架上只會擺放冰淇淋。
+

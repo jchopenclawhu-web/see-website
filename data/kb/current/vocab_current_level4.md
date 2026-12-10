@@ -766,7 +766,7 @@
 ## algorithm
 - Chinese: 演算法
 - Example 1: An algorithm is a set of step-by-step rules that a computer follows.
-- Translation 1: 演算法是一組計算機遵循的逐步規則。
+- Translation 1: 演算法是計算機遵循的一系列循序漸進的規則。
 - Example 2: Our teacher explained that an algorithm is like a recipe for a computer to follow.
 - Translation 2: 我們的老師解釋說，演算法就像是給電腦遵循的食譜。
 
@@ -796,7 +796,7 @@
 - Example 1: Please place each book into the correct category on the shelf.
 - Translation 1: 請將每本書放到書架上正確的類別。
 - Example 2: You should sort your library books into the right category on the bookshelf.
-- Translation 2: 你應該把從圖書館借來的書籍按類別擺放在書架上。
+- Translation 2: 你應該把從圖書館借來的書籍按類別整理好，放在書架上。
 
 ## insult
 - Chinese: 侮辱

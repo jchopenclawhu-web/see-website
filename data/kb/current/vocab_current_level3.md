@@ -768,7 +768,7 @@
 - Example 1: Please pause the movie while I go to the restroom.
 - Translation 1: 請暫停電影，我去趟洗手間。
 - Example 2: The woman spoke almost without pausing for breath.
-- Translation 2: 女人一口氣說完，幾乎沒有停頓。
+- Translation 2: 女人幾乎一口氣說完，沒有絲毫停頓。
 
 ## straight
 - Chinese: 直的

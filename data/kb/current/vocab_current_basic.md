@@ -948,7 +948,7 @@
 ## again
 - Chinese: 再次
 - Example 1: I love to have ice cream again.
-- Translation 1: 我好想再吃一次冰淇淋。
+- Translation 1: 我好想再吃冰淇淋。
 - Example 2: I watch that movie again.
 - Translation 2: 我又看了一遍那部電影。
 
