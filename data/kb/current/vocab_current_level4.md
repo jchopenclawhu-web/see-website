@@ -100,9 +100,9 @@
 
 ## firm
 - Chinese: 公司
-- Example 1: Dad drives to his firm every weekday morning
+- Example 1: Dad drives to his firm every weekday morning.
 - Translation 1: 爸爸每個工作日早上都會開車去公司。
-- Example 2: Mom asked the travel firm to plan our summer trip
+- Example 2: Mom asked the travel firm to plan our summer trip.
 - Translation 2: 媽媽請旅行社安排我們的暑假旅行。
 
 ## drill

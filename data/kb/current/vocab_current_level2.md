@@ -1037,14 +1037,14 @@
 - Translation 2: 我妹妹覺得自己很成熟，就因為她學會了自己綁鞋帶。
 
 ## mechanic
-- Chinese: 機械
+- Chinese: 技師
 - Example 1: The mechanic fixed the flat tire on my dad's car.
 - Translation 1: 修車工修好了我爸車上的癟胎。
 - Example 2: Our dog tried to act like a mechanic, but chewing on the tire did not fix the car!
 - Translation 2: 我們的狗想當修車工，但是啃輪胎並不能修好車子！
 
 ## palm
-- Chinese: 棕櫚
+- Chinese: 手掌
 - Example 1: I held the tiny frog gently in the palm of my hand.
 - Translation 1: 我輕輕地把這隻小青蛙捧在手心裡。
 - Example 2: The sneaky squirrel hid three acorns in the palm of my hand, thinking I was a tree.
