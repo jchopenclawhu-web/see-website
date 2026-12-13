@@ -977,7 +977,7 @@
 - Chinese: 堅果
 - Example 1: I don't like to eat nuts.
 - Translation 1: 我不喜歡吃堅果。
-- Example 2: My favorite nut is peanut.
+- Example 2: My favorite nut is a peanut.
 - Translation 2: 我最喜歡的堅果是花生。
 
 ## shut
@@ -1024,7 +1024,7 @@
 
 ## umbrella
 - Chinese: 傘
-- Example 1: I have an red umbrella.
+- Example 1: I have a red umbrella.
 - Translation 1: 我有一把紅色的雨傘。
 - Example 2: It is raining, I need an umbrella.
 - Translation 2: 下雨了，我需要一把傘。
