@@ -959,3 +959,73 @@
 - Example 2: Be nice to your friends.
 - Translation 2: 善待你的朋友。
 
+## cut
+- Chinese: 切
+- Example 1: My mom cuts my birthday cake.
+- Translation 1: 媽媽幫我切生日蛋糕。
+- Example 2: My mom can cut my meat.
+- Translation 2: 我媽媽會幫我切肉。
+
+## fun
+- Chinese: 樂趣
+- Example 1: Dancing is fun.
+- Translation 1: 跳舞很有趣。
+- Example 2: I like to have fun with my friends.
+- Translation 2: 我喜歡和朋友一起玩。
+
+## nut
+- Chinese: 堅果
+- Example 1: I don't like to eat nuts.
+- Translation 1: 我不喜歡吃堅果。
+- Example 2: My favorite nut is peanut.
+- Translation 2: 我最喜歡的堅果是花生。
+
+## shut
+- Chinese: 關閉
+- Example 1: The teacher shuts the door.
+- Translation 1: 老師關上了門。
+- Example 2: It's windy, please shut the windows.
+- Translation 2: 風很大，請關上窗戶。
+
+## door
+- Chinese: 門
+- Example 1: Our classroom door is green.
+- Translation 1: 我們教室的門是綠色的。
+- Example 2: I push to open the door.
+- Translation 2: 我推開門。
+
+## some
+- Chinese: 一些
+- Example 1: I have some candies.
+- Translation 1: 我有一些糖果。
+- Example 2: Some parks have slides.
+- Translation 2: 有些公園有滑梯。
+
+## now
+- Chinese: 現在
+- Example 1: It is now for lunch.
+- Translation 1: 現在是午餐時間。
+- Example 2: It is now for bed.
+- Translation 2: 該睡覺了。
+
+## town
+- Chinese: 鎮
+- Example 1: I live in a small town.
+- Translation 1: 我住在一個小鎮上。
+- Example 2: The town is old.
+- Translation 2: 這座城鎮歷史悠久。
+
+## angry
+- Chinese: 生氣的
+- Example 1: My mom is angry.
+- Translation 1: 我媽媽生氣了。
+- Example 2: Don't be angry.
+- Translation 2: 別生氣。
+
+## umbrella
+- Chinese: 傘
+- Example 1: I have an red umbrella.
+- Translation 1: 我有一把紅色的雨傘。
+- Example 2: It is raining, I need an umbrella.
+- Translation 2: 下雨了，我需要一把傘。
+
