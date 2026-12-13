@@ -10,6 +10,7 @@ its full shape and fills in as takes land.
 """
 import json
 import os
+import re
 import shutil
 import subprocess
 
@@ -82,6 +83,26 @@ SECTIONS = [
 ]
 
 
+# which letters of the keyword carry the sound being taught
+MARK = {
+    'a': r'a', 'i': r'i', 'o': r'o', 'u': r'u', 'e': r'e',
+    'b': r'b', 'c': r'c', 'd': r'd', 'g': r'g', 'h': r'h', 'j': r'j',
+    'k': r'k', 'm': r'm', 'n': r'n', 'p': r'p', 'r': r'r', 's': r's',
+    't': r't', 'v': r'v', 'w': r'w', 'y': r'y',
+    'f': r'f+', 'l': r'l+', 'z': r'z+', 'q': r'qu', 'x': r'x',
+    'sh': r'sh', 'ch': r'ch', 'th_final': r'th', 'th_voiced': r'th',
+    'ng': r'ng', 'ck': r'ck', 'qu': r'qu', 'wh': r'wh',
+    # split digraphs: the vowel and the final e are both part of the pattern
+    'a_e': r'a|e$', 'i_e': r'i|e$', 'o_e': r'o|e$', 'u_e': r'u|e$',
+    'ee': r'ee', 'oo': r'oo', 'ar': r'ar', 'or': r'or', 'er': r'er',
+    'oy': r'oy', 'ou': r'ou', 'aw': r'aw',
+}
+
+
+def mark_word(word, key):
+    return re.sub(f'({MARK[key]})', r'<em class="mk">\1</em>', word)
+
+
 def to_mp3(src, dst, gain=1.0):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src,
                     '-af', f'volume={gain}', '-c:a', 'libmp3lame', '-b:a', '96k',
@@ -114,12 +135,12 @@ def main():
                 cards.append(
                     f'<div class="tile" data-src="audio/phonics/sounds/{sf}.mp3">'
                     f'<span class="letter">{letter}</span>'
-                    f'<span class="kw">{kw}</span>{word_btn}</div>')
+                    f'<span class="kw">{mark_word(kw, sf)}</span>{word_btn}</div>')
             else:
                 cards.append(
                     f'<div class="tile pending">'
                     f'<span class="letter">{letter}</span>'
-                    f'<span class="kw">{kw}</span><span class="chip-pending">錄音中</span></div>')
+                    f'<span class="kw">{mark_word(kw, sf)}</span><span class="chip-pending">錄音中</span></div>')
         tiles.append(f'<section class="group"><div class="group-head"><h2>{title}</h2>'
                       f'<p>{note}</p></div><div class="grid">{"".join(cards)}</div></section>')
 
@@ -173,7 +194,8 @@ def main():
         .tile:hover {{ transform: translateY(-2px); box-shadow: 0 8px 14px rgba(0,0,0,0.12); }}
         .tile.playing {{ border-color: var(--accent-gold); box-shadow: 0 0 0 3px rgba(140,106,44,0.25); }}
         .tile .letter {{ display: block; font-family: 'Caveat', cursive; font-size: 2.1rem; color: var(--primary-brown); line-height: 1.15; }}
-        .tile .kw {{ display: block; font-size: 0.95rem; color: var(--accent-gold); font-weight: 500; }}
+        .tile .kw {{ display: block; font-size: 0.95rem; color: #8c8678; font-weight: 500; }}
+        .tile .kw .mk {{ font-style: normal; color: var(--accent-gold); font-weight: 700; }}
         .word-chip {{ margin-top: 0.5rem; font-family: 'Noto Sans TC', sans-serif; font-size: 0.78rem; padding: 0.2rem 0.55rem;
                        border-radius: 999px; border: 1px solid rgba(118,100,72,0.35); background: #F7F4EE; color: var(--primary-brown); cursor: pointer; }}
         .word-chip:hover {{ background: var(--white); }}
