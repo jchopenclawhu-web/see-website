@@ -109,15 +109,15 @@ def main():
         rows = {'short': SHORT_V, 'cons': CONS, 'digraph': DIGRAPHS, 'long': LONG}[key]
         for ipa, letter, kw, _sec, sf, wf in rows:
             if sf in have_s:
-                word_btn = (f'<button class="word-chip" data-src="audio/phonics/words/{wf}.mp3">字 {wf}</button>'
+                word_btn = (f'<button class="word-chip" data-src="audio/phonics/words/{wf}.mp3">▶ 例字</button>'
                             if wf in have_w else '')
                 cards.append(
                     f'<div class="tile" data-src="audio/phonics/sounds/{sf}.mp3">'
-                    f'<span class="ipa">{ipa}</span><span class="letter">{letter}</span>'
+                    f'<span class="letter">{letter}</span>'
                     f'<span class="kw">{kw}</span>{word_btn}</div>')
             else:
                 cards.append(
-                    f'<div class="tile pending"><span class="ipa">{ipa}</span>'
+                    f'<div class="tile pending">'
                     f'<span class="letter">{letter}</span>'
                     f'<span class="kw">{kw}</span><span class="chip-pending">錄音中</span></div>')
         tiles.append(f'<section class="group"><div class="group-head"><h2>{title}</h2>'
@@ -172,9 +172,8 @@ def main():
                  box-shadow: 0 3px 6px rgba(0,0,0,0.06); cursor: pointer; text-align: center; transition: transform .15s, box-shadow .15s; user-select: none; }}
         .tile:hover {{ transform: translateY(-2px); box-shadow: 0 8px 14px rgba(0,0,0,0.12); }}
         .tile.playing {{ border-color: var(--accent-gold); box-shadow: 0 0 0 3px rgba(140,106,44,0.25); }}
-        .tile .ipa {{ display: block; font-size: 1.5rem; color: var(--primary-brown); font-weight: 500; }}
-        .tile .letter {{ display: block; font-family: 'Caveat', cursive; font-size: 1.6rem; color: var(--accent-gold); line-height: 1.1; }}
-        .tile .kw {{ display: block; font-size: 0.9rem; color: #777; }}
+        .tile .letter {{ display: block; font-family: 'Caveat', cursive; font-size: 2.1rem; color: var(--primary-brown); line-height: 1.15; }}
+        .tile .kw {{ display: block; font-size: 0.95rem; color: var(--accent-gold); font-weight: 500; }}
         .word-chip {{ margin-top: 0.5rem; font-family: 'Noto Sans TC', sans-serif; font-size: 0.78rem; padding: 0.2rem 0.55rem;
                        border-radius: 999px; border: 1px solid rgba(118,100,72,0.35); background: #F7F4EE; color: var(--primary-brown); cursor: pointer; }}
         .word-chip:hover {{ background: var(--white); }}
