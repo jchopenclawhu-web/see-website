@@ -196,7 +196,7 @@ def main():
         .tile .letter {{ display: block; font-family: 'Caveat', cursive; font-size: 2.1rem; color: var(--primary-brown); line-height: 1.15; }}
         .tile .kw {{ display: block; font-size: 1.02rem; color: #b0a99b; font-weight: 400; }}
         .tile .kw .mk {{ font-style: normal; color: var(--primary-brown); font-weight: 700;
-                          border-bottom: 2px solid var(--accent-gold); }}
+                          background: rgba(140,106,44,0.16); border-radius: 4px; padding: 0 3px; }}
         .word-chip {{ margin-top: 0.5rem; font-family: 'Noto Sans TC', sans-serif; font-size: 0.78rem; padding: 0.2rem 0.55rem;
                        border-radius: 999px; border: 1px solid rgba(118,100,72,0.35); background: #F7F4EE; color: var(--primary-brown); cursor: pointer; }}
         .word-chip:hover {{ background: var(--white); }}
