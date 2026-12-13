@@ -1232,6 +1232,96 @@
       "example_2": "Be nice to your friends.",
       "trans_1": "我們的新車很棒。",
       "trans_2": "善待你的朋友。"
+    },
+    {
+      "date": "261209",
+      "word": "cut",
+      "chinese": "切",
+      "example_1": "My mom cuts my birthday cake.",
+      "example_2": "My mom can cut my meat.",
+      "trans_1": "媽媽幫我切生日蛋糕。",
+      "trans_2": "我媽媽會幫我切肉。"
+    },
+    {
+      "date": "261209",
+      "word": "fun",
+      "chinese": "樂趣",
+      "example_1": "Dancing is fun.",
+      "example_2": "I like to have fun with my friends.",
+      "trans_1": "跳舞很有趣。",
+      "trans_2": "我喜歡和朋友一起玩。"
+    },
+    {
+      "date": "261209",
+      "word": "nut",
+      "chinese": "堅果",
+      "example_1": "I don't like to eat nuts.",
+      "example_2": "My favorite nut is peanut.",
+      "trans_1": "我不喜歡吃堅果。",
+      "trans_2": "我最喜歡的堅果是花生。"
+    },
+    {
+      "date": "261209",
+      "word": "shut",
+      "chinese": "關閉",
+      "example_1": "The teacher shuts the door.",
+      "example_2": "It's windy, please shut the windows.",
+      "trans_1": "老師關上了門。",
+      "trans_2": "風很大，請關上窗戶。"
+    },
+    {
+      "date": "261209",
+      "word": "door",
+      "chinese": "門",
+      "example_1": "Our classroom door is green.",
+      "example_2": "I push to open the door.",
+      "trans_1": "我們教室的門是綠色的。",
+      "trans_2": "我推開門。"
+    },
+    {
+      "date": "261209",
+      "word": "some",
+      "chinese": "一些",
+      "example_1": "I have some candies.",
+      "example_2": "Some parks have slides.",
+      "trans_1": "我有一些糖果。",
+      "trans_2": "有些公園有滑梯。"
+    },
+    {
+      "date": "261209",
+      "word": "now",
+      "chinese": "現在",
+      "example_1": "It is now for lunch.",
+      "example_2": "It is now for bed.",
+      "trans_1": "現在是午餐時間。",
+      "trans_2": "該睡覺了。"
+    },
+    {
+      "date": "261209",
+      "word": "town",
+      "chinese": "鎮",
+      "example_1": "I live in a small town.",
+      "example_2": "The town is old.",
+      "trans_1": "我住在一個小鎮上。",
+      "trans_2": "這座城鎮歷史悠久。"
+    },
+    {
+      "date": "261209",
+      "word": "angry",
+      "chinese": "生氣的",
+      "example_1": "My mom is angry.",
+      "example_2": "Don't be angry.",
+      "trans_1": "我媽媽生氣了。",
+      "trans_2": "別生氣。"
+    },
+    {
+      "date": "261209",
+      "word": "umbrella",
+      "chinese": "傘",
+      "example_1": "I have an red umbrella.",
+      "example_2": "It is raining, I need an umbrella.",
+      "trans_1": "我有一把紅色的雨傘。",
+      "trans_2": "下雨了，我需要一把傘。"
     }
   ],
   "level1": [
@@ -1485,7 +1575,7 @@
       "example_1": "I run and play at recess.",
       "example_2": "I love to play at recess.",
       "trans_1": "課間休息時我會跑來跑去玩耍。",
-      "trans_2": "我喜歡在課間休息時玩耍。"
+      "trans_2": "我喜歡課間玩耍。"
     },
     {
       "date": "260918",
@@ -2258,7 +2348,7 @@
       "chinese": "足夠的",
       "example_1": "There is enough water in my bottle.",
       "example_2": "I don't have enough money to buy that toy.",
-      "trans_1": "我的瓶子裡有足夠的水。",
+      "trans_1": "我的瓶子裡水夠用。",
       "trans_2": "我沒有足夠的錢買那個玩具。"
     },
     {
@@ -3574,7 +3664,7 @@
       "chinese": "考慮",
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
-      "trans_1": "我會考慮讀一本新書。",
+      "trans_1": "我會考慮找一本新書來讀。",
       "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
     },
     {
@@ -3836,7 +3926,7 @@
       "example_1": "I was happy to accept the birthday gift from my friend.",
       "example_2": "Our picky cat will only accept belly rubs for exactly three seconds before running away.",
       "trans_1": "我很高興收到朋友送的生日禮物。",
-      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。"
+      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就會跑開。"
     },
     {
       "date": "261209",
@@ -4827,7 +4917,7 @@
       "chinese": "保證",
       "example_1": "The company guarantees their product to work for 2 years.",
       "example_2": "Try that dish, I guarantee you will like it.",
-      "trans_1": "該公司保證其產品使用壽命為兩年。",
+      "trans_1": "該公司保證其產品使用壽命為2年。",
       "trans_2": "試試這道菜，我保證你會喜歡。"
     },
     {
@@ -4863,7 +4953,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他累得走不動路了。",
+      "trans_1": "他太累了，走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
@@ -5900,7 +5990,7 @@
       "chinese": "演算法",
       "example_1": "An algorithm is a set of step-by-step rules that a computer follows.",
       "example_2": "Our teacher explained that an algorithm is like a recipe for a computer to follow.",
-      "trans_1": "演算法是計算機遵循的一系列循序漸進的規則。",
+      "trans_1": "演算法是一組計算機遵循的逐步規則。",
       "trans_2": "我們的老師解釋說，演算法就像是給電腦遵循的食譜。"
     },
     {
