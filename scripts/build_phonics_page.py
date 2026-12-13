@@ -217,7 +217,7 @@ def main():
             已錄製 <strong>{ready}</strong> / {total} 個音。</p>
         </div>
         {"".join(tiles)}
-        <p style="text-align:center;color:#999;font-size:.85rem;margin-top:1.5rem;">錄音：Chun 老師 · 珊蒂美語 S.E.E</p>
+        <p style="text-align:center;color:#999;font-size:.85rem;margin-top:1.5rem;">錄音：Uncle John 老師 · 珊蒂美語 S.E.E</p>
     </div>
 
     <footer>© 2026 珊蒂美語 Sandy's Enlighten English Learning Center</footer>
