@@ -948,7 +948,7 @@
 ## again
 - Chinese: 再次
 - Example 1: I love to have ice cream again.
-- Translation 1: 我好想再吃冰淇淋。
+- Translation 1: 我好想再吃一次冰淇淋。
 - Example 2: I watch that movie again.
 - Translation 2: 我又看了一遍那部電影。
 
@@ -1028,4 +1028,74 @@
 - Translation 1: 我有一把紅色的雨傘。
 - Example 2: It is raining, I need an umbrella.
 - Translation 2: 下雨了，我需要一把傘。
+
+## rug
+- Chinese: 小地毯
+- Example 1: We have a rug under the table.
+- Translation 1: 桌子底下鋪著地毯。
+- Example 2: My dad put a rug on the floor.
+- Translation 2: 我爸爸在地板上鋪了一塊地毯。
+
+## bug
+- Chinese: 蟲
+- Example 1: Spiders are not bugs.
+- Translation 1: 蜘蛛不是昆蟲。
+- Example 2: I don't like bugs.
+- Translation 2: 我不喜歡蟲子。
+
+## hug
+- Chinese: 擁抱
+- Example 1: I hug my mom.
+- Translation 1: 我擁抱媽媽。
+- Example 2: We don't like to hug.
+- Translation 2: 我們不喜歡擁抱。
+
+## but
+- Chinese: 但
+- Example 1: I am hungry, but it is only 11:00am.
+- Translation 1: 我餓了，但現在才上午11點。
+- Example 2: I am thirsty, but I don't have any water.
+- Translation 2: 我渴了，但我沒有水。
+
+## sleep
+- Chinese: 睡覺
+- Example 1: I sleep for 8 hours.
+- Translation 1: 我睡了8個小時。
+- Example 2: I go to sleep at 9:00.
+- Translation 2: 我晚上九點睡覺。
+
+## awake
+- Chinese: 醒
+- Example 1: My mom is awake at 6:00.
+- Translation 1: 我媽媽早上六點就醒了。
+- Example 2: My dad is still awake at 2:00am.
+- Translation 2: 凌晨兩點，我爸爸還沒睡。
+
+## many
+- Chinese: 許多
+- Example 1: There are many students here.
+- Translation 1: 這裡有很多學生。
+- Example 2: I see many animals at the zoo.
+- Translation 2: 我在動物園裡看到了很多動物。
+
+## list
+- Chinese: 清單
+- Example 1: My mom has a shopping list.
+- Translation 1: 我媽媽有一張購物清單。
+- Example 2: I have a list of things to buy for the camp.
+- Translation 2: 我列了一份露營所需物品清單。
+
+## happy
+- Chinese: 快樂的
+- Example 1: I am happy every day.
+- Translation 1: 我每天都很開心。
+- Example 2: I am happy to see you.
+- Translation 2: 見到你真高興。
+
+## new year
+- Chinese: 新年
+- Example 1: The New Year is 2 weeks away.
+- Translation 1: 新年還有兩週就到了。
+- Example 2: The New Year is the year of goat.
+- Translation 2: 今年是羊年。
 

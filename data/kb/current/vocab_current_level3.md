@@ -705,7 +705,7 @@
 - Example 1: There are 10 decades in century.
 - Translation 1: 一個世紀有十個十年。
 - Example 2: AI has become popular this decade.
-- Translation 2: 人工智慧在本世紀變得非常流行。
+- Translation 2: 人工智慧在本世紀已經變得非常流行。
 
 ## attach
 - Chinese: 附
@@ -811,4 +811,116 @@
 - Translation 1: 幾年後我就能開車了。
 - Example 2: I was able to catch the last train because I ran the whole way.
 - Translation 2: 我一路跑，所以我趕上了末班車。
+
+## traffic
+- Chinese: 交通
+- Example 1: The traffic on the highway is heavy today.
+- Translation 1: 今天的高速公路交通很壅塞。
+- Example 2: We waited for one hour because the traffic was so bad.
+- Translation 2: 我們等了一個小時，因為交通實在太糟糕了。
+
+## title
+- Chinese: 標題
+- Example 1: The title of the new book is very interesting.
+- Translation 1: 新書的標題很有趣。
+- Example 2: Can you read the title at the top of the page?
+- Translation 2: 你能讀出頁面最上面的標題嗎？
+
+## discount
+- Chinese: 折扣
+- Example 1: The shoes have a big discount this week.
+- Translation 1: 這週的鞋子有很大的折扣。
+- Example 2: I bought a bag at a discount because it was on sale.
+- Translation 2: 我以優惠價買了一個包，因為它在特賣中。
+
+## annual
+- Chinese: 年度
+- Example 1: Our school has an annual sports day in May.
+- Translation 1: 我們學校每年五月都有年度運動日。
+- Example 2: My dad pays the annual fee for our club every September.
+- Translation 2: 我爸爸每年九月繳交我們社團的年度費。
+
+## participate
+- Chinese: 參與
+- Example 1: Many students want to participate in the singing contest.
+- Translation 1: 許多學生想參加歌唱比賽。
+- Example 2: You can participate in the trip if you finish your homework.
+- Translation 2: 如果你把作業寫完，就可以參加這趟旅行。
+
+## matter
+- Chinese: 事物／有關係
+- Example 1: This is a serious matter, so we must talk now.
+- Translation 1: 這是件嚴重的事，所以我們必須現在談。
+- Example 2: It does not matter if you are late today.
+- Translation 2: 今天你遲到也沒關係。
+
+## demand
+- Chinese: 需求／要求
+- Example 1: There is a big demand for clean water in summer.
+- Translation 1: 夏天人們對乾淨的水有很大的需求。
+- Example 2: The teacher demanded that we turn off the lights.
+- Translation 2: 老師要求我們把燈關掉。
+
+## contrast
+- Chinese: 對比／對照
+- Example 1: The contrast between the two pictures is very clear.
+- Translation 1: 兩張圖片之間的對比非常清楚。
+- Example 2: The teacher contrasted summer and winter for the class.
+- Translation 2: 老師為全班比較了夏天和冬天。
+
+## impossible
+- Chinese: 不可能的
+- Example 1: It is impossible for us to finish all of this today.
+- Translation 1: 我們今天不可能完成這麼多事情。
+- Example 2: Nothing is impossible if you keep trying every day.
+- Translation 2: 只要你每天持續嘗試，沒有什麼是不可能的。
+
+## express
+- Chinese: 表達
+- Example 1: Please express your ideas in simple English.
+- Translation 1: 請用簡單的英文表達你的想法。
+- Example 2: She could not express her feelings, so she wrote a letter.
+- Translation 2: 她無法表達自己的感受，所以寫了一封信。
+
+## scholarship
+- Chinese: 獎學金
+- Example 1: She won a scholarship to study in the United States.
+- Translation 1: 她贏得了獎學金，可以去美國留學。
+- Example 2: The scholarship pays for her books and school fees.
+- Translation 2: 這筆獎學金支付她的書本費和學雜費。
+
+## acquire
+- Chinese: 獲得
+- Example 1: You can acquire new skills by practicing every day.
+- Translation 1: 你可以透過每天練習獲得新的技能。
+- Example 2: He acquired a lot of English words after reading many books.
+- Translation 2: 他讀了許多書之後，學會了許多英文單字。
+
+## interrupt
+- Chinese: 打斷
+- Example 1: Please do not interrupt me while I am reading.
+- Translation 1: 我在讀書時請不要打斷我。
+- Example 2: He was interrupted by a phone call during the meeting.
+- Translation 2: 會議期間他被一個電話打斷了。
+
+## manner
+- Chinese: 舉止／態度
+- Example 1: The teacher praised his good manners at the table.
+- Translation 1: 老師稱讚他在餐桌上的良好舉止。
+- Example 2: He spoke in a friendly manner to every new student.
+- Translation 2: 他用友善的態度跟每位新同學說話。
+
+## adjust
+- Chinese: 調整
+- Example 1: You can adjust the chair to a comfortable height.
+- Translation 1: 你可以把椅子調整到舒服的高度。
+- Example 2: She adjusted her plan after the weather changed.
+- Translation 2: 天氣改變後，她調整了自己的計畫。
+
+## great deals
+- Chinese: 超值／優惠
+- Example 1: This shop has great deals on shoes every Friday.
+- Translation 1: 這家店每星期五都有鞋子的超值優惠。
+- Example 2: There are great deals of books in the school library.
+- Translation 2: 學校圖書館裡有非常多的書。
 

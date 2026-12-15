@@ -1092,3 +1092,79 @@
 - Example 2: If I owned a general store, the only things on the shelves would be ice cream.
 - Translation 2: 如果我擁有一家雜貨店，貨架上只會擺放冰淇淋。
 
+## plead
+- Chinese: 懇求
+- Example 1: I plead with my mom to let me buy a new Switch.
+- Translation 1: 我懇求媽媽讓我買一台新的Switch遊戲機。
+- Example 2: My puppy will plead with big eyes when he wants a treat.
+
+## determine
+- Chinese: 決定
+- Example 1: We looked at the dark clouds to determine if it would rain.
+- Translation 1: 我們觀察烏雲，判斷是否會下雨。
+- Example 2: It took a whole team of scientists to determine who ate the last chocolate chip cookie.
+- Translation 2: 整個科學家團隊費了好大勁才確定是誰吃了最後一塊巧克力餅乾。
+
+## strength
+- Chinese: 力量
+- Example 1: It took all my strength to lift the heavy box of books.
+- Translation 1: 我費了九牛二虎之力才把那箱沉重的書搬起來。
+- Example 2: Opening that stuck pickle jar required all of my superhero strength!
+- Translation 2: 打開那個卡住的泡菜罐子，我用了超人的所有力量！
+
+## credit
+- Chinese: 信用
+- Example 1: You can trust me, I have good credit.
+- Translation 1: 你可以相信我，我的信用良好。
+- Example 2: My cat tried to take all the credit for catching the toy mouse that I threw.
+- Translation 2: 我的貓想把抓到我丟出去的玩具老鼠的功勞全部攬到自己身上。
+
+## unless
+- Chinese: 除非
+- Example 1: You cannot go outside to play unless you finish your homework.
+- Translation 1: 你不做完作業就不能出去玩。
+- Example 2: My little brother refuses to go to sleep unless he is wearing his superhero cape.
+- Translation 2: 我弟弟不穿上他的超級英雄披風就不肯睡覺。
+
+## surface
+- Chinese: 表面
+- Example 1: The water strider bug walked right across the surface of the pond.
+- Translation 1: 水黽蟲徑直走過池塘水面。
+- Example 2: The surface of my desk disappeared under a mountain of LEGO bricks.
+- Translation 2: 我的桌面被一堆樂高積木完全覆蓋了。
+
+## addition
+- Chinese: 添加
+- Example 1: We used addition to count how many apples we picked together.
+- Translation 1: 我們用加法來計算我們總共摘了多少個蘋果。
+- Example 2: I used addition to figure out that two scoops of ice cream plus one brownie equals the best dessert ever!
+- Translation 2: 我用加法算出來，兩球冰淇淋加一塊布朗尼等於最棒的甜點！
+
+## division
+- Chinese: 分配
+- Example 1: She used division to share the twelve cookies equally with her friends.
+- Translation 1: 她用除法把十二塊餅乾平均分給了朋友。
+- Example 2: Sharing one pizza with four hungry brothers requires some serious division skills.
+- Translation 2: 四個飢腸轆轆的兄弟要分一塊披薩，這需要很強的分配能力。
+
+## multiplication
+- Chinese: 乘法
+- Example 1: Learning multiplication helps me add big groups of numbers fast.
+- Translation 1: 學習乘法能幫助我快速地將大組數字加起來。
+- Example 2: Leaving two rabbits alone in the backyard is a fast way to learn about multiplication!
+- Translation 2: 把兩隻兔子單獨留在後院，是學習乘法的快速方法！
+
+## subtraction
+- Chinese: 減法
+- Example 1: I used subtraction to find out how many stickers I had left.
+- Translation 1: 我用減法算出了我還剩下多少貼紙。
+- Example 2: My brother used subtraction to make half of my French fries vanish while I wasn't looking.
+- Translation 2: 趁我不注意，哥哥用減法讓我的薯條少了一半。
+
+## in good hands
+- Chinese: 交由可靠的人照顧
+- Example 1: Don't worry about your hamster while you are away, because he is in good hands with me.
+- Translation 1: 您不在家的時候不用擔心您的倉鼠，它會在我這裡得到很好的照顧。
+- Example 2: My pet rock is in good hands with my little sister while I am at school, because she reads him bedtime stories.
+- Translation 2: 我上學的時候，我的寵物石頭由我妹妹照顧得很好，因為她會給它講睡前故事。
+

@@ -194,7 +194,7 @@
 - Example 1: I run and play at recess.
 - Translation 1: 課間休息時我會跑來跑去玩耍。
 - Example 2: I love to play at recess.
-- Translation 2: 我喜歡課間玩耍。
+- Translation 2: 我喜歡在課間休息時玩耍。
 
 ## giraffe
 - Chinese: 長頸鹿
@@ -801,7 +801,7 @@
 ## invite
 - Chinese: 邀請
 - Example 1: Let's invite your friends to our home.
-- Translation 1: 不如邀請你的朋友來我家玩吧。
+- Translation 1: 邀請你的朋友來我家玩吧。
 - Example 2: I want to invite my friends to my party.
 - Translation 2: 我想邀請我的朋友們來參加我的派對。
 
@@ -951,4 +951,123 @@
 - Translation 1: 我需要努力學習才能取得好成績。
 - Example 2: He wants to be a doctor, so he studies hard.
 - Translation 2: 他想當醫生，所以他努力學習。
+
+## puzzle
+- Chinese: 拼圖, 困惑
+- Example 1: I put the puzzle together.
+- Translation 1: 我把拼圖拼好了。
+- Example 2: The math problem puzzles me.
+- Translation 2: 這道數學題難住了我。
+
+## stare
+- Chinese: 盯
+- Example 1: It is not polite to stare.
+- Translation 1: 盯著別人看是不禮貌的。
+- Example 2: The kid stares at the video game.
+- Translation 2: 孩子盯著電子遊戲看。
+
+## Christmas
+- Chinese: 聖誕節
+- Example 1: Christmas is in December.
+- Translation 1: 聖誕節在十二月。
+- Example 2: I get presents for Christmas.
+- Translation 2: 我聖誕節會收到禮物。
+
+## cousin
+- Chinese: 表堂兄弟姊妹
+- Example 1: I have a lot of cousins.
+- Translation 1: 我有很多堂/表兄弟姊妹。
+- Example 2: My uncle's son is my cousin.
+- Translation 2: 我叔叔的兒子是我的表弟。
+
+## mistake
+- Chinese: 錯誤
+- Example 1: I try not to make a mistake.
+- Translation 1: 我盡量不犯錯。
+- Example 2: I made a mistake on my test.
+- Translation 2: 我考試犯了個錯誤。
+
+## should
+- Chinese: 應該
+- Example 1: I should do my homework first.
+- Translation 1: 我應該先做作業。
+- Example 2: I should brush my teeth now.
+- Translation 2: 我現在應該刷牙了。
+
+## tonight
+- Chinese: 今晚
+- Example 1: I go home late tonight.
+- Translation 1: 我今晚很晚才回家。
+- Example 2: It is getting cold tonight.
+- Translation 2: 今晚會冷一點。
+
+## lonely
+- Chinese: 孤獨
+- Example 1: I am not lonely because I have lots of friends.
+- Translation 1: 我不感到孤獨，因為我有很多朋友。
+- Example 2: That new student is lonely.
+- Translation 2: 那個新來的學生很孤獨。
+
+## plan
+- Chinese: 計劃
+- Example 1: I have a plan to visit Japan.
+- Translation 1: 我計劃去日本旅行。
+- Example 2: I don't have any plans to go to South Korea.
+- Translation 2: 我沒有去韓國的計畫。
+
+## scoop
+- Chinese: 舀
+- Example 1: I want a scoop of vanilla ice cream.
+- Translation 1: 我想要一球香草冰淇淋。
+- Example 2: I have a scoop of ice cream after dinner.
+- Translation 2: 晚餐後我吃了一球冰淇淋。
+
+## bead
+- Chinese: 珠
+- Example 1: There is a bead of dew on that leaf.
+- Translation 1: 葉子上有一顆露珠。
+- Example 2: She has beads on her braid.
+- Translation 2: 她的辮子上戴著珠子。
+
+## silver
+- Chinese: 銀
+- Example 1: My dad's car is silver.
+- Translation 1: 我爸爸的車是銀色的。
+- Example 2: I have a silver dollar from the US.
+- Translation 2: 我有一枚美國銀元。
+
+## earring
+- Chinese: 耳環
+- Example 1: My mom wears earrings.
+- Translation 1: 我媽媽戴耳環。
+- Example 2: Her earrings are pretty.
+- Translation 2: 她的耳環很漂亮。
+
+## feather
+- Chinese: 羽毛
+- Example 1: The feather is white.
+- Translation 1: 羽毛是白色的。
+- Example 2: That bird has beautiful feathers.
+- Translation 2: 那隻鳥的羽毛真漂亮。
+
+## next
+- Chinese: 下一個
+- Example 1: I am next to get on the bus.
+- Translation 1: 我下一個要上車了。
+- Example 2: I'll be 10 years old next month.
+- Translation 2: 我下個月就10歲了。
+
+## turn on
+- Chinese: 開
+- Example 1: Please turn on the light.
+- Translation 1: 請打開燈。
+- Example 2: Turn on the AC, it's too hot.
+- Translation 2: 打開空調，太熱了。
+
+## turn off
+- Chinese: 關
+- Example 1: Please turn off the light.
+- Translation 1: 請關燈。
+- Example 2: Turn off the light when you are done.
+- Translation 2: 用完後請關燈。
 
