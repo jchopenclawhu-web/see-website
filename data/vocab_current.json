@@ -5400,16 +5400,16 @@
     {
       "date": "261217",
       "word": "demand",
-      "chinese": "需求／要求",
+      "chinese": "需求",
       "example_1": "There is a big demand for clean water in summer.",
-      "example_2": "The teacher demanded that we turn off the lights.",
+      "example_2": "The demand for this new game was very high.",
       "trans_1": "夏天人們對乾淨的水有很大的需求。",
-      "trans_2": "老師要求我們把燈關掉。"
+      "trans_2": "這個新遊戲的需求非常大。"
     },
     {
       "date": "261217",
       "word": "contrast",
-      "chinese": "對比／對照",
+      "chinese": "對比",
       "example_1": "The contrast between the two pictures is very clear.",
       "example_2": "The teacher contrasted summer and winter for the class.",
       "trans_1": "兩張圖片之間的對比非常清楚。",
@@ -5463,11 +5463,11 @@
     {
       "date": "261217",
       "word": "manner",
-      "chinese": "舉止／態度",
+      "chinese": "舉止",
       "example_1": "The teacher praised his good manners at the table.",
-      "example_2": "He spoke in a friendly manner to every new student.",
+      "example_2": "He showed good manners when he met the new students.",
       "trans_1": "老師稱讚他在餐桌上的良好舉止。",
-      "trans_2": "他用友善的態度跟每位新同學說話。"
+      "trans_2": "他見到新同學時展現了良好的舉止。"
     },
     {
       "date": "261217",
@@ -5482,10 +5482,10 @@
       "date": "261217",
       "word": "great deals",
       "chinese": "超值／優惠",
-      "example_1": "This shop has great deals on shoes every Friday.",
-      "example_2": "There are great deals of books in the school library.",
-      "trans_1": "這家店每星期五都有鞋子的超值優惠。",
-      "trans_2": "學校圖書館裡有非常多的書。"
+      "example_1": "This shop has great deals every Friday.",
+      "example_2": "We found great deals on shoes because the shop was closing.",
+      "trans_1": "這家店每星期五都有超值優惠。",
+      "trans_2": "因為鞋子行要結束營業，我們找到了超值優惠。"
     }
   ],
   "level4": [
