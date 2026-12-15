@@ -855,14 +855,14 @@
 - Translation 2: 今天你遲到也沒關係。
 
 ## demand
-- Chinese: 需求／要求
+- Chinese: 需求
 - Example 1: There is a big demand for clean water in summer.
 - Translation 1: 夏天人們對乾淨的水有很大的需求。
-- Example 2: The teacher demanded that we turn off the lights.
-- Translation 2: 老師要求我們把燈關掉。
+- Example 2: The demand for this new game was very high.
+- Translation 2: 這個新遊戲的需求非常大。
 
 ## contrast
-- Chinese: 對比／對照
+- Chinese: 對比
 - Example 1: The contrast between the two pictures is very clear.
 - Translation 1: 兩張圖片之間的對比非常清楚。
 - Example 2: The teacher contrasted summer and winter for the class.
@@ -904,11 +904,11 @@
 - Translation 2: 會議期間他被一個電話打斷了。
 
 ## manner
-- Chinese: 舉止／態度
+- Chinese: 舉止
 - Example 1: The teacher praised his good manners at the table.
 - Translation 1: 老師稱讚他在餐桌上的良好舉止。
-- Example 2: He spoke in a friendly manner to every new student.
-- Translation 2: 他用友善的態度跟每位新同學說話。
+- Example 2: He showed good manners when he met the new students.
+- Translation 2: 他見到新同學時展現了良好的舉止。
 
 ## adjust
 - Chinese: 調整
@@ -919,8 +919,8 @@
 
 ## great deals
 - Chinese: 超值／優惠
-- Example 1: This shop has great deals on shoes every Friday.
-- Translation 1: 這家店每星期五都有鞋子的超值優惠。
-- Example 2: There are great deals of books in the school library.
-- Translation 2: 學校圖書館裡有非常多的書。
+- Example 1: This shop has great deals every Friday.
+- Translation 1: 這家店每星期五都有超值優惠。
+- Example 2: We found great deals on shoes because the shop was closing.
+- Translation 2: 因為鞋子行要結束營業，我們找到了超值優惠。
 
