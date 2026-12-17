@@ -269,6 +269,7 @@ const state = {
   spell: [],         // blend mode: expected letters
   placed: [],
   seq: 0,
+  used: {},          // targets already used this run: no repeats
 };
 const S = {
   key: 'see-phonics-game-v1',
@@ -381,11 +382,40 @@ function startGame(mode, pool) {
   state.mode = mode;
   state.pool = pool.filter(p => p.sound);
   state.turn = 0; state.correct = 0; state.hearts = 3; state.seq = 0;
+  state.used = {};
   document.getElementById('result').classList.remove('show');
   document.getElementById('slots').hidden = true;
   document.getElementById('slots').innerHTML = '';
   show('screen-game');
   nextRound();
+}
+
+/* Pick a target the child has NOT met yet this run.
+   The key is what identifies the target: the sound in letter mode, the
+   word in word/blend mode.
+   `extra` is an overflow list used once the main pool is exhausted, so a
+   run of ROUNDS_PER_UNIT rounds never repeats a word even when the unit
+   only holds five of them.
+   If everything is used, the used list is cleared and the pool starts
+   again — but the target that was just played is pushed to the back, so
+   the same word never lands twice in a row. */
+function pickUnseen(cands, keyOf, extra) {
+  const all = extra ? cands.concat(extra) : cands;
+  let fresh = cands.filter(c => !state.used[keyOf(c)]);
+  if (!fresh.length && extra) {
+    // unit words are done -> spill over into the rest of the word list
+    fresh = extra.filter(c => !state.used[keyOf(c)]);
+  }
+  if (!fresh.length) {
+    const last = state.lastKey;
+    state.used = {};
+    fresh = all.filter(c => keyOf(c) !== last);
+    if (!fresh.length) fresh = all;
+  }
+  const pick = fresh[Math.floor(Math.random() * fresh.length)];
+  state.used[keyOf(pick)] = true;
+  state.lastKey = keyOf(pick);
+  return pick;
 }
 
 function shuffle(a) {
@@ -416,7 +446,8 @@ function nextRound() {
   if (state.mode === 'blend') {
     const blends = DATA.blends.filter(b => b.sounds.every(s => s));
     if (!blends.length) { finish(); return; }
-    state.target = blends[Math.floor(Math.random() * blends.length)];
+    // no repeat: each blend word appears once before any comes round again
+    state.target = pickUnseen(blends, b => b.word);
     state.spell = state.target.letters.slice();
     state.placed = [];
     setSay('聽聽看，點字母把這個字拼出來');
@@ -433,7 +464,18 @@ function nextRound() {
   const need = state.mode === 'letter' ? 'sound' : 'word';
   const cands = pool.filter(p => p[need]);
   if (!cands.length) { finish(); return; }
-  state.target = cands[Math.floor(Math.random() * cands.length)];
+  // no repeat: in word mode the key is the WORD, so 'car' (the keyword for
+  // both /r/ and /ɑr/) cannot come up twice in one run. A unit only holds
+  // five words but a run is eight rounds, so the word pool spills over
+  // into the rest of the word list rather than repeating.
+  if (state.mode === 'word') {
+    const unitKeys = {};
+    cands.forEach(p => { unitKeys[p.kw] = 1; });
+    const extra = DATA.sounds.filter(p => p.word && !unitKeys[p.kw]);
+    state.target = pickUnseen(cands, p => p.kw, extra);
+  } else {
+    state.target = pickUnseen(cands, p => p.key);
+  }
 
   if (state.mode === 'letter') {
     setSay('聽這個聲音 — 哪個字母會發這個音？');
@@ -485,8 +527,11 @@ function renderBubbles() {
   } else {
     // the keyword word CONTAINS the sound (it is the marked letter inside
     // it: /l/ -> "ball", /sh/ -> "wish"). A distractor must NOT contain
-    // that sound, otherwise the question has two right answers.
+    // that sound, otherwise the question has two right answers, and must
+    // not be a word already used in this run, otherwise the same word
+    // keeps showing up.
     const others = DATA.sounds.filter(p => p.word && p.kw !== target.kw &&
+      !state.used[p.kw] &&
       !(DATA.word_ipas[p.kw] || []).includes(target.ipa));
     // one bubble per word: 'car' is the keyword for both /r/ and /ɑr/
     const seenW = {};
