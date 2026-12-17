@@ -494,8 +494,12 @@
             font-size: 0.9em;
         }
 
-        /* LINE official account QR. Until the real image is dropped in at
-           images/line-qr.png the placeholder frame shows instead of a broken icon. */
+        /* LINE official account QR.
+           The placeholder frame is the DEFAULT state and the real image is
+           revealed only once it has actually loaded. Relying on an onerror
+           handler instead does not work: with loading="lazy" an off-screen
+           image never attempts to load, so onerror never fires and the
+           placeholder logic never runs. */
         .line-qr {
             margin-top: 1.25rem;
             display: inline-flex;
@@ -505,7 +509,12 @@
         }
 
         .line-qr img {
-            display: block;
+            /* opacity, NOT display:none: a display:none image has no layout box,
+               so with loading="lazy" the browser never intersects it with the
+               viewport, never loads it, and onload never fires. opacity keeps
+               the box (and the lazy load) alive while hiding the pixels. */
+            opacity: 0;
+            transition: opacity 0.2s;
             width: 132px;
             height: 132px;
             object-fit: contain;
@@ -514,11 +523,19 @@
             padding: 6px;
         }
 
-        .line-qr--missing img {
-            display: none;
+        /* the real QR has loaded -> show it and drop the placeholder.
+           Needs two classes so it outranks the plain .line-qr::before rule
+           below, which is otherwise the later rule at equal specificity and
+           would keep the placeholder on screen. */
+        .line-qr--loaded img {
+            opacity: 1;
         }
 
-        .line-qr--missing::before {
+        .line-qr.line-qr--loaded::before {
+            content: none;
+        }
+
+        .line-qr::before {
             content: "LINE 官方帳號\A QR 碼";
             display: flex;
             align-items: center;
@@ -910,10 +927,19 @@
                         </a>
                     </div>
                     <!-- LINE 官方帳號 QR code
-                         Drop the real QR image at images/line-qr.png and it will show
-                         here automatically - nothing else to edit. -->
+                         images/line-qr.png is the official branded QR from
+                         LINE (qr-official.line.me) for the OA @153ekvvf; it
+                         decodes to https://lin.ee/8uFlU8O, which resolves to
+                         line.me/R/ti/p/@153ekvvf. The placeholder frame shows
+                         until the image has actually loaded, so a missing
+                         file never shows a broken-image icon.
+                         loading="lazy" is deliberately NOT used: a lazy image
+                         only fetches once it nears the viewport, so the
+                         placeholder/reveal logic would not settle until the
+                         visitor scrolled to the contact block. The file is a
+                         few KB, so fetch it straight away. -->
                     <div class="line-qr">
-                        <img src="images/line-qr.png" alt="LINE 官方帳號 QR 碼" width="132" height="132" loading="lazy" onerror="this.closest('.line-qr').classList.add('line-qr--missing');">
+                        <img src="images/line-qr.png" alt="LINE 官方帳號 QR 碼" width="132" height="132" decoding="async" onload="this.closest('.line-qr').classList.add('line-qr--loaded');">
                         <p class="line-qr-note">掃描加入 LINE 官方帳號</p>
                     </div>
                 </div>
