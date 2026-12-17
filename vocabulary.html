@@ -11,13 +11,13 @@
     <meta property="og:site_name" content="珊蒂美語教室 S.E.E">
     <meta property="og:title" content="單字表 Vocabulary | 珊蒂美語教室 S.E.E">
     <meta property="og:description" content="Basic 到 Level 4 完整單字表、例句與 Flashcard 練習。">
-    <meta property="og:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
-    <meta property="og:url" content="https://jchopenclawhu-web.github.io/see-website/vocabulary.html">
+    <meta property="og:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <meta property="og:url" content="https://xn--jdyy4wx1d1rh.com/vocabulary.html">
     <meta property="og:locale" content="zh_TW">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="單字表 Vocabulary | 珊蒂美語教室">
     <meta name="twitter:description" content="Basic 到 Level 4 完整單字與 Flashcard 練習。">
-    <meta name="twitter:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
+    <meta property="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
     <title>Vocabulary - 珊蒂美語 | Sandy's Enlighten English</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -265,6 +265,7 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://xn--jdyy4wx1d1rh.com/vocabulary.html">
 </head>
 <body>
     <div class="background-layer"></div>
@@ -324,8 +325,8 @@
                     <div class="flashcard-mode-bar">
                         <span class="mode-label">Start with:</span>
                         <div class="mode-toggle">
-                            <button class="mode-btn active" id="basic-mode-en" onclick="setMode('basic','en')">🇬🇧 English First</button>
-                            <button class="mode-btn" id="basic-mode-zh" onclick="setMode('basic','zh')">🇨🇳 中文先</button>
+                            <button class="mode-btn active" id="basic-mode-en" onclick="setMode('basic','en')">English First</button>
+                            <button class="mode-btn" id="basic-mode-zh" onclick="setMode('basic','zh')">中文先</button>
                         </div>
                     </div>
                     <div class="flashcard" id="basicFlashcard" onclick="flipCard('basic')">
@@ -367,8 +368,8 @@
                     <div class="flashcard-mode-bar">
                         <span class="mode-label">Start with:</span>
                         <div class="mode-toggle">
-                            <button class="mode-btn active" id="level1-mode-en" onclick="setMode('level1','en')">🇬🇧 English First</button>
-                            <button class="mode-btn" id="level1-mode-zh" onclick="setMode('level1','zh')">🇨🇳 中文先</button>
+                            <button class="mode-btn active" id="level1-mode-en" onclick="setMode('level1','en')">English First</button>
+                            <button class="mode-btn" id="level1-mode-zh" onclick="setMode('level1','zh')">中文先</button>
                         </div>
                     </div>
                     <div class="flashcard" id="level1Flashcard" onclick="flipCard('level1')">
@@ -410,8 +411,8 @@
                     <div class="flashcard-mode-bar">
                         <span class="mode-label">Start with:</span>
                         <div class="mode-toggle">
-                            <button class="mode-btn active" id="level2-mode-en" onclick="setMode('level2','en')">🇬🇧 English First</button>
-                            <button class="mode-btn" id="level2-mode-zh" onclick="setMode('level2','zh')">🇨🇳 中文先</button>
+                            <button class="mode-btn active" id="level2-mode-en" onclick="setMode('level2','en')">English First</button>
+                            <button class="mode-btn" id="level2-mode-zh" onclick="setMode('level2','zh')">中文先</button>
                         </div>
                     </div>
                     <div class="flashcard" id="level2Flashcard" onclick="flipCard('level2')">
@@ -453,8 +454,8 @@
                     <div class="flashcard-mode-bar">
                         <span class="mode-label">Start with:</span>
                         <div class="mode-toggle">
-                            <button class="mode-btn active" id="level3-mode-en" onclick="setMode('level3','en')">🇬🇧 English First</button>
-                            <button class="mode-btn" id="level3-mode-zh" onclick="setMode('level3','zh')">🇨🇳 中文先</button>
+                            <button class="mode-btn active" id="level3-mode-en" onclick="setMode('level3','en')">English First</button>
+                            <button class="mode-btn" id="level3-mode-zh" onclick="setMode('level3','zh')">中文先</button>
                         </div>
                     </div>
                     <div class="flashcard" id="level3Flashcard" onclick="flipCard('level3')">
@@ -496,8 +497,8 @@
                     <div class="flashcard-mode-bar">
                         <span class="mode-label">Start with:</span>
                         <div class="mode-toggle">
-                            <button class="mode-btn active" id="level4-mode-en" onclick="setMode('level4','en')">🇬🇧 English First</button>
-                            <button class="mode-btn" id="level4-mode-zh" onclick="setMode('level4','zh')">🇨🇳 中文先</button>
+                            <button class="mode-btn active" id="level4-mode-en" onclick="setMode('level4','en')">English First</button>
+                            <button class="mode-btn" id="level4-mode-zh" onclick="setMode('level4','zh')">中文先</button>
                         </div>
                     </div>
                     <div class="flashcard" id="level4Flashcard" onclick="flipCard('level4')">
@@ -561,9 +562,12 @@
                 const bucket = isArch
                     ? vocabData.archived
                     : {basic:vocabData.basic, level1:vocabData.level1, level2:vocabData.level2, level3:vocabData.level3, level4:vocabData.level4};
-                const counts = ['basic','level1','level2','level3','level4']
-                    .map(k => `${k}=${(bucket[k]||[]).length}`).join(', ');
-                meta.textContent = `${activeSemesterLabel()} · ${counts}`;
+                // Show a clean label for parents, not a debug dump of raw
+                // per-level variables. The per-level counts live on the level
+                // tabs themselves where they are useful.
+                const total = ['basic','level1','level2','level3','level4']
+                    .reduce((n, k) => n + ((bucket[k] || []).length), 0);
+                meta.textContent = `${activeSemesterLabel()} · ${total} words`;
             }
             // Refresh week dropdown + grid + flashcard deck for every level
             if (vocabData) {

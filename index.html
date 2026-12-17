@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,14 +11,55 @@
     <meta property="og:site_name" content="珊蒂美語教室 S.E.E">
     <meta property="og:title" content="珊蒂美語教室 S.E.E | Sandy's Enlighten English Learning Center">
     <meta property="og:description" content="林口快樂學英文 | Happy Learning, Joy from Learning。認識老師、班別介紹、單字表、有聲書、每月歌曲。">
-    <meta property="og:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
-    <meta property="og:url" content="https://jchopenclawhu-web.github.io/see-website/">
+    <meta property="og:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <meta property="og:url" content="https://xn--jdyy4wx1d1rh.com/">
     <meta property="og:locale" content="zh_TW">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="珊蒂美語教室 S.E.E | Sandy's Enlighten English">
     <meta name="twitter:description" content="林口快樂學英文。認識老師、班別介紹、單字表、有聲書、每月歌曲。">
-    <meta name="twitter:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
+    <meta property="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
     <title>珊蒂美語教室 S.E.E | Sandy's Enlighten English Learning Center</title>
+    <!-- LocalBusiness structured data for Google (Rich Results).
+         Address, phones and geo are taken from the contact block below; the geo
+         point was geocoded from 仁愛路二段 630 號.
+         TODO(chun): add "email" and "openingHoursSpecification" once you confirm
+         the school email and the regular class hours. Both are optional for
+         Google's Rich Results test, so the block validates without them. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "@id": "https://xn--jdyy4wx1d1rh.com/#organization",
+      "name": "珊蒂美語教室 S.E.E",
+      "alternateName": "Sandy's Enlighten English Learning Center",
+      "url": "https://xn--jdyy4wx1d1rh.com/",
+      "image": "https://xn--jdyy4wx1d1rh.com/images/sandy.png",
+      "logo": "https://xn--jdyy4wx1d1rh.com/favicon-64.png",
+      "description": "珊蒂美語教室 S.E.E — 林口快樂學英文。自然發音、單字表、有聲書、每月歌曲與 AI 英語助教。",
+      "telephone": "+886-911-128-881",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "仁愛路二段 630 號",
+        "addressLocality": "林口區",
+        "addressRegion": "新北市",
+        "postalCode": "244",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.0794603,
+        "longitude": 121.3713199
+      },
+      "areaServed": [
+        { "@type": "City", "name": "林口區" },
+        { "@type": "City", "name": "新北市" }
+      ],
+      "sameAs": [
+        "https://lin.ee/7XaGaW2",
+        "https://www.facebook.com/1638sandy"
+      ]
+    }
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -269,7 +310,7 @@
         
         .philosophy-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: 1fr;
             gap: 2rem;
             margin-top: 3rem;
         }
@@ -305,7 +346,7 @@
         
         .class-levels {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: 1fr;
             gap: 2rem;
             margin-top: 3rem;
         }
@@ -436,6 +477,70 @@
             color: #F5E9CC;
         }
         
+        .contact-link {
+            color: var(--white);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.55);
+        }
+
+        .contact-link:hover,
+        .contact-link:focus-visible {
+            border-bottom-style: solid;
+            color: #F5E9CC;
+        }
+
+        .contact-link-note {
+            opacity: 0.75;
+            font-size: 0.9em;
+        }
+
+        /* LINE official account QR. Until the real image is dropped in at
+           images/line-qr.png the placeholder frame shows instead of a broken icon. */
+        .line-qr {
+            margin-top: 1.25rem;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .line-qr img {
+            display: block;
+            width: 132px;
+            height: 132px;
+            object-fit: contain;
+            background: var(--white);
+            border-radius: 8px;
+            padding: 6px;
+        }
+
+        .line-qr--missing img {
+            display: none;
+        }
+
+        .line-qr--missing::before {
+            content: "LINE 官方帳號\A QR 碼";
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 132px;
+            height: 132px;
+            padding: 6px;
+            box-sizing: border-box;
+            border: 2px dashed rgba(255, 255, 255, 0.55);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            text-align: center;
+            opacity: 0.85;
+            white-space: pre-line;
+        }
+
+        .line-qr-note {
+            font-size: 0.85rem;
+            opacity: 0.85;
+        }
+
         .social-links {
             display: flex;
             gap: 1rem;
@@ -478,6 +583,15 @@
                the gap and the label size instead of letting the last link clip. */
             .nav-links { gap: 1.25rem; }
             .nav-links a { font-size: 0.95rem; }
+        }
+        /* Four cards per grid (teaching philosophy, class levels) read best as a
+           2x2 block. An auto-fit track left the fourth card alone on its own row
+           at desktop width, which looked like an accident. */
+        @media (min-width: 769px) {
+            .philosophy-grid,
+            .class-levels {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
         }
         @media (max-width: 768px) {
             .menu-toggle {
@@ -561,6 +675,7 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://xn--jdyy4wx1d1rh.com/">
 </head>
 <body>
     <div class="background-layer"></div>
@@ -654,7 +769,7 @@
                     <p>從自然發音到流利溝通，我們都會詳細記錄並提供清晰的成長地圖，讓孩子們的進步能夠被清楚地看見。每個階段都有明確的學習目標和評量標準。</p>
                 </div>
                 <div class="philosophy-card">
-                    <h3>【🇺🇸 美國教育理念 × 🇹🇼 台灣學習需求】</h3>
+                    <h3>【美國教育理念 × 台灣學習需求】</h3>
                     <p>SEE 以美國加州 K-12 核心教材與教學理念為基礎，同時結合台灣孩子在學校學習與升學過程中不可或缺的文法、單字與閱讀訓練。</p>
                     <p>自然發音是基礎，單字是養分，文法是架構，閱讀是理解，而真正的語言運用，才是學習的目的。</p>
                 </div>
@@ -773,21 +888,33 @@
                 <div class="contact-info">
                     <h3>教室位置 Location</h3>
                     <p>台灣 新北市 林口區</p>
-                    <p>仁愛路二段 630 號</p>
+                    <p><a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BB%81%E6%84%9B%E8%B7%AF%E4%BA%8C%E6%AE%B5630%E8%99%9F%20%E6%9E%97%E5%8F%A3%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82" target="_blank" rel="noopener">仁愛路二段 630 號 <span class="contact-link-note">（在地圖開啟）</span></a></p>
+                    <p><a class="contact-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%BB%81%E6%84%9B%E8%B7%AF%E4%BA%8C%E6%AE%B5630%E8%99%9F%20%E6%9E%97%E5%8F%A3%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82" target="_blank" rel="noopener">規劃路線 →</a></p>
                 </div>
                 <div class="contact-info">
                     <h3>連絡電話 Phone</h3>
-                    <p>0911-128-881 (教室)</p>
-                    <p>0912-911-638 (Ms. Sandy)</p>
-                    <p>0933-481-322 (胡先生/John)</p>
+                    <p><a class="contact-link" href="tel:+886911128881">0911-128-881 <span class="contact-link-note">（教室）</span></a></p>
+                    <p><a class="contact-link" href="tel:+886912911638">0912-911-638 <span class="contact-link-note">（Ms. Sandy）</span></a></p>
+                    <p><a class="contact-link" href="tel:+886933481322">0933-481-322 <span class="contact-link-note">（胡先生/John）</span></a></p>
                 </div>
                 <div class="contact-info">
                     <h3>線上預約 Online Booking</h3>
-                    <p>加入我們的 Line 官方帳號</p>
+                    <p>加入我們的 LINE 官方帳號</p>
                     <p>預約免費程度檢測與試聽課程</p>
                     <div class="social-links">
-                        <a href="https://lin.ee/7XaGaW2" target="_blank" title="Line">L</a>
-                        <a href="https://www.facebook.com/1638sandy" target="_blank" title="Facebook">F</a>
+                        <a href="https://lin.ee/7XaGaW2" target="_blank" rel="noopener" title="LINE 官方帳號" aria-label="LINE 官方帳號">
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 5.72 2.13 10.4c0 2.6 1.42 4.93 3.61 6.44l-.9 3.32 3.5-1.79c1.09.3 2.25.47 3.45.47h.25a8.02 8.02 0 0 1-.25-1.62c0-3.5 3.4-6.34 7.59-6.34.27 0 .54.02.8.05-.63-3.19-3.7-5.61-7.39-5.61h-.25z"/><path fill="currentColor" d="M21.86 14.35c0-2.94-2.87-5.32-6.4-5.32-3.53 0-6.4 2.38-6.4 5.32 0 2.94 2.87 5.33 6.4 5.33.71 0 1.4-.1 2.04-.28l2.86 1.47-.75-2.73c1.4-.87 2.25-2.19 2.25-3.79z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/1638sandy" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+                        </a>
+                    </div>
+                    <!-- LINE 官方帳號 QR code
+                         Drop the real QR image at images/line-qr.png and it will show
+                         here automatically - nothing else to edit. -->
+                    <div class="line-qr">
+                        <img src="images/line-qr.png" alt="LINE 官方帳號 QR 碼" width="132" height="132" loading="lazy" onerror="this.closest('.line-qr').classList.add('line-qr--missing');">
+                        <p class="line-qr-note">掃描加入 LINE 官方帳號</p>
                     </div>
                 </div>
             </div>
@@ -796,10 +923,18 @@
 
     <!-- Footer -->
     <footer>
-        <p>Copyright © 2020-2025 Enlighten Learning Center (珊蒂美語教室 S.E.E). All rights reserved.</p>
+        <p>Copyright © 2020-<span id="copyright-year">2026</span> Enlighten Learning Center (珊蒂美語教室 S.E.E). All rights reserved.</p>
     </footer>
 
     <script>
+        // Copyright end year: keep it current without a manual edit each December.
+        // The markup ships with the current year already written in, so the line is
+        // still correct if JavaScript is off; this only refreshes it.
+        (function () {
+            var y = document.getElementById('copyright-year');
+            if (y) y.textContent = String(new Date().getFullYear());
+        })();
+
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {

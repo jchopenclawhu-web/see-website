@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,13 +11,13 @@
     <meta property="og:site_name" content="珊蒂美語教室 S.E.E">
     <meta property="og:title" content="每月歌曲 Monthly Songs | 珊蒂美語教室 S.E.E">
     <meta property="og:description" content="Pre-K 到 Level 4 每個級別的英文歌曲，依月份更新。">
-    <meta property="og:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
-    <meta property="og:url" content="https://jchopenclawhu-web.github.io/see-website/songs.html">
+    <meta property="og:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <meta property="og:url" content="https://xn--jdyy4wx1d1rh.com/songs.html">
     <meta property="og:locale" content="zh_TW">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="每月歌曲 Monthly Songs | 珊蒂美語教室">
     <meta name="twitter:description" content="Pre-K 到 Level 4 每月英文歌曲。">
-    <meta name="twitter:image" content="https://jchopenclawhu-web.github.io/see-website/images/sandy.png">
+    <meta property="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
     <title>每月歌曲 Monthly Songs | 珊蒂美語教室 S.E.E</title>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
     <style>
@@ -337,6 +337,7 @@
             }
         }
 </style>
+    <link rel="canonical" href="https://xn--jdyy4wx1d1rh.com/songs.html">
 </head>
 <body>
     <!-- Navigation -->
@@ -839,7 +840,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>Copyright © 2020-2025 Enlighten Learning Center (珊蒂美語教室 S.E.E). All rights reserved.</p>
+        <p>Copyright © 2020-<span id="copyright-year">2026</span> Enlighten Learning Center (珊蒂美語教室 S.E.E). All rights reserved.</p>
     </footer>
 
     <script>
@@ -927,6 +928,14 @@
                         });
                 }, 50);
             });
+        })();
+
+        // Copyright end year: keep it current without a manual edit each December.
+        // The markup ships with the current year already written in, so the line is
+        // still correct if JavaScript is off; this only refreshes it.
+        (function () {
+            var y = document.getElementById('copyright-year');
+            if (y) y.textContent = String(new Date().getFullYear());
         })();
     </script>
 </body>

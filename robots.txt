@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Static assets and the raw data files the pages fetch at runtime.
+Disallow: /data/
+Disallow: /scripts/
+Disallow: /previews/
+Disallow: /variations/
+
+Sitemap: https://xn--jdyy4wx1d1rh.com/sitemap.xml
