@@ -32,7 +32,7 @@ import sys
 
 ROOT = '/home/coder/see-website'
 VOICE = 'en-US-AriaNeural'   # measured best for these words
-RATE = '-10%'               # a touch slower: the listener is four years old
+DEFAULT_RATE = '-30%'        # deliberately slow: these are read TO a four-year-old
 
 DATA = os.path.join(ROOT, 'data', 'minibooks.json')
 AUDIO = os.path.join(ROOT, 'audio', 'minibooks')
@@ -45,16 +45,18 @@ def slug(word):
     return s or 'word'
 
 
-async def speak(text, path):
+async def speak(text, path, rate):
     import edge_tts
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    await edge_tts.Communicate(text, VOICE, rate=RATE).save(path)
+    await edge_tts.Communicate(text, VOICE, rate=rate).save(path)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--books', default='', help='comma list of books (default: all)')
     ap.add_argument('--force', action='store_true', help='re-render existing files')
+    ap.add_argument('--rate', default=DEFAULT_RATE,
+                    help='TTS speed, e.g. -30%% (default %s); -10%% is normal pace' % DEFAULT_RATE)
     args = ap.parse_args()
 
     data = json.load(open(DATA, encoding='utf-8'))
@@ -72,10 +74,11 @@ def main():
 
     print('sentences: %d to render, %d already exist'
           % (len(todo), sum(len(b['words']) for b in books) - len(todo)))
+    print('rate: %s' % args.rate)
 
     async def run():
         for text, path in todo:
-            await speak(text, path)
+            await speak(text, path, args.rate)
     if todo:
         asyncio.run(run())
     print('done -> %s' % AUDIO)

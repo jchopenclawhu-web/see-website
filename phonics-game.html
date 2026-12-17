@@ -99,6 +99,9 @@ body.playing footer{display:none}
 .play-btn{margin:.35rem auto 0;display:block;border:none;background:#fff;border-radius:999px;padding:.7rem 1.5rem;
   font-family:'Caveat',cursive;font-size:1.6rem;color:var(--brown);cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.14);
   min-width:210px}
+.play-row{display:flex;gap:.5rem;justify-content:center;align-items:center;margin-top:.35rem;flex-wrap:wrap}
+.play-row .play-btn{margin:0}
+.play-btn.slow{border:2px solid var(--gold);min-width:170px;font-size:1.35rem}
 /* short viewports (a phone in landscape, a short laptop window): shrink the
    furniture so the answer bubbles always fit on screen */
 @media (max-height:560px){
@@ -251,7 +254,10 @@ footer{background:var(--brown);color:var(--beige);text-align:center;padding:1.2r
       <div class="prompt-area">
         <div class="say" id="say">聽老師的聲音</div>
         <div class="frame" id="frame" hidden></div>
-        <button class="play-btn" id="play">▶ 再聽一次</button>
+        <div class="play-row" id="play-row">
+          <button class="play-btn" id="play">▶ 再聽一次</button>
+          <button class="play-btn slow" id="play-slow" hidden>🐢 再慢一點</button>
+        </div>
       </div>
       <div class="spell-slots" id="slots" hidden></div>
       <div class="bubbles" id="bubbles"></div>
@@ -304,10 +310,11 @@ DATA.sounds.forEach(s => { byKey[s.key] = s; });
 /* ---------------- audio ---------------- */
 const audio = new Audio();
 audio.preload = 'none';
-function play(src, onend) {
+function play(src, onend, rate) {
   if (!src) return;
   audio.pause();
   audio.src = src;
+  audio.playbackRate = rate || 1;
   audio.currentTime = 0;
   audio.play().catch(() => {});
   if (onend) audio.onended = onend;
@@ -317,6 +324,14 @@ playBtn.addEventListener('click', () => {
   playBtn.classList.add('playing');
   play(currentAudio(), () => playBtn.classList.remove('playing'));
   setTimeout(() => playBtn.classList.remove('playing'), 1200);
+});
+// 🐢 "even slower" — the same clip played at half speed, on demand, so the
+// teacher can slow it down again without re-rendering anything.
+const slowBtn = document.getElementById('play-slow');
+slowBtn.addEventListener('click', () => {
+  slowBtn.classList.add('playing');
+  play(currentAudio(), () => slowBtn.classList.remove('playing'), 0.55);
+  setTimeout(() => slowBtn.classList.remove('playing'), 4000);
 });
 
 /* tiny WebAudio sound effects — no asset files */
@@ -486,6 +501,7 @@ function nextRound() {
     const frame = document.getElementById('frame');
     frame.hidden = false;
     frame.innerHTML = state.target.frame.replace('____', '<span class="blank">&nbsp;</span>');
+    document.getElementById('play-slow').hidden = false;
     document.getElementById('play').classList.add('playing');
     play(state.target.audio, () => document.getElementById('play').classList.remove('playing'));
     setTimeout(() => document.getElementById('play').classList.remove('playing'), 1200);
@@ -494,6 +510,7 @@ function nextRound() {
   }
 
   document.getElementById('frame').hidden = true;
+  document.getElementById('play-slow').hidden = true;
   const pool = state.pool;
   if (state.mode === 'blend') {
     const blends = DATA.blends.filter(b => b.sounds.every(s => s));
