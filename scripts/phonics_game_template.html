@@ -39,6 +39,17 @@ nav{background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.1);position:sticky;top:0;z-
 .hero h1{font-size:2rem;color:var(--brown)}
 .hero p{color:#5d5342;margin-top:.4rem}
 .mode-list{display:grid;gap:1rem;margin-top:1.5rem}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:.7rem;margin-top:1rem}
+.book-btn{background:#fff;border:2px solid #eee4cf;border-radius:16px;padding:.8rem .4rem;cursor:pointer;
+  font-family:'Caveat',cursive;font-size:1.7rem;color:var(--brown);box-shadow:0 3px 8px rgba(0,0,0,.07);
+  display:flex;flex-direction:column;align-items:center;gap:.15rem;transition:transform .15s,border-color .15s}
+.book-btn:hover{transform:translateY(-2px);border-color:var(--gold)}
+.book-btn small{font-family:'Noto Sans TC',sans-serif;font-size:.68rem;color:#9a917f}
+.book-btn.taught{border-color:var(--gold)}
+.book-btn.taught small{color:var(--gold)}
+.frame{font-family:'Caveat',cursive;font-size:1.7rem;color:var(--brown);margin:.25rem auto .1rem;max-width:640px}
+.frame .blank{display:inline-block;min-width:84px;border-bottom:3px dashed var(--gold)}
+.frame .fill{color:var(--green);font-weight:700}
 .mode{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:16px;padding:1rem 1.1rem;
   box-shadow:0 4px 10px rgba(0,0,0,.08);border:2px solid transparent;cursor:pointer;text-align:left;
   font-family:inherit;transition:transform .15s,border-color .15s}
@@ -211,8 +222,14 @@ footer{background:var(--brown);color:var(--beige);text-align:center;padding:1.2r
         <span class="badge">🧩</span>
         <span><b>拼一拼</b><span>聽一個字的每個音，照順序點字母把字拼出來</span>
         <small>Blend the sounds, then spell the word.</small></span>
+        </button>
+      <button class="mode m4" data-mode="minibook">
+        <span class="badge">📖</span>
+        <span><b>小書</b><span>聽一句話，點那個放進空格裡的字</span>
+        <small>Listen to the sentence. Tap the word that goes in the blank.</small></span>
       </button>
     </div>
+    <div id="book-grid" class="book-grid" hidden></div>
     <div class="path" id="path"></div>
     <p style="text-align:center;color:#9a917f;font-size:.82rem;margin-top:1rem">
       錄音：Uncle John 老師 · 珊蒂美語 S.E.E
@@ -233,6 +250,7 @@ footer{background:var(--brown);color:var(--beige);text-align:center;padding:1.2r
       </div>
       <div class="prompt-area">
         <div class="say" id="say">聽老師的聲音</div>
+        <div class="frame" id="frame" hidden></div>
         <button class="play-btn" id="play">▶ 再聽一次</button>
       </div>
       <div class="spell-slots" id="slots" hidden></div>
@@ -261,6 +279,8 @@ const ROUNDS_PER_UNIT = 8;
 const state = {
   mode: 'letter',
   pool: [],          // sound records for this unit
+  rounds: ROUNDS_PER_UNIT,   // how many rounds this run has (a book has 7)
+  book: null,        // minibook mode: the book being played
   turn: 0,
   correct: 0,
   hearts: 3,
@@ -345,7 +365,8 @@ document.getElementById('quit').addEventListener('click', showHome);
 document.getElementById('tohome').addEventListener('click', showHome);
 document.getElementById('again').addEventListener('click', () => {
   document.getElementById('result').classList.remove('show');
-  startGame(state.mode, state.pool);
+  if (state.mode === 'minibook') startGame('minibook', state.book);
+  else startGame(state.mode, state.pool);
 });
 document.querySelector('.menu-toggle').addEventListener('click', () =>
   document.querySelector('.nav-links').classList.toggle('active'));
@@ -374,18 +395,32 @@ function renderPath() {
 }
 function showHome() {
   show('screen-home');
+  const grid = document.getElementById('book-grid');
+  if (grid) grid.hidden = true;
+  const pathEl = document.getElementById('path');
+  if (pathEl) pathEl.hidden = false;
   renderPath();
 }
 
 /* ---------------- game ---------------- */
 function startGame(mode, pool) {
   state.mode = mode;
-  state.pool = pool.filter(p => p.sound);
+  state.rounds = ROUNDS_PER_UNIT;
+  state.book = null;
+  if (mode === 'minibook') {
+    // pool IS the book: one round per word, so the run is exactly the book
+    state.pool = [];
+    state.book = pool;
+    state.rounds = pool.words.length;
+  } else {
+    state.pool = pool.filter(p => p.sound);
+  }
   state.turn = 0; state.correct = 0; state.hearts = 3; state.seq = 0;
   state.used = {};
   document.getElementById('result').classList.remove('show');
   document.getElementById('slots').hidden = true;
   document.getElementById('slots').innerHTML = '';
+  document.getElementById('frame').hidden = true;
   show('screen-game');
   nextRound();
 }
@@ -427,21 +462,38 @@ function shuffle(a) {
 }
 function currentAudio() {
   if (state.mode === 'blend' && state.target) return state.target.audio;
+  if (state.mode === 'minibook' && state.target) return state.target.audio;
   return state.target ? state.target.sound : null;
 }
 function setSay(t) { document.getElementById('say').textContent = t; }
 
 function nextRound() {
   state.turn++;
-  if (state.turn > ROUNDS_PER_UNIT) { finish(); return; }
+  if (state.turn > state.rounds) { finish(); return; }
   state.solved = false;
   state.seq = 0;
   const hud = document.getElementById('count');
-  hud.textContent = state.turn + ' / ' + ROUNDS_PER_UNIT;
+  hud.textContent = state.turn + ' / ' + state.rounds;
   document.getElementById('progbar').style.width =
-    Math.round((state.turn - 1) / ROUNDS_PER_UNIT * 100) + '%';
+    Math.round((state.turn - 1) / state.rounds * 100) + '%';
   document.getElementById('hearts').textContent = '💛'.repeat(Math.max(0, state.hearts)) || '💔';
 
+  // ---- minibook: hear the sentence, tap the word that fills the frame ----
+  if (state.mode === 'minibook') {
+    const book = state.book;
+    state.target = pickUnseen(book.words, w => w.word);
+    setSay('聽句子，點那個放進空格裡的字');
+    const frame = document.getElementById('frame');
+    frame.hidden = false;
+    frame.innerHTML = state.target.frame.replace('____', '<span class="blank">&nbsp;</span>');
+    document.getElementById('play').classList.add('playing');
+    play(state.target.audio, () => document.getElementById('play').classList.remove('playing'));
+    setTimeout(() => document.getElementById('play').classList.remove('playing'), 1200);
+    renderBubbles();
+    return;
+  }
+
+  document.getElementById('frame').hidden = true;
   const pool = state.pool;
   if (state.mode === 'blend') {
     const blends = DATA.blends.filter(b => b.sounds.every(s => s));
@@ -506,7 +558,24 @@ function renderBubbles() {
 
   // build the option set — exactly ONE option may be correct
   let opts = [];
-  if (mode === 'letter') {
+  if (mode === 'minibook') {
+    // The book's words all START with the same letter sound, so the
+    // discrimination is on the rest of the word: 'bat' vs 'bed' vs 'bug'.
+    // Distractors are the book's OWN words, never the target, and never
+    // one already used this run.
+    const others = (state.book ? state.book.words : [])
+      .filter(w => w.word !== target.word && !state.used[w.word])
+      .map(w => w.word);
+    if (others.length < 3) {
+      // book is nearly exhausted (or short): top up with any other book's
+      // words that are not the target
+      (state.book ? state.book.words : []).forEach(w => {
+        if (w.word !== target.word && !others.includes(w.word)) others.push(w.word);
+      });
+    }
+    const distract = shuffle(others.slice()).slice(0, 3);
+    opts = shuffle(distract.concat([target.word]));
+  } else if (mode === 'letter') {
     const tLetter = target.letter;
     const tIpa = target.ipa;
     // A distractor must not SOUND the same as the target (/k/ is spelled
@@ -546,13 +615,14 @@ function renderBubbles() {
   }
 
   const lane = opts.length;
+  const wordish = mode === 'word' || mode === 'minibook';
   opts.forEach((val, i) => {
     const b = document.createElement('div');
-    b.className = 'bubble' + (mode === 'word' ? ' word' : '');
-    const size = mode === 'word' ? 104 : 86;
+    b.className = 'bubble' + (wordish ? ' word' : '');
+    const size = wordish ? 104 : 86;
     b.style.width = size + 'px';
     b.style.height = size + 'px';
-    b.style.fontSize = (mode === 'word' ? 1.2 : 1.9) + 'rem';
+    b.style.fontSize = (wordish ? 1.2 : 1.9) + 'rem';
     b.style.animationDelay = (i * 0.45) + 's';
     b.innerHTML = '<span class="glyph">' + val + '</span>';
     b.dataset.value = val;
@@ -564,13 +634,22 @@ function renderBubbles() {
 function onBubble(el, val) {
   if (state.solved) return;
   const t = state.target;
-  const right = state.mode === 'letter' ? val === t.letter : val === t.kw;
+  const right = state.mode === 'letter' ? val === t.letter
+    : state.mode === 'minibook' ? val === t.word
+    : val === t.kw;
   if (right) {
     state.solved = true;
     state.correct++;
     el.classList.add('pop');
     fx('pop');
     sparkle(el);
+    if (state.mode === 'minibook') {
+      // fill the blank with the word they found
+      const frame = document.getElementById('frame');
+      frame.innerHTML = frame.innerHTML.replace(
+        '<span class="blank">&nbsp;</span>',
+        '<span class="fill">' + val + '</span>');
+    }
     setTimeout(() => { fx('good'); banner('太棒了！'); }, 160);
     setTimeout(nextRound, 1150);
   } else {
@@ -680,12 +759,12 @@ function sparkle(el) {
 
 function finish() {
   document.getElementById('progbar').style.width = '100%';
-  const pct = state.correct / ROUNDS_PER_UNIT;
+  const pct = state.correct / state.rounds;
   const stars = pct >= 0.9 ? 3 : (pct >= 0.6 ? 2 : 1);
   document.getElementById('result-title').textContent = stars === 3 ? '滿分！太厲害了！' : (stars === 2 ? '做得好！' : '再練一次會更好');
   document.getElementById('result-stars').textContent = '⭐'.repeat(stars) + '☆'.repeat(3 - stars);
   document.getElementById('result-text').textContent =
-    '答對 ' + state.correct + ' / ' + ROUNDS_PER_UNIT + ' 題';
+    '答對 ' + state.correct + ' / ' + state.rounds + ' 題';
   document.getElementById('result').classList.add('show');
   // record unit completion for the path (only the unit path marks progress)
   const idx = state.mode === 'letter'
@@ -697,11 +776,35 @@ function finish() {
   renderPath();
 }
 
+/* ---------- minibook picker ---------- */
+function renderBooks() {
+  const host = document.getElementById('book-grid');
+  host.innerHTML = '';
+  const pathEl = document.getElementById('path');
+  if (pathEl) pathEl.hidden = true;
+  const books = DATA.minibooks || [];
+  // the books the class has worked through come first
+  books.slice().sort((a, b) => (b.taught ? 1 : 0) - (a.taught ? 1 : 0))
+    .forEach(book => {
+      const btn = document.createElement('button');
+      btn.className = 'book-btn' + (book.taught ? ' taught' : '');
+      btn.innerHTML = book.letter + '<small>' + (book.taught ? '已上課' : book.words.length + ' 個字') + '</small>';
+      btn.addEventListener('click', () => {
+        host.hidden = true;
+        startGame('minibook', book);
+      });
+      host.appendChild(btn);
+    });
+  host.hidden = false;
+}
+
 document.querySelectorAll('.mode').forEach(b => b.addEventListener('click', () => {
   const mode = b.dataset.mode;
   if (mode === 'blend') {
     const pool = DATA.sounds.filter(s => s.sound);
     startGame('blend', pool);
+  } else if (mode === 'minibook') {
+    renderBooks();
   } else {
     // start at the first unlocked unit that the mode can use
     let idx = DATA.units.findIndex((u, i) => i === 0 || prog.units[i - 1]);

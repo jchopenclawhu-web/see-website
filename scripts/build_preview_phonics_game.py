@@ -33,6 +33,7 @@ def main():
     html = open(os.path.join(ROOT, 'phonics-game.html'), encoding='utf-8').read()
 
     html = html.replace('"audio/phonics/', '"/audio/phonics/')
+    html = html.replace('"audio/minibooks/', '"/audio/minibooks/')
     for p in PAGES:
         html = html.replace('href="%s"' % p, 'href="/%s"' % p)
     html = html.replace('<link rel="icon" href="/favicon.ico" sizes="any">',

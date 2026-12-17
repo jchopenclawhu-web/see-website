@@ -68,7 +68,26 @@ for b in DATA['blends']:
     if len(b['letters']) < 2:
         fails.append(f"blend {b['word']}: fewer than 2 parts")
 
+# ---------- minibook mode ----------
+for book in DATA.get('minibooks', []):
+    words = [w['word'] for w in book['words']]
+    if len(set(words)) != len(words):
+        dup = {w for w in words if words.count(w) > 1}
+        fails.append(f"minibook {book['letter']}: duplicate words in the book {dup}")
+    for w in book['words']:
+        if '____' not in w['frame']:
+            fails.append(f"minibook {book['letter']} {w['word']}: frame has no blank")
+        if w['word'].lower() not in w['sentence'].lower():
+            fails.append(f"minibook {book['letter']} {w['word']}: word missing from its sentence")
+        # the option set is the target + 3 of the book's other words, so a
+        # different word can never be a second right answer — but the target
+        # must be reachable as a bubble (i.e. the book must hold >= 4 words)
+    if len(words) < 4:
+        fails.append(f"minibook {book['letter']}: only {len(words)} words, need 4 for 4 choices")
+
 print(f"sounds={len(sounds)} units={len(DATA['units'])} blends={len(DATA['blends'])}")
+print(f"minibooks={len(DATA.get('minibooks', []))} words="
+      f"{sum(len(b['words']) for b in DATA.get('minibooks', []))}")
 print(f"word_ipas entries={len(DATA['word_ipas'])}")
 if fails:
     print(f"\nFAIL ({len(fails)}):")

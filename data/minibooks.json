@@ -1,0 +1,846 @@
+{
+ "books": [
+  {
+   "letter": "B",
+   "taught": true,
+   "words": [
+    {
+     "word": "bat",
+     "sentence": "This is a bat.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "boy",
+     "sentence": "This is a boy.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "bug",
+     "sentence": "This is a bug.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "bed",
+     "sentence": "This is a bed.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "bike",
+     "sentence": "This is a bike.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "ball",
+     "sentence": "This is a ball.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "baby",
+     "sentence": "This is a baby.",
+     "frame": "This is a ____."
+    }
+   ]
+  },
+  {
+   "letter": "C",
+   "taught": true,
+   "words": [
+    {
+     "word": "cat",
+     "sentence": "I see a cat.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "cup",
+     "sentence": "I see a cup.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "cow",
+     "sentence": "I see a cow.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "car",
+     "sentence": "I see a car.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "can",
+     "sentence": "I see a can.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "cap",
+     "sentence": "I see a cap.",
+     "frame": "I see a ____."
+    },
+    {
+     "word": "cake",
+     "sentence": "I see a cake.",
+     "frame": "I see a ____."
+    }
+   ]
+  },
+  {
+   "letter": "D",
+   "taught": true,
+   "words": [
+    {
+     "word": "dog",
+     "sentence": "That is a dog.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "doll",
+     "sentence": "That is a doll.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "duck",
+     "sentence": "That is a duck.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "deer",
+     "sentence": "That is a deer.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "dress",
+     "sentence": "That is a dress.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "door",
+     "sentence": "That is a door.",
+     "frame": "That is a ____."
+    },
+    {
+     "word": "drum",
+     "sentence": "That is a drum.",
+     "frame": "That is a ____."
+    }
+   ]
+  },
+  {
+   "letter": "F",
+   "taught": true,
+   "words": [
+    {
+     "word": "frog",
+     "sentence": "Can you see the frog?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "farm",
+     "sentence": "Can you see the farm?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "fan",
+     "sentence": "Can you see the fan?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "fox",
+     "sentence": "Can you see the fox?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "fish",
+     "sentence": "Can you see the fish?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "foot",
+     "sentence": "Can you see the foot?",
+     "frame": "Can you see the ____?"
+    },
+    {
+     "word": "fly",
+     "sentence": "Can you see the fly?",
+     "frame": "Can you see the ____?"
+    }
+   ]
+  },
+  {
+   "letter": "G",
+   "taught": false,
+   "words": [
+    {
+     "word": "glue",
+     "sentence": "This is glue.",
+     "frame": "This is ____."
+    },
+    {
+     "word": "girl",
+     "sentence": "This is a girl.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "goat",
+     "sentence": "This is a goat.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "grass",
+     "sentence": "This is grass.",
+     "frame": "This is ____."
+    },
+    {
+     "word": "gift",
+     "sentence": "This is a gift.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "goose",
+     "sentence": "This is a goose.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "garden",
+     "sentence": "This is a garden.",
+     "frame": "This is a ____."
+    }
+   ]
+  },
+  {
+   "letter": "H",
+   "taught": false,
+   "words": [
+    {
+     "word": "hat",
+     "sentence": "Look at this hat.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "ham",
+     "sentence": "Look at this ham.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "hill",
+     "sentence": "Look at this hill.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "hand",
+     "sentence": "Look at this hand.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "house",
+     "sentence": "Look at this house.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "heart",
+     "sentence": "Look at this heart.",
+     "frame": "Look at this ____."
+    },
+    {
+     "word": "hotdog",
+     "sentence": "Look at this hotdog.",
+     "frame": "Look at this ____."
+    }
+   ]
+  },
+  {
+   "letter": "J",
+   "taught": false,
+   "words": [
+    {
+     "word": "jet",
+     "sentence": "See the jet.",
+     "frame": "See the ____."
+    },
+    {
+     "word": "jar",
+     "sentence": "See the jar.",
+     "frame": "See the ____."
+    },
+    {
+     "word": "jelly",
+     "sentence": "See the jelly.",
+     "frame": "See the ____."
+    },
+    {
+     "word": "jeep",
+     "sentence": "See the jeep.",
+     "frame": "See the ____."
+    },
+    {
+     "word": "jacket",
+     "sentence": "See the jacket.",
+     "frame": "See the ____."
+    },
+    {
+     "word": "jump",
+     "sentence": "See her jump.",
+     "frame": "See her ____."
+    },
+    {
+     "word": "jog",
+     "sentence": "See her jog.",
+     "frame": "See her ____."
+    }
+   ]
+  },
+  {
+   "letter": "K",
+   "taught": false,
+   "words": [
+    {
+     "word": "kid",
+     "sentence": "Here is a kid.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "key",
+     "sentence": "Here is a key.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "king",
+     "sentence": "Here is a king.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "kite",
+     "sentence": "Here is a kite.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "kitten",
+     "sentence": "Here is a kitten.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "kangaroo",
+     "sentence": "Here is a kangaroo.",
+     "frame": "Here is a ____."
+    },
+    {
+     "word": "koala",
+     "sentence": "Here is a koala.",
+     "frame": "Here is a ____."
+    }
+   ]
+  },
+  {
+   "letter": "L",
+   "taught": false,
+   "words": [
+    {
+     "word": "log",
+     "sentence": "Look at the log.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "leaf",
+     "sentence": "Look at the leaf.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "lamp",
+     "sentence": "Look at the lamp.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "lamb",
+     "sentence": "Look at the lamb.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "lion",
+     "sentence": "Look at the lion.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "lock",
+     "sentence": "Look at the lock.",
+     "frame": "Look at the ____."
+    },
+    {
+     "word": "lizard",
+     "sentence": "Look at the lizard.",
+     "frame": "Look at the ____."
+    }
+   ]
+  },
+  {
+   "letter": "M",
+   "taught": false,
+   "words": [
+    {
+     "word": "mom",
+     "sentence": "This is my mom.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "map",
+     "sentence": "This is my map.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "mug",
+     "sentence": "This is my mug.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "milk",
+     "sentence": "This is my milk.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "mat",
+     "sentence": "This is my mat.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "mess",
+     "sentence": "This is my mess.",
+     "frame": "This is my ____."
+    },
+    {
+     "word": "mop",
+     "sentence": "This is my mop.",
+     "frame": "This is my ____."
+    }
+   ]
+  },
+  {
+   "letter": "N",
+   "taught": false,
+   "words": [
+    {
+     "word": "net",
+     "sentence": "Do you see the net?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "nut",
+     "sentence": "Do you see the nut?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "note",
+     "sentence": "Do you see the note?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "nose",
+     "sentence": "Do you see the nose?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "nest",
+     "sentence": "Do you see the nest?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "nine",
+     "sentence": "Do you see the nine?",
+     "frame": "Do you see the ____?"
+    },
+    {
+     "word": "nail",
+     "sentence": "Do you see the nail?",
+     "frame": "Do you see the ____?"
+    }
+   ]
+  },
+  {
+   "letter": "P",
+   "taught": false,
+   "words": [
+    {
+     "word": "pet",
+     "sentence": "That is my pet.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "pot",
+     "sentence": "That is my pot.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "pan",
+     "sentence": "That is my pan.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "pen",
+     "sentence": "That is my pen.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "pig",
+     "sentence": "That is my pig.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "park",
+     "sentence": "That is my park.",
+     "frame": "That is my ____."
+    },
+    {
+     "word": "pool",
+     "sentence": "That is my pool.",
+     "frame": "That is my ____."
+    }
+   ]
+  },
+  {
+   "letter": "Q",
+   "taught": false,
+   "words": [
+    {
+     "word": "queen",
+     "sentence": "This is a queen.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "quiet",
+     "sentence": "Be quiet, Queen!",
+     "frame": "Be ____, Queen!"
+    },
+    {
+     "word": "quick",
+     "sentence": "The queen is quick.",
+     "frame": "The queen is ____."
+    },
+    {
+     "word": "duck",
+     "sentence": "This is a duck.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "quack",
+     "sentence": "Quack! Quack!",
+     "frame": "____! Quack!"
+    }
+   ]
+  },
+  {
+   "letter": "R",
+   "taught": false,
+   "words": [
+    {
+     "word": "rat",
+     "sentence": "Do you like the rat?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "ring",
+     "sentence": "Do you like the ring?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "robot",
+     "sentence": "Do you like the robot?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "rose",
+     "sentence": "Do you like the rose?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "rock",
+     "sentence": "Do you like the rock?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "rain",
+     "sentence": "Do you like the rain?",
+     "frame": "Do you like the ____?"
+    },
+    {
+     "word": "rabbit",
+     "sentence": "Do you like the rabbit?",
+     "frame": "Do you like the ____?"
+    }
+   ]
+  },
+  {
+   "letter": "S",
+   "taught": false,
+   "words": [
+    {
+     "word": "sky",
+     "sentence": "I see the sky.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "star",
+     "sentence": "I see the star.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "snow",
+     "sentence": "I see the snow.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "sled",
+     "sentence": "I see the sled.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "sand",
+     "sentence": "I see the sand.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "snake",
+     "sentence": "I see the snake.",
+     "frame": "I see the ____."
+    },
+    {
+     "word": "snail",
+     "sentence": "I see the snail.",
+     "frame": "I see the ____."
+    }
+   ]
+  },
+  {
+   "letter": "T",
+   "taught": false,
+   "words": [
+    {
+     "word": "toy",
+     "sentence": "Here is my toy.",
+     "frame": "Here is my ____."
+    },
+    {
+     "word": "tent",
+     "sentence": "Here is my tent.",
+     "frame": "Here is my ____."
+    },
+    {
+     "word": "tree",
+     "sentence": "Here is my tree.",
+     "frame": "Here is my ____"
+    },
+    {
+     "word": "tub",
+     "sentence": "Here is my tub.",
+     "frame": "Here is my ____."
+    },
+    {
+     "word": "turtle",
+     "sentence": "Here is my turtle.",
+     "frame": "Here is my ____."
+    },
+    {
+     "word": "train",
+     "sentence": "Here is my train.",
+     "frame": "Here is my ____."
+    },
+    {
+     "word": "truck",
+     "sentence": "Here is my truck.",
+     "frame": "Here is my ____."
+    }
+   ]
+  },
+  {
+   "letter": "V",
+   "taught": false,
+   "words": [
+    {
+     "word": "van",
+     "sentence": "The van is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "vet",
+     "sentence": "The vet is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "vase",
+     "sentence": "The vase is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "vine",
+     "sentence": "The vine is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "volcano",
+     "sentence": "The volcano is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "violin",
+     "sentence": "The violin is over there.",
+     "frame": "The ____ is over there."
+    },
+    {
+     "word": "vacuum",
+     "sentence": "the vacuum is over there.",
+     "frame": "the ____ is over there."
+    }
+   ]
+  },
+  {
+   "letter": "W",
+   "taught": false,
+   "words": [
+    {
+     "word": "web",
+     "sentence": "We see the web.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "wasp",
+     "sentence": "We see the wasp.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "wall",
+     "sentence": "We see the wall.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "well",
+     "sentence": "We see the well.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "water",
+     "sentence": "We see the water.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "wand",
+     "sentence": "We see the wand.",
+     "frame": "We see the ____."
+    },
+    {
+     "word": "wagon",
+     "sentence": "We see the wagon.",
+     "frame": "We see the ____."
+    }
+   ]
+  },
+  {
+   "letter": "X",
+   "taught": false,
+   "words": [
+    {
+     "word": "box",
+     "sentence": "This is a box.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "fox",
+     "sentence": "This is a fox.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "ax",
+     "sentence": "This is an ax.",
+     "frame": "This is an ____."
+    },
+    {
+     "word": "ox",
+     "sentence": "This is an ox.",
+     "frame": "This is an ____."
+    },
+    {
+     "word": "six",
+     "sentence": "This is a six.",
+     "frame": "This is a ____."
+    },
+    {
+     "word": "exit",
+     "sentence": "This is an exit.",
+     "frame": "This is an ____."
+    },
+    {
+     "word": "x-ray",
+     "sentence": "This is an x-ray.",
+     "frame": "This is an ____."
+    }
+   ]
+  },
+  {
+   "letter": "Y",
+   "taught": false,
+   "words": [
+    {
+     "word": "yo-yo",
+     "sentence": "Have you seen my yo-yo?",
+     "frame": "Have you seen my ____?"
+    },
+    {
+     "word": "yard",
+     "sentence": "Have you seen my yard?",
+     "frame": "Have you seen my ____?"
+    },
+    {
+     "word": "yarn",
+     "sentence": "Have you seen my yarn?",
+     "frame": "Have you seen my ____?"
+    },
+    {
+     "word": "yak",
+     "sentence": "Have you seen my yak?",
+     "frame": "Have you seen my ____?"
+    },
+    {
+     "word": "yolk",
+     "sentence": "Have you seen my yolk?",
+     "frame": "Have you seen my ____?"
+    },
+    {
+     "word": "yellow",
+     "sentence": "Have you seen my yellow crayon?",
+     "frame": "Have you seen my ____ crayon?"
+    },
+    {
+     "word": "yogurt",
+     "sentence": "Have you seen my yogurt?",
+     "frame": "Have you seen my ____?"
+    }
+   ]
+  },
+  {
+   "letter": "Z",
+   "taught": false,
+   "words": [
+    {
+     "word": "Zack",
+     "sentence": "This is Zack.",
+     "frame": "This is ____."
+    },
+    {
+     "word": "zebra",
+     "sentence": "Where is the zebra?",
+     "frame": "Where is the ____?"
+    },
+    {
+     "word": "zoo",
+     "sentence": "Where is the zoo?",
+     "frame": "Where is the ____?"
+    },
+    {
+     "word": "zipper",
+     "sentence": "Where is the zipper?",
+     "frame": "Where is the ____?"
+    }
+   ]
+  }
+ ],
+ "taught": [
+  "B",
+  "C",
+  "D",
+  "F"
+ ]
+}

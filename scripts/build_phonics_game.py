@@ -37,6 +37,7 @@ from build_phonics_page import (SHORT_V, CONS, DIGRAPHS, LONG, SECTIONS,
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = os.path.join(ROOT, 'phonics-game.html')
+MINIBOOKS = os.path.join(ROOT, 'data', 'minibooks.json')
 
 ROWS = {'short': SHORT_V, 'cons': CONS, 'digraph': DIGRAPHS, 'long': LONG}
 
@@ -186,11 +187,53 @@ def build_blend_words(sounds):
     return words
 
 
+def build_minibooks():
+    """The classroom minibooks, with the sentence audio that backs them.
+
+    Each book is one letter sound and seven words in a fixed sentence
+    frame ("This is a ____."). The game plays the sentence and the child
+    taps the word that fills the frame.
+
+    Audio is one clip per word: the full sentence, built by
+    build_minibook_audio.py. A word whose clip is missing is dropped, so a
+    half-built book never reaches the page.
+    """
+    if not os.path.exists(MINIBOOKS):
+        return []
+    raw = json.load(open(MINIBOOKS, encoding='utf-8'))
+    out = []
+    for b in raw.get('books', []):
+        words = []
+        for w in b.get('words', []):
+            rel = 'audio/minibooks/%s/%s.mp3' % (b['letter'], slug(w['word']))
+            if not os.path.exists(os.path.join(ROOT, rel)):
+                continue
+            words.append({
+                'word': w['word'],
+                'sentence': w['sentence'],
+                'frame': w['frame'],
+                'audio': rel,
+            })
+        if words:
+            out.append({
+                'letter': b['letter'],
+                'taught': bool(b.get('taught')),
+                'words': words,
+            })
+    return out
+
+
+def slug(word):
+    s = re.sub(r'[^a-z0-9]+', '-', word.lower()).strip('-')
+    return s or 'word'
+
+
 def main():
     sounds = collect()
     units = build_units(sounds)
     blends = build_blend_words(sounds)
     word_ipas = build_word_ipas(sounds)
+    minibooks = build_minibooks()
 
     bad = [b['word'] for b in blends if len(b['letters']) != len(b['sounds'])]
     if bad:
@@ -201,6 +244,7 @@ def main():
         'units': [[s['key'] for s in u] for u in units],
         'blends': blends,
         'word_ipas': word_ipas,
+        'minibooks': minibooks,
         'sections': [{'key': k, 'title': t, 'note': n} for k, t, n in SECTIONS],
     }
     data_json = json.dumps(data, ensure_ascii=False)
