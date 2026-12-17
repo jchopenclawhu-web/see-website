@@ -880,7 +880,7 @@
 - Example 1: We saw the small snake slither into the garden bushes.
 - Translation 1: 我們看到那條小蛇溜進了花園的灌木叢裡。
 - Example 2: We watched the garden snake slither quietly through the green grass.
-- Translation 2: 我們看著花園裡的蛇悄無聲息地在綠草叢中滑行。
+- Translation 2: 我們看著花園蛇悄無聲息地在綠草叢中滑行。
 
 ## gibber
 - Chinese: 胡言亂語
@@ -1049,4 +1049,151 @@
 - Translation 1: 新手機有最先進的相機。
 - Example 2: The hospital uses state of the art machines to help sick people.
 - Translation 2: 醫院使用最先進的機器來幫助病人。
+
+## profit
+- Chinese: 利潤
+- Example 1: The little shop made a good profit this month.
+- Translation 1: 這家小商店這個月賺了不錯的利潤。
+- Example 2: The class sold cookies and shared the profit because they wanted new art supplies.
+- Translation 2: 全班賣了餅乾並平分利潤，因為他們想要新的美術用品。
+
+## basement
+- Chinese: 地下室
+- Example 1: Our bikes are safe in the basement during the rain.
+- Translation 1: 下雨時，我們的自行車安全地放在地下室。
+- Example 2: Mother keeps the boxes in the basement so the living room stays clean.
+- Translation 2: 媽媽把箱子放在地下室，好讓客廳保持乾淨。
+
+## strict
+- Chinese: 嚴格的
+- Example 1: Our teacher is strict about homework, but she is kind.
+- Translation 1: 我們的老師對作業很嚴格，但她很和藹。
+- Example 2: The coach has strict rules so that everyone plays fairly at the game.
+- Translation 2: 教練有嚴格的規則，所以每個人在比賽中都能公平地參與。
+
+## otherwise
+- Chinese: 否則
+- Example 1: We must hurry, otherwise we will miss the bus.
+- Translation 1: 我們得快點，不然會錯過公車。
+- Example 2: Please put on your coat, otherwise you will feel cold after school.
+- Translation 2: 請穿上外套，不然放學後你會覺得冷。
+
+## discipline
+- Chinese: 紀律
+- Example 1: Good discipline helps our class work together every day.
+- Translation 1: 良好的紀律讓我們班級每天都能一起合作。
+- Example 2: The teacher praised our discipline because we kept the room quiet all week.
+- Translation 2: 老師表揚我們的紀律，因為我們整週都保持教室安靜。
+
+## intermediate
+- Chinese: 中間的
+- Example 1: My English is at an intermediate level this year.
+- Translation 1: 今年我的英文程度是中等水平。
+- Example 2: He moved to an intermediate class because he was ready for harder work.
+- Translation 2: 他轉到中級班，因為他已準備好更難的課程。
+
+## primary
+- Chinese: 基本的
+- Example 1: The primary reason for running is to stay healthy.
+- Translation 1: 跑步的主要原因是保持健康。
+- Example 2: The primary rule of our game is to keep the ball in your hands.
+- Translation 2: 我們遊戲的主要規則是要把球拿在手裡。
+
+## secondary
+- Chinese: 次要
+- Example 1: Winning the game is a secondary goal for our team.
+- Translation 1: 贏得比賽是我們球隊的次要目標。
+- Example 2: The weather is only a secondary worry because the match will go on.
+- Translation 2: 天氣只是次要的擔心，因為比賽還是會繼續進行。
+
+## damp
+- Chinese: 潮濕
+- Example 1: The basement wall is damp after a rainy day.
+- Translation 1: 下雨過後，地下室的牆壁很潮濕。
+- Example 2: My socks got damp because I played on the wet ground.
+- Translation 2: 因為我在濕地上玩，我的襪子變潮濕了。
+
+## glee
+- Chinese: 高興
+- Example 1: The children shouted with glee when the surprise came.
+- Translation 1: 驚喜到來時，孩子們歡呼起來。
+- Example 2: She danced with glee because her team won the final match.
+- Translation 2: 因為她的隊伍贏了決賽，她開心地跳起舞來。
+
+## ration
+- Chinese: 配給
+- Example 1: Each family received a ration of rice and water.
+- Translation 1: 每個家庭都獲得一份米和水的配給。
+- Example 2: During the storm, the school gave a small ration to every student.
+- Translation 2: 暴風雨期間，學校給每位學生一份少量的配給。
+
+## slip
+- Chinese: 滑
+- Example 1: The wet banana skin made him slip on the floor.
+- Translation 1: 濕掉的香蕉皮讓他在地板上滑倒。
+- Example 2: The paper slipped out of my hand because I was not holding it tight.
+- Translation 2: 紙張從我手上滑走，因為我沒把它拿緊。
+
+## fierce
+- Chinese: 兇猛的
+- Example 1: The fierce dog barked loudly at the mailman.
+- Translation 1: 那隻兇猛的狗對著郵差大聲叫。
+- Example 2: A fierce wind blew the leaves across our street at night.
+- Translation 2: 夜裡一陣兇猛的風把樹葉吹過我們的街道。
+
+## filthy
+- Chinese: 污穢
+- Example 1: The old shoes were filthy after the trip.
+- Translation 1: 旅行後，那雙舊鞋子很骯髒。
+- Example 2: His room is filthy, so his mother asked him to clean it.
+- Translation 2: 他的房間很髒亂，所以媽媽叫他打掃。
+
+## ferocious
+- Chinese: 兇猛
+- Example 1: The ferocious storm pulled down two trees in our park.
+- Translation 1: 那場兇猛暴風吹倒了公園裡的兩棵樹。
+- Example 2: A ferocious dog guarded the shop so that no one could steal the food.
+- Translation 2: 一隻兇猛的狗看守商店，讓沒有人能偷走食物。
+
+## competent
+- Chinese: 勝任的
+- Example 1: She is a competent baker and makes great cakes.
+- Translation 1: 她技術純熟的烘焙師，做了很棒的蛋糕。
+- Example 2: He is competent at repairing bikes, so the class asked him for help.
+- Translation 2: 他很會修理腳踏車，所以全班都請他幫忙。
+
+## respite
+- Chinese: 喘息
+- Example 1: We took a short respite after the long game.
+- Translation 1: 漫長的比賽後，我們短暫休息了一下。
+- Example 2: The rain gave us a respite, so we finished our reading inside.
+- Translation 2: 下雨讓我們得以喘息，所以我們在室內讀完了書。
+
+## unite
+- Chinese: 團結
+- Example 1: The team united to win the match.
+- Translation 1: 隊伍團結起來贏得了比賽。
+- Example 2: People from two schools united to clean up the park after the storm.
+- Translation 2: 暴風雨後，兩所學校的人聯合起來清理公園。
+
+## concentrate
+- Chinese: 集中
+- Example 1: Please concentrate on your writing during the test.
+- Translation 1: 考試時請專注在你的寫作上。
+- Example 2: The school concentrated its money on new computers so the students could study better.
+- Translation 2: 學校把錢集中用在新電腦上，好讓學生能學得更好。
+
+## commitment
+- Chinese: 承諾
+- Example 1: Learning a language takes commitment every single day.
+- Translation 1: 學一門語言需要每天的投入與決心。
+- Example 2: His commitment to the team helped them win the championship match.
+- Translation 2: 他對球隊的付出幫助他們贏得了冠軍賽。
+
+## under the weather
+- Chinese: 身體不適
+- Example 1: My brother is under the weather today, so he stays home.
+- Translation 1: 我哥哥今天身體不適，所以待在家裡。
+- Example 2: She felt under the weather after the long trip, so she rested.
+- Translation 2: 長途旅行後她覺得身體不適，所以休息了。
 

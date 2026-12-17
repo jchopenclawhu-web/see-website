@@ -948,7 +948,7 @@
 ## again
 - Chinese: 再次
 - Example 1: I love to have ice cream again.
-- Translation 1: 我好想再吃一次冰淇淋。
+- Translation 1: 我好想再吃冰淇淋。
 - Example 2: I watch that movie again.
 - Translation 2: 我又看了一遍那部電影。
 
@@ -1069,7 +1069,7 @@
 - Example 1: My mom is awake at 6:00.
 - Translation 1: 我媽媽早上六點就醒了。
 - Example 2: My dad is still awake at 2:00am.
-- Translation 2: 凌晨兩點，我爸爸還沒睡。
+- Translation 2: 凌晨兩點了，我爸爸還沒睡。
 
 ## many
 - Chinese: 許多

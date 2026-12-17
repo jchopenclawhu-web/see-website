@@ -864,7 +864,7 @@
 ## consider
 - Chinese: 考慮
 - Example 1: I will consider a new book to read.
-- Translation 1: 我會考慮找一本新書來讀。
+- Translation 1: 我會考慮讀一本新書。
 - Example 2: Considering it is getting cold, I brought extra clothes for the trip.
 - Translation 2: 考慮到天氣轉冷，我為這次旅行帶了額外的衣服。
 
@@ -1069,7 +1069,7 @@
 - Example 1: I was happy to accept the birthday gift from my friend.
 - Translation 1: 我很高興收到朋友送的生日禮物。
 - Example 2: Our picky cat will only accept belly rubs for exactly three seconds before running away.
-- Translation 2: 我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就會跑開。
+- Translation 2: 我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。
 
 ## university
 - Chinese: 大學
