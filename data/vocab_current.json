@@ -1221,7 +1221,7 @@
       "chinese": "再次",
       "example_1": "I love to have ice cream again.",
       "example_2": "I watch that movie again.",
-      "trans_1": "我好想再吃一次冰淇淋。",
+      "trans_1": "我好想再吃冰淇淋。",
       "trans_2": "我又看了一遍那部電影。"
     },
     {
@@ -1375,7 +1375,7 @@
       "example_1": "My mom is awake at 6:00.",
       "example_2": "My dad is still awake at 2:00am.",
       "trans_1": "我媽媽早上六點就醒了。",
-      "trans_2": "凌晨兩點，我爸爸還沒睡。"
+      "trans_2": "凌晨兩點了，我爸爸還沒睡。"
     },
     {
       "date": "261216",
@@ -1665,7 +1665,7 @@
       "example_1": "I run and play at recess.",
       "example_2": "I love to play at recess.",
       "trans_1": "課間休息時我會跑來跑去玩耍。",
-      "trans_2": "我喜歡在課間休息時玩耍。"
+      "trans_2": "我喜歡課間玩耍。"
     },
     {
       "date": "260918",
@@ -2438,7 +2438,7 @@
       "chinese": "足夠的",
       "example_1": "There is enough water in my bottle.",
       "example_2": "I don't have enough money to buy that toy.",
-      "trans_1": "我的瓶子裡水夠用。",
+      "trans_1": "我的瓶子裡有足夠的水。",
       "trans_2": "我沒有足夠的錢買那個玩具。"
     },
     {
@@ -2447,7 +2447,7 @@
       "chinese": "邀請",
       "example_1": "Let's invite your friends to our home.",
       "example_2": "I want to invite my friends to my party.",
-      "trans_1": "邀請你的朋友來我家玩吧。",
+      "trans_1": "不如邀請你的朋友來我家玩吧。",
       "trans_2": "我想邀請我的朋友們來參加我的派對。"
     },
     {
@@ -3907,7 +3907,7 @@
       "chinese": "考慮",
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
-      "trans_1": "我會考慮找一本新書來讀。",
+      "trans_1": "我會考慮讀一本新書。",
       "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
     },
     {
@@ -4169,7 +4169,7 @@
       "example_1": "I was happy to accept the birthday gift from my friend.",
       "example_2": "Our picky cat will only accept belly rubs for exactly three seconds before running away.",
       "trans_1": "我很高興收到朋友送的生日禮物。",
-      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就會跑開。"
+      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。"
     },
     {
       "date": "261209",
@@ -5206,7 +5206,7 @@
       "example_1": "There are 10 decades in century.",
       "example_2": "AI has become popular this decade.",
       "trans_1": "一個世紀有十個十年。",
-      "trans_2": "人工智慧在本世紀已經變得非常流行。"
+      "trans_2": "人工智慧在本世紀變得非常流行。"
     },
     {
       "date": "261203",
@@ -5295,7 +5295,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他太累了，走不動路了。",
+      "trans_1": "他累得走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
@@ -6621,7 +6621,7 @@
       "example_1": "We saw the small snake slither into the garden bushes.",
       "example_2": "We watched the garden snake slither quietly through the green grass.",
       "trans_1": "我們看到那條小蛇溜進了花園的灌木叢裡。",
-      "trans_2": "我們看著花園裡的蛇悄無聲息地在綠草叢中滑行。"
+      "trans_2": "我們看著花園蛇悄無聲息地在綠草叢中滑行。"
     },
     {
       "date": "261119",
@@ -6838,6 +6838,195 @@
       "example_2": "The hospital uses state of the art machines to help sick people.",
       "trans_1": "新手機有最先進的相機。",
       "trans_2": "醫院使用最先進的機器來幫助病人。"
+    },
+    {
+      "date": "261217",
+      "word": "profit",
+      "chinese": "利潤",
+      "example_1": "The little shop made a good profit this month.",
+      "example_2": "The class sold cookies and shared the profit because they wanted new art supplies.",
+      "trans_1": "這家小商店這個月賺了不錯的利潤。",
+      "trans_2": "全班賣了餅乾並平分利潤，因為他們想要新的美術用品。"
+    },
+    {
+      "date": "261217",
+      "word": "basement",
+      "chinese": "地下室",
+      "example_1": "Our bikes are safe in the basement during the rain.",
+      "example_2": "Mother keeps the boxes in the basement so the living room stays clean.",
+      "trans_1": "下雨時，我們的自行車安全地放在地下室。",
+      "trans_2": "媽媽把箱子放在地下室，好讓客廳保持乾淨。"
+    },
+    {
+      "date": "261217",
+      "word": "strict",
+      "chinese": "嚴格的",
+      "example_1": "Our teacher is strict about homework, but she is kind.",
+      "example_2": "The coach has strict rules so that everyone plays fairly at the game.",
+      "trans_1": "我們的老師對作業很嚴格，但她很和藹。",
+      "trans_2": "教練有嚴格的規則，所以每個人在比賽中都能公平地參與。"
+    },
+    {
+      "date": "261217",
+      "word": "otherwise",
+      "chinese": "否則",
+      "example_1": "We must hurry, otherwise we will miss the bus.",
+      "example_2": "Please put on your coat, otherwise you will feel cold after school.",
+      "trans_1": "我們得快點，不然會錯過公車。",
+      "trans_2": "請穿上外套，不然放學後你會覺得冷。"
+    },
+    {
+      "date": "261217",
+      "word": "discipline",
+      "chinese": "紀律",
+      "example_1": "Good discipline helps our class work together every day.",
+      "example_2": "The teacher praised our discipline because we kept the room quiet all week.",
+      "trans_1": "良好的紀律讓我們班級每天都能一起合作。",
+      "trans_2": "老師表揚我們的紀律，因為我們整週都保持教室安靜。"
+    },
+    {
+      "date": "261217",
+      "word": "intermediate",
+      "chinese": "中間的",
+      "example_1": "My English is at an intermediate level this year.",
+      "example_2": "He moved to an intermediate class because he was ready for harder work.",
+      "trans_1": "今年我的英文程度是中等水平。",
+      "trans_2": "他轉到中級班，因為他已準備好更難的課程。"
+    },
+    {
+      "date": "261217",
+      "word": "primary",
+      "chinese": "基本的",
+      "example_1": "The primary reason for running is to stay healthy.",
+      "example_2": "The primary rule of our game is to keep the ball in your hands.",
+      "trans_1": "跑步的主要原因是保持健康。",
+      "trans_2": "我們遊戲的主要規則是要把球拿在手裡。"
+    },
+    {
+      "date": "261217",
+      "word": "secondary",
+      "chinese": "次要",
+      "example_1": "Winning the game is a secondary goal for our team.",
+      "example_2": "The weather is only a secondary worry because the match will go on.",
+      "trans_1": "贏得比賽是我們球隊的次要目標。",
+      "trans_2": "天氣只是次要的擔心，因為比賽還是會繼續進行。"
+    },
+    {
+      "date": "261217",
+      "word": "damp",
+      "chinese": "潮濕",
+      "example_1": "The basement wall is damp after a rainy day.",
+      "example_2": "My socks got damp because I played on the wet ground.",
+      "trans_1": "下雨過後，地下室的牆壁很潮濕。",
+      "trans_2": "因為我在濕地上玩，我的襪子變潮濕了。"
+    },
+    {
+      "date": "261217",
+      "word": "glee",
+      "chinese": "高興",
+      "example_1": "The children shouted with glee when the surprise came.",
+      "example_2": "She danced with glee because her team won the final match.",
+      "trans_1": "驚喜到來時，孩子們歡呼起來。",
+      "trans_2": "因為她的隊伍贏了決賽，她開心地跳起舞來。"
+    },
+    {
+      "date": "261217",
+      "word": "ration",
+      "chinese": "配給",
+      "example_1": "Each family received a ration of rice and water.",
+      "example_2": "During the storm, the school gave a small ration to every student.",
+      "trans_1": "每個家庭都獲得一份米和水的配給。",
+      "trans_2": "暴風雨期間，學校給每位學生一份少量的配給。"
+    },
+    {
+      "date": "261217",
+      "word": "slip",
+      "chinese": "滑",
+      "example_1": "The wet banana skin made him slip on the floor.",
+      "example_2": "The paper slipped out of my hand because I was not holding it tight.",
+      "trans_1": "濕掉的香蕉皮讓他在地板上滑倒。",
+      "trans_2": "紙張從我手上滑走，因為我沒把它拿緊。"
+    },
+    {
+      "date": "261217",
+      "word": "fierce",
+      "chinese": "兇猛的",
+      "example_1": "The fierce dog barked loudly at the mailman.",
+      "example_2": "A fierce wind blew the leaves across our street at night.",
+      "trans_1": "那隻兇猛的狗對著郵差大聲叫。",
+      "trans_2": "夜裡一陣兇猛的風把樹葉吹過我們的街道。"
+    },
+    {
+      "date": "261217",
+      "word": "filthy",
+      "chinese": "污穢",
+      "example_1": "The old shoes were filthy after the trip.",
+      "example_2": "His room is filthy, so his mother asked him to clean it.",
+      "trans_1": "旅行後，那雙舊鞋子很骯髒。",
+      "trans_2": "他的房間很髒亂，所以媽媽叫他打掃。"
+    },
+    {
+      "date": "261217",
+      "word": "ferocious",
+      "chinese": "兇猛",
+      "example_1": "The ferocious storm pulled down two trees in our park.",
+      "example_2": "A ferocious dog guarded the shop so that no one could steal the food.",
+      "trans_1": "那場兇猛暴風吹倒了公園裡的兩棵樹。",
+      "trans_2": "一隻兇猛的狗看守商店，讓沒有人能偷走食物。"
+    },
+    {
+      "date": "261217",
+      "word": "competent",
+      "chinese": "勝任的",
+      "example_1": "She is a competent baker and makes great cakes.",
+      "example_2": "He is competent at repairing bikes, so the class asked him for help.",
+      "trans_1": "她技術純熟的烘焙師，做了很棒的蛋糕。",
+      "trans_2": "他很會修理腳踏車，所以全班都請他幫忙。"
+    },
+    {
+      "date": "261217",
+      "word": "respite",
+      "chinese": "喘息",
+      "example_1": "We took a short respite after the long game.",
+      "example_2": "The rain gave us a respite, so we finished our reading inside.",
+      "trans_1": "漫長的比賽後，我們短暫休息了一下。",
+      "trans_2": "下雨讓我們得以喘息，所以我們在室內讀完了書。"
+    },
+    {
+      "date": "261217",
+      "word": "unite",
+      "chinese": "團結",
+      "example_1": "The team united to win the match.",
+      "example_2": "People from two schools united to clean up the park after the storm.",
+      "trans_1": "隊伍團結起來贏得了比賽。",
+      "trans_2": "暴風雨後，兩所學校的人聯合起來清理公園。"
+    },
+    {
+      "date": "261217",
+      "word": "concentrate",
+      "chinese": "集中",
+      "example_1": "Please concentrate on your writing during the test.",
+      "example_2": "The school concentrated its money on new computers so the students could study better.",
+      "trans_1": "考試時請專注在你的寫作上。",
+      "trans_2": "學校把錢集中用在新電腦上，好讓學生能學得更好。"
+    },
+    {
+      "date": "261217",
+      "word": "commitment",
+      "chinese": "承諾",
+      "example_1": "Learning a language takes commitment every single day.",
+      "example_2": "His commitment to the team helped them win the championship match.",
+      "trans_1": "學一門語言需要每天的投入與決心。",
+      "trans_2": "他對球隊的付出幫助他們贏得了冠軍賽。"
+    },
+    {
+      "date": "261217",
+      "word": "under the weather",
+      "chinese": "身體不適",
+      "example_1": "My brother is under the weather today, so he stays home.",
+      "example_2": "She felt under the weather after the long trip, so she rested.",
+      "trans_1": "我哥哥今天身體不適，所以待在家裡。",
+      "trans_2": "長途旅行後她覺得身體不適，所以休息了。"
     }
   ],
   "current_label": "2026 Fall"
