@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>發音遊戲 Phonics Game | 珊蒂美語 S.E.E</title>
+<meta name="description" content="珊蒂美語自然發音小遊戲：聽聲音、點泡泡、拼單字。給 Pre-K 到 Level 1 的孩子玩。">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brown:#766448; --gold:#8C6A2C; --beige:#F7F4EE; --ink:#333;
+  --green:#58A55C; --red:#D1603D; --blue:#4A7FB5;
+  --sky1:#BFE3F5; --sky2:#EAF6FC; --grass:#8FCB8F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:var(--sky2);overflow-x:hidden}
+nav{background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.1);position:sticky;top:0;z-index:1000}
+.nav-container{max-width:1200px;margin:0 auto;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.4rem;color:var(--brown);text-decoration:none;font-weight:700}
+.logo span{color:var(--gold);font-size:1rem}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--ink);font-weight:500}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--brown)}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--brown)}
+
+/* ---------- screen scaffolding ---------- */
+.screen{display:none}
+.screen.active{display:block}
+.wrap{max-width:900px;margin:0 auto;padding:1.5rem 1rem 3rem}
+
+/* ---------- home ---------- */
+.hero{text-align:center;padding:2rem 1rem 1rem}
+.mascot{width:130px;height:130px;display:block;margin:0 auto .5rem;animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.hero h1{font-size:2rem;color:var(--brown)}
+.hero p{color:#5d5342;margin-top:.4rem}
+.mode-list{display:grid;gap:1rem;margin-top:1.5rem}
+.mode{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:16px;padding:1rem 1.1rem;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);border:2px solid transparent;cursor:pointer;text-align:left;
+  font-family:inherit;transition:transform .15s,border-color .15s}
+.mode:hover{transform:translateY(-2px);border-color:var(--gold)}
+.mode .badge{width:56px;height:56px;flex:0 0 56px;border-radius:50%;display:grid;place-items:center;
+  font-size:1.7rem;color:#fff}
+.m1 .badge{background:var(--gold)} .m2 .badge{background:var(--blue)} .m3 .badge{background:var(--green)}
+.mode b{display:block;color:var(--brown);font-size:1.05rem}
+.mode span{font-size:.86rem;color:#777}
+.mode small{display:block;color:#a49a86;font-size:.76rem;margin-top:.15rem}
+.back-link{display:inline-flex;align-items:center;gap:.35rem;color:var(--brown);text-decoration:none;
+  font-size:.9rem;margin:.25rem 0 1rem;font-weight:500}
+
+/* ---------- level path ---------- */
+.path{position:relative;padding:1rem 0 2rem}
+.unit{display:flex;align-items:center;gap:1rem;margin-bottom:.9rem}
+.unit:nth-child(even){flex-direction:row-reverse}
+.node{width:64px;height:64px;flex:0 0 64px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 9px rgba(0,0,0,.16);
+  display:grid;place-items:center;font-size:1.3rem;font-weight:700;color:#fff;cursor:pointer;
+  background:var(--brown);transition:transform .15s}
+.node:hover{transform:scale(1.07)}
+.node.locked{background:#cfc7b8;cursor:not-allowed;box-shadow:none}
+.node.done{background:var(--green)}
+.node.now{background:var(--gold);animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(140,106,44,.5)}50%{box-shadow:0 0 0 12px rgba(140,106,44,0)}}
+.unit .letters{font-family:'Caveat',cursive;font-size:1.5rem;color:var(--brown);background:rgba(255,255,255,.85);
+  padding:.35rem .8rem;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.07)}
+.unit .letters small{display:block;font-family:'Noto Sans TC',sans-serif;font-size:.72rem;color:#9a917f;font-weight:400}
+
+/* ---------- game stage ---------- */
+body.playing{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+body.playing nav{position:static;flex:0 0 auto}
+body.playing footer{display:none}
+.game-wrap{display:flex;flex-direction:column;flex:1;min-height:0;padding:.4rem .8rem .8rem;gap:.35rem}
+.stage{position:relative;flex:1;min-height:0;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;
+  background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 62%,var(--grass) 62%,var(--grass) 100%);
+  box-shadow:inset 0 -40px 60px rgba(0,0,0,.06)}
+.hud{display:flex;align-items:center;gap:.75rem;padding:.7rem .9rem;background:rgba(255,255,255,.75);
+  backdrop-filter:blur(4px)}
+.hud .hearts{font-size:1.3rem;letter-spacing:.1rem}
+.hud .prog{flex:1;height:12px;background:#e2dccc;border-radius:999px;overflow:hidden}
+.hud .prog i{display:block;height:100%;width:0;background:var(--green);border-radius:999px;transition:width .3s}
+.hud .count{font-weight:700;color:var(--brown);font-size:.95rem}
+.hud button{background:none;border:none;font-size:1.4rem;cursor:pointer;line-height:1}
+.prompt-area{padding:.8rem 1rem .2rem;text-align:center;flex:0 0 auto}
+.prompt-area .say{font-family:'Noto Sans TC',sans-serif;font-size:1rem;color:var(--brown)}
+.play-btn{margin:.35rem auto 0;display:block;border:none;background:#fff;border-radius:999px;padding:.7rem 1.5rem;
+  font-family:'Caveat',cursive;font-size:1.6rem;color:var(--brown);cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.14);
+  min-width:210px}
+/* short viewports (a phone in landscape, a short laptop window): shrink the
+   furniture so the answer bubbles always fit on screen */
+@media (max-height:560px){
+  .prompt-area{padding:.3rem .8rem 0}
+  .prompt-area .say{font-size:.85rem}
+  .play-btn{padding:.4rem 1.1rem;font-size:1.2rem;min-width:150px;margin-top:.15rem}
+  .hud{padding:.4rem .7rem}
+  .bubbles{padding:.5rem .6rem .8rem;gap:.6rem}
+  .bubble{width:66px!important;height:66px!important;font-size:1.4rem!important}
+  .bubble.word{font-size:1rem!important}
+  .spell-slots{padding:.3rem 1rem}
+  .slot{width:48px;height:56px;font-size:1.7rem}
+  .tray-btn{width:50px;height:50px;font-size:1.5rem}
+  .letter-tray{padding:.5rem}
+}
+.play-btn:active{transform:scale(.96)}
+.play-btn.playing{background:var(--gold);color:#fff}
+
+/* bubbles — they float in place, they never leave the screen, so a child
+   can always see and tap every option */
+.bubbles{margin-top:auto;display:flex;justify-content:center;align-items:flex-end;gap:1.1rem;
+  padding:1rem 1rem 1.4rem;flex-wrap:wrap}
+.bubble{pointer-events:auto;border-radius:50%;display:grid;place-items:center;pointer-events:auto;
+  font-family:'Caveat',cursive;font-weight:700;color:var(--brown);background:rgba(255,255,255,.95);
+  box-shadow:inset -6px -8px 14px rgba(0,0,0,.07),0 6px 14px rgba(0,0,0,.14);cursor:pointer;
+  animation:float 3.4s ease-in-out infinite;border:3px solid rgba(255,255,255,.85)}
+.bubble.word{font-family:'Noto Sans TC',sans-serif;font-weight:700}
+.bubble .glyph{pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.bubble.pop{animation:pop .34s ease-out forwards}
+@keyframes pop{to{transform:scale(1.7);opacity:0}}
+.bubble.bad{animation:shake .42s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+
+/* feedback banner */
+.banner{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);font-size:2.4rem;font-weight:700;
+  color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.18);pointer-events:none;opacity:0;z-index:20}
+.banner.show{animation:pop-in .8s ease-out}
+@keyframes pop-in{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+
+/* sparkles */
+.spark{position:absolute;pointer-events:none;width:12px;height:12px;z-index:15;animation:spark .7s ease-out forwards}
+@keyframes spark{from{transform:scale(1);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+
+/* blend mode */
+.spell-slots{display:flex;justify-content:center;gap:.5rem;padding:.6rem 1rem;flex-wrap:wrap}
+.slot{width:62px;height:72px;border-radius:14px;background:rgba(255,255,255,.9);display:grid;place-items:center;
+  font-family:'Caveat',cursive;font-size:2.2rem;color:var(--brown);box-shadow:0 3px 8px rgba(0,0,0,.12);border-bottom:4px solid #e3dac7}
+.letter-tray{display:flex;justify-content:center;gap:.6rem;padding:1rem;flex-wrap:wrap;width:100%}
+.tray-btn{width:64px;height:64px;border-radius:16px;background:#fff;border:none;font-family:'Caveat',cursive;font-size:2rem;
+  color:var(--brown);box-shadow:0 4px 0 #d9cfb8;cursor:pointer}
+.tray-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #d9cfb8}
+
+/* result */
+.result{position:absolute;inset:0;background:rgba(255,255,255,.94);display:none;place-items:center;text-align:center;z-index:30;padding:1.5rem}
+.result.show{display:grid}
+.result h2{font-size:2rem;color:var(--brown);margin-bottom:.3rem}
+.result p{color:#666;margin-bottom:1rem}
+.result .stars{font-size:2.4rem;letter-spacing:.2rem;margin-bottom:.8rem}
+.result button{border:none;background:var(--gold);color:#fff;font-family:'Noto Sans TC',sans-serif;font-size:1rem;
+  padding:.7rem 1.6rem;border-radius:999px;cursor:pointer;margin:0 .3rem}
+.result button.ghost{background:#e6ddcb;color:var(--brown)}
+footer{background:var(--brown);color:var(--beige);text-align:center;padding:1.2rem;font-size:.85rem}
+@media (max-width:768px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;width:100%;background:rgba(118,100,72,.98);flex-direction:column;padding:1rem;gap:1rem}
+  .nav-links.active{display:flex}.nav-links a{color:var(--beige)}.menu-toggle{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  .bubble{animation:none}.mascot{animation:none}.node.now{animation:none}
+  .bubble.bad,.bubble.pop{animation:none}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-container">
+    <a href="index.html" class="logo">珊蒂美語 <span>S.E.E</span></a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="vocabulary.html">單字表</a></li>
+      <li><a href="phonics.html">自然發音</a></li>
+      <li><a href="phonics-game.html" aria-current="page">發音遊戲</a></li>
+      <li><a href="audiobooks.html">有聲書</a></li>
+      <li><a href="songs.html">每月歌曲</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ======================= HOME ======================= -->
+<section id="screen-home" class="screen active">
+  <div class="hero">
+    <svg class="mascot" viewBox="0 0 100 100" aria-label="SEE 小鳥老師">
+      <ellipse cx="50" cy="58" rx="34" ry="32" fill="#F0D9A8"/>
+      <ellipse cx="50" cy="66" rx="22" ry="22" fill="#FBF0D6"/>
+      <circle cx="38" cy="48" r="13" fill="#fff"/><circle cx="62" cy="48" r="13" fill="#fff"/>
+      <circle cx="38" cy="49" r="7" fill="#3A2E1C"/><circle cx="62" cy="49" r="7" fill="#3A2E1C"/>
+      <circle cx="35" cy="46" r="2.4" fill="#fff"/><circle cx="59" cy="46" r="2.4" fill="#fff"/>
+      <path d="M50 56 L44 64 L56 64 Z" fill="#E0A93B"/>
+      <path d="M16 42 L4 30 L20 34 Z" fill="#D9BE84"/>
+      <path d="M84 42 L96 30 L80 34 Z" fill="#D9BE84"/>
+      <path d="M50 24 q-4-10 2-12 q2 6 4 8" fill="#D9BE84"/>
+      <path d="M42 88 h16 M50 84 v6" stroke="#C79A46" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <h1>自然發音小遊戲</h1>
+    <p>聽老師的聲音，點對的泡泡 · Tap to hear, tap to pop</p>
+  </div>
+  <div class="wrap" style="padding-top:0">
+    <div class="mode-list">
+      <button class="mode m1" data-mode="letter">
+        <span class="badge">🔊</span>
+        <span><b>泡泡音</b><span>聽一個聲音，點那個發出這個聲音的字母</span>
+        <small>Heard a sound? Pop the letter that makes it.</small></span>
+      </button>
+      <button class="mode m2" data-mode="word">
+        <span class="badge">🍎</span>
+        <span><b>例字</b><span>聽一個聲音，點那個裡面有這個聲音的字</span>
+        <small>Heard a sound? Pop the word that has that sound in it.</small></span>
+      </button>
+      <button class="mode m3" data-mode="blend">
+        <span class="badge">🧩</span>
+        <span><b>拼一拼</b><span>聽一個字的每個音，照順序點字母把字拼出來</span>
+        <small>Blend the sounds, then spell the word.</small></span>
+      </button>
+    </div>
+    <div class="path" id="path"></div>
+    <p style="text-align:center;color:#9a917f;font-size:.82rem;margin-top:1rem">
+      錄音：Uncle John 老師 · 珊蒂美語 S.E.E
+    </p>
+  </div>
+</section>
+
+<!-- ======================= GAME ======================= -->
+<section id="screen-game" class="screen">
+  <div class="game-wrap">
+    <a href="#" class="back-link" id="back-link">← 回首頁</a>
+    <div class="stage">
+      <div class="hud">
+        <span class="hearts" id="hearts">💛💛💛</span>
+        <div class="prog"><i id="progbar"></i></div>
+        <span class="count" id="count">1 / 8</span>
+        <button id="quit" title="回首頁" aria-label="回首頁">✕</button>
+      </div>
+      <div class="prompt-area">
+        <div class="say" id="say">聽老師的聲音</div>
+        <button class="play-btn" id="play">▶ 再聽一次</button>
+      </div>
+      <div class="spell-slots" id="slots" hidden></div>
+      <div class="bubbles" id="bubbles"></div>
+      <div class="banner" id="banner"></div>
+      <div class="result" id="result">
+        <div>
+          <h2 id="result-title">太棒了！</h2>
+          <div class="stars" id="result-stars">⭐⭐⭐</div>
+          <p id="result-text"></p>
+          <button id="again">再玩一次</button>
+          <button class="ghost" id="tohome">回首頁</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 珊蒂美語 Sandy's Enlighten English Learning Center</footer>
+
+<script>
+const DATA = {"sounds": [{"key": "a", "section": "short", "section_title": "短母音 Short Vowels", "ipa": "/æ/", "letter": "a", "kw": "at", "kw_html": "<em class=\"mk\">a</em>t", "sound": "audio/phonics/sounds/a.mp3", "word": "audio/phonics/words/at.mp3", "team": false}, {"key": "i", "section": "short", "section_title": "短母音 Short Vowels", "ipa": "/ɪ/", "letter": "i", "kw": "it", "kw_html": "<em class=\"mk\">i</em>t", "sound": "audio/phonics/sounds/i.mp3", "word": "audio/phonics/words/it.mp3", "team": false}, {"key": "o", "section": "short", "section_title": "短母音 Short Vowels", "ipa": "/ɑ/", "letter": "o", "kw": "hot", "kw_html": "h<em class=\"mk\">o</em>t", "sound": "audio/phonics/sounds/o.mp3", "word": "audio/phonics/words/hot.mp3", "team": false}, {"key": "u", "section": "short", "section_title": "短母音 Short Vowels", "ipa": "/ʌ/", "letter": "u", "kw": "up", "kw_html": "<em class=\"mk\">u</em>p", "sound": "audio/phonics/sounds/u.mp3", "word": "audio/phonics/words/up.mp3", "team": false}, {"key": "e", "section": "short", "section_title": "短母音 Short Vowels", "ipa": "/ɛ/", "letter": "e", "kw": "egg", "kw_html": "<em class=\"mk\">e</em>gg", "sound": "audio/phonics/sounds/e.mp3", "word": "audio/phonics/words/egg.mp3", "team": false}, {"key": "b", "section": "cons", "section_title": "子音 Consonants", "ipa": "/b/", "letter": "b", "kw": "bat", "kw_html": "<em class=\"mk\">b</em>at", "sound": "audio/phonics/sounds/b.mp3", "word": "audio/phonics/words/bat.mp3", "team": false}, {"key": "c", "section": "cons", "section_title": "子音 Consonants", "ipa": "/k/", "letter": "c", "kw": "cat", "kw_html": "<em class=\"mk\">c</em>at", "sound": "audio/phonics/sounds/c.mp3", "word": "audio/phonics/words/cat.mp3", "team": false}, {"key": "d", "section": "cons", "section_title": "子音 Consonants", "ipa": "/d/", "letter": "d", "kw": "dog", "kw_html": "<em class=\"mk\">d</em>og", "sound": "audio/phonics/sounds/d.mp3", "word": "audio/phonics/words/dog.mp3", "team": false}, {"key": "f", "section": "cons", "section_title": "子音 Consonants", "ipa": "/f/", "letter": "f", "kw": "off", "kw_html": "o<em class=\"mk\">ff</em>", "sound": "audio/phonics/sounds/f.mp3", "word": "audio/phonics/words/off.mp3", "team": false}, {"key": "g", "section": "cons", "section_title": "子音 Consonants", "ipa": "/g/", "letter": "g", "kw": "go", "kw_html": "<em class=\"mk\">g</em>o", "sound": "audio/phonics/sounds/g.mp3", "word": "audio/phonics/words/go.mp3", "team": false}, {"key": "h", "section": "cons", "section_title": "子音 Consonants", "ipa": "/h/", "letter": "h", "kw": "hat", "kw_html": "<em class=\"mk\">h</em>at", "sound": "audio/phonics/sounds/h.mp3", "word": "audio/phonics/words/hat.mp3", "team": false}, {"key": "j", "section": "cons", "section_title": "子音 Consonants", "ipa": "/dʒ/", "letter": "j", "kw": "jet", "kw_html": "<em class=\"mk\">j</em>et", "sound": "audio/phonics/sounds/j.mp3", "word": "audio/phonics/words/jet.mp3", "team": false}, {"key": "k", "section": "cons", "section_title": "子音 Consonants", "ipa": "/k/", "letter": "k", "kw": "kid", "kw_html": "<em class=\"mk\">k</em>id", "sound": "audio/phonics/sounds/k.mp3", "word": "audio/phonics/words/kid.mp3", "team": false}, {"key": "l", "section": "cons", "section_title": "子音 Consonants", "ipa": "/l/", "letter": "l", "kw": "ball", "kw_html": "ba<em class=\"mk\">ll</em>", "sound": "audio/phonics/sounds/l.mp3", "word": "audio/phonics/words/ball.mp3", "team": false}, {"key": "m", "section": "cons", "section_title": "子音 Consonants", "ipa": "/m/", "letter": "m", "kw": "ram", "kw_html": "ra<em class=\"mk\">m</em>", "sound": "audio/phonics/sounds/m.mp3", "word": "audio/phonics/words/ram.mp3", "team": false}, {"key": "n", "section": "cons", "section_title": "子音 Consonants", "ipa": "/n/", "letter": "n", "kw": "sun", "kw_html": "su<em class=\"mk\">n</em>", "sound": "audio/phonics/sounds/n.mp3", "word": "audio/phonics/words/sun.mp3", "team": false}, {"key": "p", "section": "cons", "section_title": "子音 Consonants", "ipa": "/p/", "letter": "p", "kw": "pig", "kw_html": "<em class=\"mk\">p</em>ig", "sound": "audio/phonics/sounds/p.mp3", "word": "audio/phonics/words/pig.mp3", "team": false}, {"key": "q", "section": "cons", "section_title": "子音 Consonants", "ipa": "/kw/", "letter": "q", "kw": "queen", "kw_html": "<em class=\"mk\">qu</em>een", "sound": "audio/phonics/sounds/q.mp3", "word": "audio/phonics/words/queen.mp3", "team": false}, {"key": "r", "section": "cons", "section_title": "子音 Consonants", "ipa": "/r/", "letter": "r", "kw": "car", "kw_html": "ca<em class=\"mk\">r</em>", "sound": "audio/phonics/sounds/r.mp3", "word": "audio/phonics/words/car.mp3", "team": false}, {"key": "s", "section": "cons", "section_title": "子音 Consonants", "ipa": "/s/", "letter": "s", "kw": "bus", "kw_html": "bu<em class=\"mk\">s</em>", "sound": "audio/phonics/sounds/s.mp3", "word": "audio/phonics/words/bus.mp3", "team": false}, {"key": "t", "section": "cons", "section_title": "子音 Consonants", "ipa": "/t/", "letter": "t", "kw": "top", "kw_html": "<em class=\"mk\">t</em>op", "sound": "audio/phonics/sounds/t.mp3", "word": "audio/phonics/words/top.mp3", "team": false}, {"key": "v", "section": "cons", "section_title": "子音 Consonants", "ipa": "/v/", "letter": "v", "kw": "save", "kw_html": "sa<em class=\"mk\">v</em>e", "sound": "audio/phonics/sounds/v.mp3", "word": "audio/phonics/words/save.mp3", "team": false}, {"key": "w", "section": "cons", "section_title": "子音 Consonants", "ipa": "/w/", "letter": "w", "kw": "web", "kw_html": "<em class=\"mk\">w</em>eb", "sound": "audio/phonics/sounds/w.mp3", "word": "audio/phonics/words/web.mp3", "team": false}, {"key": "x", "section": "cons", "section_title": "子音 Consonants", "ipa": "/ks/", "letter": "x", "kw": "box", "kw_html": "bo<em class=\"mk\">x</em>", "sound": "audio/phonics/sounds/x.mp3", "word": "audio/phonics/words/box.mp3", "team": false}, {"key": "y", "section": "cons", "section_title": "子音 Consonants", "ipa": "/j/", "letter": "y", "kw": "yes", "kw_html": "<em class=\"mk\">y</em>es", "sound": "audio/phonics/sounds/y.mp3", "word": "audio/phonics/words/yes.mp3", "team": false}, {"key": "z", "section": "cons", "section_title": "子音 Consonants", "ipa": "/z/", "letter": "z", "kw": "buzz", "kw_html": "bu<em class=\"mk\">zz</em>", "sound": "audio/phonics/sounds/z.mp3", "word": "audio/phonics/words/buzz.mp3", "team": false}, {"key": "sh", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/ʃ/", "letter": "sh", "kw": "wish", "kw_html": "wi<em class=\"mk\">sh</em>", "sound": "audio/phonics/sounds/sh.mp3", "word": "audio/phonics/words/wish.mp3", "team": true}, {"key": "ch", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/tʃ/", "letter": "ch", "kw": "much", "kw_html": "mu<em class=\"mk\">ch</em>", "sound": "audio/phonics/sounds/ch.mp3", "word": "audio/phonics/words/much.mp3", "team": true}, {"key": "th_final", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/θ/", "letter": "th", "kw": "bath", "kw_html": "ba<em class=\"mk\">th</em>", "sound": "audio/phonics/sounds/th_final.mp3", "word": "audio/phonics/words/bath.mp3", "team": true}, {"key": "th_voiced", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/ð/", "letter": "th", "kw": "this", "kw_html": "<em class=\"mk\">th</em>is", "sound": "audio/phonics/sounds/th_voiced.mp3", "word": "audio/phonics/words/this.mp3", "team": true}, {"key": "ng", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/ŋ/", "letter": "ng", "kw": "king", "kw_html": "ki<em class=\"mk\">ng</em>", "sound": "audio/phonics/sounds/ng.mp3", "word": "audio/phonics/words/king.mp3", "team": false}, {"key": "ck", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/k/", "letter": "ck", "kw": "duck", "kw_html": "du<em class=\"mk\">ck</em>", "sound": "audio/phonics/sounds/ck.mp3", "word": "audio/phonics/words/duck.mp3", "team": true}, {"key": "qu", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/kw/", "letter": "qu", "kw": "quick", "kw_html": "<em class=\"mk\">qu</em>ick", "sound": "audio/phonics/sounds/qu.mp3", "word": "audio/phonics/words/quick.mp3", "team": true}, {"key": "wh", "section": "digraph", "section_title": "雙字母 Digraphs", "ipa": "/w/", "letter": "wh", "kw": "when", "kw_html": "<em class=\"mk\">wh</em>en", "sound": "audio/phonics/sounds/wh.mp3", "word": "audio/phonics/words/when.mp3", "team": true}, {"key": "a_e", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/eɪ/", "letter": "a_e", "kw": "cake", "kw_html": "c<em class=\"mk\">a</em>k<em class=\"mk\">e</em>", "sound": "audio/phonics/sounds/a_e.mp3", "word": "audio/phonics/words/cake.mp3", "team": false}, {"key": "ee", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/iː/", "letter": "ee", "kw": "tree", "kw_html": "tr<em class=\"mk\">ee</em>", "sound": "audio/phonics/sounds/ee.mp3", "word": "audio/phonics/words/tree.mp3", "team": false}, {"key": "i_e", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/aɪ/", "letter": "i_e", "kw": "bike", "kw_html": "b<em class=\"mk\">i</em>k<em class=\"mk\">e</em>", "sound": "audio/phonics/sounds/i_e.mp3", "word": "audio/phonics/words/bike.mp3", "team": false}, {"key": "o_e", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/oʊ/", "letter": "o_e", "kw": "bone", "kw_html": "b<em class=\"mk\">o</em>n<em class=\"mk\">e</em>", "sound": "audio/phonics/sounds/o_e.mp3", "word": "audio/phonics/words/bone.mp3", "team": false}, {"key": "u_e", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/juː/", "letter": "u_e", "kw": "cube", "kw_html": "c<em class=\"mk\">u</em>b<em class=\"mk\">e</em>", "sound": "audio/phonics/sounds/u_e.mp3", "word": "audio/phonics/words/cube.mp3", "team": false}, {"key": "oo", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/uː/", "letter": "oo", "kw": "moon", "kw_html": "m<em class=\"mk\">oo</em>n", "sound": "audio/phonics/sounds/oo.mp3", "word": "audio/phonics/words/moon.mp3", "team": false}, {"key": "ar", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/ɑr/", "letter": "ar", "kw": "car", "kw_html": "c<em class=\"mk\">ar</em>", "sound": "audio/phonics/sounds/ar.mp3", "word": "audio/phonics/words/car.mp3", "team": false}, {"key": "or", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/ɔr/", "letter": "or", "kw": "for", "kw_html": "f<em class=\"mk\">or</em>", "sound": "audio/phonics/sounds/or.mp3", "word": "audio/phonics/words/for.mp3", "team": false}, {"key": "er", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/ɜr/", "letter": "er", "kw": "her", "kw_html": "h<em class=\"mk\">er</em>", "sound": "audio/phonics/sounds/er.mp3", "word": "audio/phonics/words/her.mp3", "team": false}, {"key": "oy", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/ɔɪ/", "letter": "oy", "kw": "boy", "kw_html": "b<em class=\"mk\">oy</em>", "sound": "audio/phonics/sounds/oy.mp3", "word": "audio/phonics/words/boy.mp3", "team": false}, {"key": "ou", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/aʊ/", "letter": "ou", "kw": "out", "kw_html": "<em class=\"mk\">ou</em>t", "sound": "audio/phonics/sounds/ou.mp3", "word": "audio/phonics/words/out.mp3", "team": false}, {"key": "aw", "section": "long", "section_title": "長母音 Long Vowels & Vowel Teams", "ipa": "/ɔː/", "letter": "aw", "kw": "saw", "kw_html": "s<em class=\"mk\">aw</em>", "sound": "audio/phonics/sounds/aw.mp3", "word": "audio/phonics/words/saw.mp3", "team": false}], "units": [["a", "i", "o", "u", "e"], ["b", "c", "d", "f", "g"], ["h", "j", "k", "l", "m"], ["n", "p", "q", "r", "s"], ["t", "v", "w", "x", "y"], ["z", "sh", "ch", "th_final", "th_voiced"], ["ng", "ck", "qu", "wh", "a_e"], ["ee", "i_e", "o_e", "u_e", "oo"], ["ar", "or", "er", "oy", "ou"], ["aw"]], "blends": [{"word": "at", "audio": "audio/phonics/words/at.mp3", "letters": ["a", "t"], "sounds": ["audio/phonics/sounds/a.mp3", "audio/phonics/sounds/t.mp3"], "key": "a"}, {"word": "it", "audio": "audio/phonics/words/it.mp3", "letters": ["i", "t"], "sounds": ["audio/phonics/sounds/i.mp3", "audio/phonics/sounds/t.mp3"], "key": "i"}, {"word": "hot", "audio": "audio/phonics/words/hot.mp3", "letters": ["h", "o", "t"], "sounds": ["audio/phonics/sounds/h.mp3", "audio/phonics/sounds/o.mp3", "audio/phonics/sounds/t.mp3"], "key": "o"}, {"word": "up", "audio": "audio/phonics/words/up.mp3", "letters": ["u", "p"], "sounds": ["audio/phonics/sounds/u.mp3", "audio/phonics/sounds/p.mp3"], "key": "u"}, {"word": "egg", "audio": "audio/phonics/words/egg.mp3", "letters": ["e", "g", "g"], "sounds": ["audio/phonics/sounds/e.mp3", "audio/phonics/sounds/g.mp3", "audio/phonics/sounds/g.mp3"], "key": "e"}, {"word": "bat", "audio": "audio/phonics/words/bat.mp3", "letters": ["b", "a", "t"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/t.mp3"], "key": "b"}, {"word": "cat", "audio": "audio/phonics/words/cat.mp3", "letters": ["c", "a", "t"], "sounds": ["audio/phonics/sounds/c.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/t.mp3"], "key": "c"}, {"word": "dog", "audio": "audio/phonics/words/dog.mp3", "letters": ["d", "o", "g"], "sounds": ["audio/phonics/sounds/d.mp3", "audio/phonics/sounds/o.mp3", "audio/phonics/sounds/g.mp3"], "key": "d"}, {"word": "off", "audio": "audio/phonics/words/off.mp3", "letters": ["o", "f", "f"], "sounds": ["audio/phonics/sounds/o.mp3", "audio/phonics/sounds/f.mp3", "audio/phonics/sounds/f.mp3"], "key": "f"}, {"word": "go", "audio": "audio/phonics/words/go.mp3", "letters": ["g", "o"], "sounds": ["audio/phonics/sounds/g.mp3", "audio/phonics/sounds/o.mp3"], "key": "g"}, {"word": "hat", "audio": "audio/phonics/words/hat.mp3", "letters": ["h", "a", "t"], "sounds": ["audio/phonics/sounds/h.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/t.mp3"], "key": "h"}, {"word": "jet", "audio": "audio/phonics/words/jet.mp3", "letters": ["j", "e", "t"], "sounds": ["audio/phonics/sounds/j.mp3", "audio/phonics/sounds/e.mp3", "audio/phonics/sounds/t.mp3"], "key": "j"}, {"word": "kid", "audio": "audio/phonics/words/kid.mp3", "letters": ["k", "i", "d"], "sounds": ["audio/phonics/sounds/k.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/d.mp3"], "key": "k"}, {"word": "ball", "audio": "audio/phonics/words/ball.mp3", "letters": ["b", "a", "l", "l"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/l.mp3", "audio/phonics/sounds/l.mp3"], "key": "l"}, {"word": "ram", "audio": "audio/phonics/words/ram.mp3", "letters": ["r", "a", "m"], "sounds": ["audio/phonics/sounds/r.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/m.mp3"], "key": "m"}, {"word": "sun", "audio": "audio/phonics/words/sun.mp3", "letters": ["s", "u", "n"], "sounds": ["audio/phonics/sounds/s.mp3", "audio/phonics/sounds/u.mp3", "audio/phonics/sounds/n.mp3"], "key": "n"}, {"word": "pig", "audio": "audio/phonics/words/pig.mp3", "letters": ["p", "i", "g"], "sounds": ["audio/phonics/sounds/p.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/g.mp3"], "key": "p"}, {"word": "queen", "audio": "audio/phonics/words/queen.mp3", "letters": ["qu", "ee", "n"], "sounds": ["audio/phonics/sounds/qu.mp3", "audio/phonics/sounds/ee.mp3", "audio/phonics/sounds/n.mp3"], "key": "q"}, {"word": "car", "audio": "audio/phonics/words/car.mp3", "letters": ["c", "ar"], "sounds": ["audio/phonics/sounds/c.mp3", "audio/phonics/sounds/ar.mp3"], "key": "r"}, {"word": "bus", "audio": "audio/phonics/words/bus.mp3", "letters": ["b", "u", "s"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/u.mp3", "audio/phonics/sounds/s.mp3"], "key": "s"}, {"word": "top", "audio": "audio/phonics/words/top.mp3", "letters": ["t", "o", "p"], "sounds": ["audio/phonics/sounds/t.mp3", "audio/phonics/sounds/o.mp3", "audio/phonics/sounds/p.mp3"], "key": "t"}, {"word": "web", "audio": "audio/phonics/words/web.mp3", "letters": ["w", "e", "b"], "sounds": ["audio/phonics/sounds/w.mp3", "audio/phonics/sounds/e.mp3", "audio/phonics/sounds/b.mp3"], "key": "w"}, {"word": "box", "audio": "audio/phonics/words/box.mp3", "letters": ["b", "o", "x"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/o.mp3", "audio/phonics/sounds/x.mp3"], "key": "x"}, {"word": "yes", "audio": "audio/phonics/words/yes.mp3", "letters": ["y", "e", "s"], "sounds": ["audio/phonics/sounds/y.mp3", "audio/phonics/sounds/e.mp3", "audio/phonics/sounds/s.mp3"], "key": "y"}, {"word": "buzz", "audio": "audio/phonics/words/buzz.mp3", "letters": ["b", "u", "z", "z"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/u.mp3", "audio/phonics/sounds/z.mp3", "audio/phonics/sounds/z.mp3"], "key": "z"}, {"word": "wish", "audio": "audio/phonics/words/wish.mp3", "letters": ["w", "i", "sh"], "sounds": ["audio/phonics/sounds/w.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/sh.mp3"], "key": "sh"}, {"word": "much", "audio": "audio/phonics/words/much.mp3", "letters": ["m", "u", "ch"], "sounds": ["audio/phonics/sounds/m.mp3", "audio/phonics/sounds/u.mp3", "audio/phonics/sounds/ch.mp3"], "key": "ch"}, {"word": "bath", "audio": "audio/phonics/words/bath.mp3", "letters": ["b", "a", "th"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/a.mp3", "audio/phonics/sounds/th_final.mp3"], "key": "th_final"}, {"word": "this", "audio": "audio/phonics/words/this.mp3", "letters": ["th", "i", "s"], "sounds": ["audio/phonics/sounds/th_voiced.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/s.mp3"], "key": "th_voiced"}, {"word": "king", "audio": "audio/phonics/words/king.mp3", "letters": ["k", "i", "ng"], "sounds": ["audio/phonics/sounds/k.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/ng.mp3"], "key": "ng"}, {"word": "duck", "audio": "audio/phonics/words/duck.mp3", "letters": ["d", "u", "ck"], "sounds": ["audio/phonics/sounds/d.mp3", "audio/phonics/sounds/u.mp3", "audio/phonics/sounds/ck.mp3"], "key": "ck"}, {"word": "quick", "audio": "audio/phonics/words/quick.mp3", "letters": ["qu", "i", "ck"], "sounds": ["audio/phonics/sounds/qu.mp3", "audio/phonics/sounds/i.mp3", "audio/phonics/sounds/ck.mp3"], "key": "qu"}, {"word": "when", "audio": "audio/phonics/words/when.mp3", "letters": ["wh", "e", "n"], "sounds": ["audio/phonics/sounds/wh.mp3", "audio/phonics/sounds/e.mp3", "audio/phonics/sounds/n.mp3"], "key": "wh"}, {"word": "tree", "audio": "audio/phonics/words/tree.mp3", "letters": ["t", "r", "ee"], "sounds": ["audio/phonics/sounds/t.mp3", "audio/phonics/sounds/r.mp3", "audio/phonics/sounds/ee.mp3"], "key": "ee"}, {"word": "moon", "audio": "audio/phonics/words/moon.mp3", "letters": ["m", "oo", "n"], "sounds": ["audio/phonics/sounds/m.mp3", "audio/phonics/sounds/oo.mp3", "audio/phonics/sounds/n.mp3"], "key": "oo"}, {"word": "for", "audio": "audio/phonics/words/for.mp3", "letters": ["f", "or"], "sounds": ["audio/phonics/sounds/f.mp3", "audio/phonics/sounds/or.mp3"], "key": "or"}, {"word": "her", "audio": "audio/phonics/words/her.mp3", "letters": ["h", "er"], "sounds": ["audio/phonics/sounds/h.mp3", "audio/phonics/sounds/er.mp3"], "key": "er"}, {"word": "boy", "audio": "audio/phonics/words/boy.mp3", "letters": ["b", "oy"], "sounds": ["audio/phonics/sounds/b.mp3", "audio/phonics/sounds/oy.mp3"], "key": "oy"}, {"word": "out", "audio": "audio/phonics/words/out.mp3", "letters": ["ou", "t"], "sounds": ["audio/phonics/sounds/ou.mp3", "audio/phonics/sounds/t.mp3"], "key": "ou"}, {"word": "saw", "audio": "audio/phonics/words/saw.mp3", "letters": ["s", "aw"], "sounds": ["audio/phonics/sounds/s.mp3", "audio/phonics/sounds/aw.mp3"], "key": "aw"}], "word_ipas": {"at": ["/t/", "/æ/"], "it": ["/t/", "/ɪ/"], "hot": ["/h/", "/t/", "/ɑ/"], "up": ["/p/", "/ʌ/"], "egg": ["/g/", "/ɛ/"], "bat": ["/b/", "/t/", "/æ/"], "cat": ["/k/", "/t/", "/æ/"], "dog": ["/d/", "/g/", "/ɑ/"], "off": ["/f/", "/ɑ/"], "go": ["/g/", "/ɑ/"], "hat": ["/h/", "/t/", "/æ/"], "jet": ["/dʒ/", "/t/", "/ɛ/"], "kid": ["/d/", "/k/", "/ɪ/"], "ball": ["/b/", "/l/", "/æ/"], "ram": ["/m/", "/r/", "/æ/"], "sun": ["/n/", "/s/", "/ʌ/"], "pig": ["/g/", "/p/", "/ɪ/"], "queen": ["/iː/", "/kw/", "/n/", "/ɛ/", "/ʌ/"], "car": ["/k/", "/r/", "/æ/", "/ɑr/"], "bus": ["/b/", "/s/", "/ʌ/"], "top": ["/p/", "/t/", "/ɑ/"], "save": ["/eɪ/", "/s/", "/v/", "/æ/", "/ɛ/"], "web": ["/b/", "/w/", "/ɛ/"], "box": ["/b/", "/ks/", "/ɑ/"], "yes": ["/j/", "/s/", "/ɛ/"], "buzz": ["/b/", "/z/", "/ʌ/"], "wish": ["/h/", "/s/", "/w/", "/ɪ/", "/ʃ/"], "much": ["/h/", "/k/", "/m/", "/tʃ/", "/ʌ/"], "bath": ["/b/", "/h/", "/t/", "/æ/", "/ð/", "/θ/"], "this": ["/h/", "/s/", "/t/", "/ð/", "/ɪ/", "/θ/"], "king": ["/g/", "/k/", "/n/", "/ŋ/", "/ɪ/"], "duck": ["/d/", "/k/", "/ʌ/"], "quick": ["/k/", "/kw/", "/ɪ/", "/ʌ/"], "when": ["/h/", "/n/", "/w/", "/ɛ/"], "cake": ["/eɪ/", "/k/", "/æ/", "/ɛ/"], "tree": ["/iː/", "/r/", "/t/", "/ɛ/"], "bike": ["/aɪ/", "/b/", "/k/", "/ɛ/", "/ɪ/"], "bone": ["/b/", "/n/", "/oʊ/", "/ɑ/", "/ɛ/"], "cube": ["/b/", "/juː/", "/k/", "/ɛ/", "/ʌ/"], "moon": ["/m/", "/n/", "/uː/", "/ɑ/"], "for": ["/f/", "/r/", "/ɑ/", "/ɔr/"], "her": ["/h/", "/r/", "/ɛ/", "/ɜr/"], "boy": ["/b/", "/j/", "/ɑ/", "/ɔɪ/"], "out": ["/aʊ/", "/t/", "/ɑ/", "/ʌ/"], "saw": ["/s/", "/w/", "/æ/", "/ɔː/"]}, "sections": [{"key": "short", "title": "短母音 Short Vowels", "note": "先學這五個 — 所有 CVC 字的骨幹"}, {"key": "cons", "title": "子音 Consonants", "note": "b 到 z，一個音一個音"}, {"key": "digraph", "title": "雙字母 Digraphs", "note": "sh ch th ng ck qu wh"}, {"key": "long", "title": "長母音 Long Vowels & Vowel Teams", "note": "Level 1–2"}]};
+
+/* ---------------- state ---------------- */
+const ROUNDS_PER_UNIT = 8;
+const state = {
+  mode: 'letter',
+  pool: [],          // sound records for this unit
+  turn: 0,
+  correct: 0,
+  hearts: 3,
+  target: null,
+  solved: false,
+  spell: [],         // blend mode: expected letters
+  placed: [],
+  seq: 0,
+};
+const S = {
+  key: 'see-phonics-game-v1',
+  read() { try { return JSON.parse(localStorage.getItem(S.key)) || {}; } catch (e) { return {}; } },
+  write(o) { try { localStorage.setItem(S.key, JSON.stringify(o)); } catch (e) {} },
+};
+const prog = S.read();
+prog.units = prog.units || {};
+const byKey = {};
+DATA.sounds.forEach(s => { byKey[s.key] = s; });
+
+/* ---------------- audio ---------------- */
+const audio = new Audio();
+audio.preload = 'none';
+function play(src, onend) {
+  if (!src) return;
+  audio.pause();
+  audio.src = src;
+  audio.currentTime = 0;
+  audio.play().catch(() => {});
+  if (onend) audio.onended = onend;
+}
+const playBtn = document.getElementById('play');
+playBtn.addEventListener('click', () => {
+  playBtn.classList.add('playing');
+  play(currentAudio(), () => playBtn.classList.remove('playing'));
+  setTimeout(() => playBtn.classList.remove('playing'), 1200);
+});
+
+/* tiny WebAudio sound effects — no asset files */
+let ac = null;
+function fx(kind) {
+  try {
+    if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)();
+    const now = ac.currentTime;
+    if (kind === 'pop') {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(880, now);
+      o.frequency.exponentialRampToValueAtTime(1760, now + 0.09);
+      g.gain.setValueAtTime(0.22, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+      o.connect(g); g.connect(ac.destination); o.start(now); o.stop(now + 0.2);
+    } else if (kind === 'good') {
+      [660, 880, 1320].forEach((f, i) => {
+        const o = ac.createOscillator(), g = ac.createGain();
+        o.type = 'triangle'; o.frequency.value = f;
+        const t = now + i * 0.09;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(0.2, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, t + 0.26);
+        o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 0.3);
+      });
+    } else if (kind === 'nope') {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(320, now);
+      o.frequency.exponentialRampToValueAtTime(160, now + 0.18);
+      g.gain.setValueAtTime(0.16, now);
+      g.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      o.connect(g); g.connect(ac.destination); o.start(now); o.stop(now + 0.28);
+    }
+  } catch (e) {}
+}
+
+/* ---------------- screens ---------------- */
+function show(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.body.classList.toggle('playing', id === 'screen-game');
+  window.scrollTo(0, 0);
+}
+document.getElementById('back-link').addEventListener('click', e => { e.preventDefault(); showHome(); });
+document.getElementById('quit').addEventListener('click', showHome);
+document.getElementById('tohome').addEventListener('click', showHome);
+document.getElementById('again').addEventListener('click', () => {
+  document.getElementById('result').classList.remove('show');
+  startGame(state.mode, state.pool);
+});
+document.querySelector('.menu-toggle').addEventListener('click', () =>
+  document.querySelector('.nav-links').classList.toggle('active'));
+
+/* ---------------- level path ---------------- */
+function renderPath() {
+  const path = document.getElementById('path');
+  path.innerHTML = '';
+  DATA.units.forEach((keys, i) => {
+    const done = !!prog.units[i];
+    const unlocked = i === 0 || !!prog.units[i - 1];
+    const letters = keys.map(k => byKey[k].letter).join(' ');
+    const sec = byKey[keys[0]];
+    const div = document.createElement('div');
+    div.className = 'unit';
+    const node = document.createElement('button');
+    node.className = 'node' + (done ? ' done' : (unlocked ? ' now' : ' locked'));
+    node.textContent = done ? '★' : (unlocked ? '🔊' : '🔒');
+    if (unlocked) node.addEventListener('click', () => startGame('letter', keys.map(k => byKey[k])));
+    const lab = document.createElement('div');
+    lab.className = 'letters';
+    lab.innerHTML = letters + '<small>' + sec.section_title + '</small>';
+    div.appendChild(node); div.appendChild(lab);
+    path.appendChild(div);
+  });
+}
+function showHome() {
+  show('screen-home');
+  renderPath();
+}
+
+/* ---------------- game ---------------- */
+function startGame(mode, pool) {
+  state.mode = mode;
+  state.pool = pool.filter(p => p.sound);
+  state.turn = 0; state.correct = 0; state.hearts = 3; state.seq = 0;
+  document.getElementById('result').classList.remove('show');
+  document.getElementById('slots').hidden = true;
+  document.getElementById('slots').innerHTML = '';
+  show('screen-game');
+  nextRound();
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function currentAudio() {
+  if (state.mode === 'blend' && state.target) return state.target.audio;
+  return state.target ? state.target.sound : null;
+}
+function setSay(t) { document.getElementById('say').textContent = t; }
+
+function nextRound() {
+  state.turn++;
+  if (state.turn > ROUNDS_PER_UNIT) { finish(); return; }
+  state.solved = false;
+  state.seq = 0;
+  const hud = document.getElementById('count');
+  hud.textContent = state.turn + ' / ' + ROUNDS_PER_UNIT;
+  document.getElementById('progbar').style.width =
+    Math.round((state.turn - 1) / ROUNDS_PER_UNIT * 100) + '%';
+  document.getElementById('hearts').textContent = '💛'.repeat(Math.max(0, state.hearts)) || '💔';
+
+  const pool = state.pool;
+  if (state.mode === 'blend') {
+    const blends = DATA.blends.filter(b => b.sounds.every(s => s));
+    if (!blends.length) { finish(); return; }
+    state.target = blends[Math.floor(Math.random() * blends.length)];
+    state.spell = state.target.letters.slice();
+    state.placed = [];
+    setSay('聽聽看，點字母把這個字拼出來');
+    renderSlots();
+    document.getElementById('play').classList.add('playing');
+    playSequence(state.target.sounds, () => {
+      document.getElementById('play').classList.remove('playing');
+    });
+    renderTray();
+    return;
+  }
+
+  // letter / word modes: pick a target with the needed asset
+  const need = state.mode === 'letter' ? 'sound' : 'word';
+  const cands = pool.filter(p => p[need]);
+  if (!cands.length) { finish(); return; }
+  state.target = cands[Math.floor(Math.random() * cands.length)];
+
+  if (state.mode === 'letter') {
+    setSay('聽這個聲音 — 哪個字母會發這個音？');
+  } else {
+    setSay('聽這個聲音 — 哪個字裡面有這個音？');
+  }
+  document.getElementById('play').classList.add('playing');
+  play(currentAudio(), () => document.getElementById('play').classList.remove('playing'));
+  setTimeout(() => document.getElementById('play').classList.remove('playing'), 1200);
+  renderBubbles();
+}
+
+function playSequence(sources, done) {
+  let i = 0;
+  const next = () => {
+    if (i >= sources.length) { if (done) done(); return; }
+    play(sources[i++], next);
+  };
+  next();
+}
+
+/* ---------- bubbles ---------- */
+function renderBubbles() {
+  const host = document.getElementById('bubbles');
+  host.innerHTML = '';
+  const mode = state.mode;
+  const target = state.target;
+
+  // build the option set — exactly ONE option may be correct
+  let opts = [];
+  if (mode === 'letter') {
+    const tLetter = target.letter;
+    const tIpa = target.ipa;
+    // A distractor must not SOUND the same as the target (/k/ is spelled
+    // c, k or ck — only one of them may be on screen) and must not carry
+    // the same letter (th_final and th_voiced are both 'th').
+    const pool2 = DATA.sounds.filter(p => p.sound &&
+      p.letter !== tLetter && p.ipa !== tIpa);
+    // one bubble per letter: th_final and th_voiced are both 'th'
+    const seenL = {};
+    const distract = [];
+    for (const p of shuffle(pool2.slice())) {
+      if (distract.length >= 3) break;
+      if (seenL[p.letter]) continue;
+      seenL[p.letter] = 1;
+      distract.push(p.letter);
+    }
+    opts = shuffle(distract.concat([tLetter]));
+  } else {
+    // the keyword word CONTAINS the sound (it is the marked letter inside
+    // it: /l/ -> "ball", /sh/ -> "wish"). A distractor must NOT contain
+    // that sound, otherwise the question has two right answers.
+    const others = DATA.sounds.filter(p => p.word && p.kw !== target.kw &&
+      !(DATA.word_ipas[p.kw] || []).includes(target.ipa));
+    // one bubble per word: 'car' is the keyword for both /r/ and /ɑr/
+    const seenW = {};
+    const distract = [];
+    for (const p of shuffle(others.slice())) {
+      if (distract.length >= 3) break;
+      if (seenW[p.kw]) continue;
+      seenW[p.kw] = 1;
+      distract.push(p.kw);
+    }
+    opts = shuffle(distract.concat([target.kw]));
+  }
+
+  const lane = opts.length;
+  opts.forEach((val, i) => {
+    const b = document.createElement('div');
+    b.className = 'bubble' + (mode === 'word' ? ' word' : '');
+    const size = mode === 'word' ? 104 : 86;
+    b.style.width = size + 'px';
+    b.style.height = size + 'px';
+    b.style.fontSize = (mode === 'word' ? 1.2 : 1.9) + 'rem';
+    b.style.animationDelay = (i * 0.45) + 's';
+    b.innerHTML = '<span class="glyph">' + val + '</span>';
+    b.dataset.value = val;
+    b.addEventListener('click', () => onBubble(b, val));
+    host.appendChild(b);
+  });
+}
+
+function onBubble(el, val) {
+  if (state.solved) return;
+  const t = state.target;
+  const right = state.mode === 'letter' ? val === t.letter : val === t.kw;
+  if (right) {
+    state.solved = true;
+    state.correct++;
+    el.classList.add('pop');
+    fx('pop');
+    sparkle(el);
+    setTimeout(() => { fx('good'); banner('太棒了！'); }, 160);
+    setTimeout(nextRound, 1150);
+  } else {
+    el.classList.add('bad');
+    fx('nope');
+    state.hearts--;
+    document.getElementById('hearts').textContent =
+      '💛'.repeat(Math.max(0, state.hearts)) || '💔';
+    setTimeout(() => el.classList.remove('bad'), 450);
+    setTimeout(() => { if (!state.solved) banner('再試一次 💪', 700); }, 260);
+    // replay the target so the child hears what it should be
+    setTimeout(() => play(currentAudio()), 420);
+    if (state.hearts <= 0) {
+      setTimeout(() => { banner('沒關係，再玩一次 💪', 1200); finish(); }, 700);
+    }
+  }
+}
+
+/* ---------- blend mode ---------- */
+function renderSlots() {
+  const host = document.getElementById('slots');
+  host.hidden = false;
+  host.innerHTML = '';
+  state.spell.forEach(() => {
+    const d = document.createElement('div');
+    d.className = 'slot';
+    host.appendChild(d);
+  });
+}
+function renderTray() {
+  const host = document.getElementById('bubbles');
+  host.innerHTML = '';
+  const tray = document.createElement('div');
+  tray.className = 'letter-tray';
+  shuffle(state.spell.slice()).forEach(l => {
+    const b = document.createElement('button');
+    b.className = 'tray-btn';
+    b.textContent = l;
+    b.dataset.letter = l;
+    b.addEventListener('click', () => onLetter(b, l));
+    tray.appendChild(b);
+  });
+  host.appendChild(tray);
+}
+function onLetter(btn, letter) {
+  if (state.solved) return;
+  const idx = state.placed.length;
+  if (letter !== state.spell[idx]) {
+    fx('nope');
+    btn.classList.add('bad');
+    state.hearts--;
+    document.getElementById('hearts').textContent =
+      '💛'.repeat(Math.max(0, state.hearts)) || '💔';
+    setTimeout(() => btn.classList.remove('bad'), 450);
+    setTimeout(() => playSequence(state.target.sounds), 320);
+    if (state.hearts <= 0) {
+      setTimeout(() => { banner('沒關係，再玩一次 💪', 1200); finish(); }, 700);
+    }
+    return;
+  }
+  fx('pop');
+  state.placed.push(letter);
+  const slots = document.querySelectorAll('#slots .slot');
+  slots[idx].textContent = letter;
+  btn.disabled = true;
+  btn.style.opacity = '.35';
+  if (state.placed.length === state.spell.length) {
+    state.solved = true;
+    state.correct++;
+    sparkle(btn);
+    fx('good');
+    banner('拼對了！🎉');
+    setTimeout(() => play(state.target.audio), 300);
+    setTimeout(nextRound, 1500);
+  } else {
+    play(state.target.sounds[idx], null);
+  }
+}
+
+/* ---------- feedback ---------- */
+function banner(text, ms) {
+  const b = document.getElementById('banner');
+  b.textContent = text;
+  b.classList.remove('show');
+  void b.offsetWidth;
+  b.classList.add('show');
+  setTimeout(() => b.classList.remove('show'), ms || 800);
+}
+function sparkle(el) {
+  const stage = document.querySelector('.stage');
+  const r = el.getBoundingClientRect();
+  const sr = stage.getBoundingClientRect();
+  for (let i = 0; i < 12; i++) {
+    const s = document.createElement('div');
+    s.className = 'spark';
+    s.style.left = (r.left - sr.left + r.width / 2) + 'px';
+    s.style.top = (r.top - sr.top + r.height / 2) + 'px';
+    s.style.background = ['#FFD86B', '#FF9E7A', '#7ED0A0', '#7BB8E8'][i % 4];
+    s.style.borderRadius = i % 2 ? '50%' : '2px';
+    const ang = Math.random() * Math.PI * 2, dist = 40 + Math.random() * 70;
+    s.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+    s.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+    stage.appendChild(s);
+    setTimeout(() => s.remove(), 800);
+  }
+}
+
+function finish() {
+  document.getElementById('progbar').style.width = '100%';
+  const pct = state.correct / ROUNDS_PER_UNIT;
+  const stars = pct >= 0.9 ? 3 : (pct >= 0.6 ? 2 : 1);
+  document.getElementById('result-title').textContent = stars === 3 ? '滿分！太厲害了！' : (stars === 2 ? '做得好！' : '再練一次會更好');
+  document.getElementById('result-stars').textContent = '⭐'.repeat(stars) + '☆'.repeat(3 - stars);
+  document.getElementById('result-text').textContent =
+    '答對 ' + state.correct + ' / ' + ROUNDS_PER_UNIT + ' 題';
+  document.getElementById('result').classList.add('show');
+  // record unit completion for the path (only the unit path marks progress)
+  const idx = state.mode === 'letter'
+    ? DATA.units.findIndex(u => u[0] === state.pool[0].key) : -1;
+  if (idx >= 0 && pct >= 0.6) {
+    prog.units[idx] = true;
+    S.write(prog);
+  }
+  renderPath();
+}
+
+document.querySelectorAll('.mode').forEach(b => b.addEventListener('click', () => {
+  const mode = b.dataset.mode;
+  if (mode === 'blend') {
+    const pool = DATA.sounds.filter(s => s.sound);
+    startGame('blend', pool);
+  } else {
+    // start at the first unlocked unit that the mode can use
+    let idx = DATA.units.findIndex((u, i) => i === 0 || prog.units[i - 1]);
+    if (idx < 0) idx = 0;
+    startGame(mode, DATA.units[idx].map(k => byKey[k]));
+  }
+}));
+
+renderPath();
+</script>
+</body>
+</html>
