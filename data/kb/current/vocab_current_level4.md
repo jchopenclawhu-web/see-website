@@ -1064,12 +1064,12 @@
 - Example 2: Mother keeps the boxes in the basement so the living room stays clean.
 - Translation 2: 媽媽把箱子放在地下室，好讓客廳保持乾淨。
 
-## strict
-- Chinese: 嚴格的
-- Example 1: Our teacher is strict about homework, but she is kind.
-- Translation 1: 我們的老師對作業很嚴格，但她很和藹。
-- Example 2: The coach has strict rules so that everyone plays fairly at the game.
-- Translation 2: 教練有嚴格的規則，所以每個人在比賽中都能公平地參與。
+## contribution
+- Chinese: 貢獻
+- Example 1: Her kind help was a real contribution to our school show.
+- Translation 1: 她熱心的幫助對我們學校的演出有很大的貢獻。
+- Example 2: Everyone's small contribution made the charity event a big success, so we raised more money.
+- Translation 2: 每個人小小的貢獻讓慈善活動非常成功，所以我們募到了更多錢。
 
 ## otherwise
 - Chinese: 否則
