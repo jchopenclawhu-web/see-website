@@ -1069,7 +1069,7 @@
 - Example 1: I was happy to accept the birthday gift from my friend.
 - Translation 1: 我很高興收到朋友送的生日禮物。
 - Example 2: Our picky cat will only accept belly rubs for exactly three seconds before running away.
-- Translation 2: 我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。
+- Translation 2: 我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就會跑開。
 
 ## university
 - Chinese: 大學
@@ -1167,4 +1167,81 @@
 - Translation 1: 您不在家的時候不用擔心您的倉鼠，它會在我這裡得到很好的照顧。
 - Example 2: My pet rock is in good hands with my little sister while I am at school, because she reads him bedtime stories.
 - Translation 2: 我上學的時候，我的寵物石頭由我妹妹照顧得很好，因為她會給它講睡前故事。
+
+## collect
+- Chinese: 收集
+- Example 1: We collect old bottles for the recycling bin.
+- Translation 1: 我們把舊瓶子收集起來放到回收桶。
+- Example 2: She collects stamps from every country she visits, so she has hundreds.
+- Translation 2: 她收集去過的每個國家的郵票，所以已經有幾百張了。
+
+## rent
+- Chinese: 租
+- Example 1: They rent a small boat for the afternoon.
+- Translation 1: 他們租了一艘小船玩一個下午。
+- Example 2: We rent the classroom every Saturday because our English club needs a big room.
+- Translation 2: 我們每週六租教室，因為英文社需要一個大房間。
+
+## underground
+- Chinese: 地下
+- Example 1: The train goes underground for three stops.
+- Translation 1: 列車在地下行駛三站。
+- Example 2: The shop is underground, so we have to walk down the stairs.
+- Translation 2: 那家店在地下，所以我們得走樓梯下去。
+
+## skill
+- Chinese: 技能
+- Example 1: Reading is an important skill for every student.
+- Translation 1: 閱讀對每個學生來說都是一項重要的技能。
+- Example 2: He learned this skill from his grandfather, who was a cook.
+- Translation 2: 他從當廚師的爺爺那裡學會了這項技能。
+
+## remain
+- Chinese: 剩下的
+- Example 1: Please remain in your seat until the bell rings.
+- Translation 1: 請留在座位上，直到鈴聲響起。
+- Example 2: After the storm, only two old trees remain in the garden.
+- Translation 2: 暴風雨過後，花園裡只剩下兩棵老樹。
+
+## separate
+- Chinese: 分離
+- Example 1: We put the fruit in separate bags.
+- Translation 1: 我們把水果分開裝在不同袋子裡。
+- Example 2: The teacher will separate the class into two groups so everyone can talk.
+- Translation 2: 老師會把班級分成兩組，這樣每個人都能說話。
+
+## purchase
+- Chinese: 購買
+- Example 1: She wants to purchase a new school bag.
+- Translation 1: 她想買一個新的書包。
+- Example 2: You can purchase these snacks at the station, but they are expensive.
+- Translation 2: 你可以在車站買這些點心，但它們很貴。
+
+## sturdy
+- Chinese: 結實的
+- Example 1: This sturdy chair is made of wood.
+- Translation 1: 這把結實的椅子是木頭做的。
+- Example 2: We need a sturdy box because we are moving the plates.
+- Translation 2: 我們需要一個結實的箱子，因為我們要搬這些盤子。
+
+## offer
+- Chinese: 提供
+- Example 1: The shop offers a free bag with every purchase.
+- Translation 1: 這家店每買一次就送一個免費袋子。
+- Example 2: My grandmother often offers me hot soup when I visit her in winter.
+- Translation 2: 冬天我去看奶奶時，她常常煮熱湯給我。
+
+## deposit
+- Chinese: 存款, 訂金
+- Example 1: I deposit a small amount of money every month.
+- Translation 1: 我每個月都存一點錢。
+- Example 2: We paid a deposit for the apartment, so we can move in next month.
+- Translation 2: 我們付了公寓的押金，所以下個月就能搬進去。
+
+## savings account
+- Chinese: 儲蓄帳戶
+- Example 1: My savings account has enough money for a new bike.
+- Translation 1: 我的儲蓄帳戶有夠買一台新腳踏車的錢。
+- Example 2: He put all his birthday money in a savings account so it will grow.
+- Translation 2: 他把生日拿到的錢都存進儲蓄帳戶，這樣錢才會變多。
 

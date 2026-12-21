@@ -794,7 +794,7 @@
 ## enough
 - Chinese: 足夠的
 - Example 1: There is enough water in my bottle.
-- Translation 1: 我的瓶子裡有足夠的水。
+- Translation 1: 我的瓶子裡水夠用。
 - Example 2: I don't have enough money to buy that toy.
 - Translation 2: 我沒有足夠的錢買那個玩具。
 
@@ -1025,7 +1025,7 @@
 ## bead
 - Chinese: 珠
 - Example 1: There is a bead of dew on that leaf.
-- Translation 1: 葉子上有一顆露珠。
+- Translation 1: 葉子上有一滴露珠。
 - Example 2: She has beads on her braid.
 - Translation 2: 她的辮子上戴著珠子。
 

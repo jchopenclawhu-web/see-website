@@ -948,7 +948,7 @@
 ## again
 - Chinese: 再次
 - Example 1: I love to have ice cream again.
-- Translation 1: 我好想再吃冰淇淋。
+- Translation 1: 我好想再吃一次冰淇淋。
 - Example 2: I watch that movie again.
 - Translation 2: 我又看了一遍那部電影。
 
@@ -1069,7 +1069,7 @@
 - Example 1: My mom is awake at 6:00.
 - Translation 1: 我媽媽早上六點就醒了。
 - Example 2: My dad is still awake at 2:00am.
-- Translation 2: 凌晨兩點了，我爸爸還沒睡。
+- Translation 2: 凌晨兩點，我爸爸還沒睡。
 
 ## many
 - Chinese: 許多
@@ -1098,4 +1098,74 @@
 - Translation 1: 新年還有兩週就到了。
 - Example 2: The New Year is the year of goat.
 - Translation 2: 今年是羊年。
+
+## white
+- Chinese: 白色的
+- Example 1: My school bag is white and very clean.
+- Translation 1: 我的書包是白色的，而且很乾淨。
+- Example 2: The rabbit's fur is white, so it hides in the snow.
+- Translation 2: 兔子的毛是白色的，所以牠可以藏在雪裡。
+
+## look
+- Chinese: 看
+- Example 1: Please look at the picture on the wall.
+- Translation 1: 請看牆上的圖片。
+- Example 2: I look out the window so I can see my friends outside.
+- Translation 2: 我望向窗外，這樣我就能看到外面的朋友。
+
+## duck
+- Chinese: 鴨子
+- Example 1: The duck swims in the pond every morning.
+- Translation 1: 鴨子每天早上在池塘裡游泳。
+- Example 2: A small yellow duck follows its mother into the water after lunch.
+- Translation 2: 午餐後，一隻小黃鴨跟著媽媽游進水裡。
+
+## luck
+- Chinese: 運氣
+- Example 1: Good luck! I hope you win the game.
+- Translation 1: 祝你好運！希望你贏得這場比賽。
+- Example 2: We had good luck today because the heavy rain stopped before we left.
+- Translation 2: 今天我們運氣很好，因為大雨在我們出門前就停了。
+
+## suck
+- Chinese: 吸
+- Example 1: I suck the juice through a straw.
+- Translation 1: 我用吸管吸果汁。
+- Example 2: He sucks the hot soup slowly so that it does not spill.
+- Translation 2: 他慢慢吸著熱湯，這樣就不會灑出來。
+
+## stuck
+- Chinese: 卡住
+- Example 1: The small toy car is stuck under the chair.
+- Translation 1: 那輛小玩具車卡在椅子下面。
+- Example 2: My bag is stuck in the door, so I open it again.
+- Translation 2: 我的書包卡在門上，所以我又打開一次。
+
+## lollipop
+- Chinese: 棒棒糖
+- Example 1: I have a red lollipop in my pocket.
+- Translation 1: 我口袋裡有一根紅色棒棒糖。
+- Example 2: She gave me a blue lollipop after we ate lunch.
+- Translation 2: 午餐後她給了我一根藍色棒棒糖。
+
+## all
+- Chinese: 全部
+- Example 1: All the children are ready for class.
+- Translation 1: 所有小朋友都準備好上課了。
+- Example 2: All of my books are on the desk because I am reading.
+- Translation 2: 我所有的書都在桌上，因為我正在看書。
+
+## orange
+- Chinese: 橘子
+- Example 1: The orange is sweet and full of juice.
+- Translation 1: 這個橘子很甜，滿滿都是汁。
+- Example 2: I peel the orange before I eat it, so my hands stay clean.
+- Translation 2: 我在吃之前把橘子剝皮，所以雙手保持乾淨。
+
+## know
+- Chinese: 知道
+- Example 1: I know the answer to this question.
+- Translation 1: 我知道這個問題的答案。
+- Example 2: I do not know her name, so I ask the teacher.
+- Translation 2: 我不知道她的名字，所以我問老師。
 
