@@ -1221,7 +1221,7 @@
       "chinese": "再次",
       "example_1": "I love to have ice cream again.",
       "example_2": "I watch that movie again.",
-      "trans_1": "我好想再吃冰淇淋。",
+      "trans_1": "我好想再吃一次冰淇淋。",
       "trans_2": "我又看了一遍那部電影。"
     },
     {
@@ -1375,7 +1375,7 @@
       "example_1": "My mom is awake at 6:00.",
       "example_2": "My dad is still awake at 2:00am.",
       "trans_1": "我媽媽早上六點就醒了。",
-      "trans_2": "凌晨兩點了，我爸爸還沒睡。"
+      "trans_2": "凌晨兩點，我爸爸還沒睡。"
     },
     {
       "date": "261216",
@@ -1412,6 +1412,96 @@
       "example_2": "The New Year is the year of goat.",
       "trans_1": "新年還有兩週就到了。",
       "trans_2": "今年是羊年。"
+    },
+    {
+      "date": "261223",
+      "word": "white",
+      "chinese": "白色的",
+      "example_1": "My school bag is white and very clean.",
+      "example_2": "The rabbit's fur is white, so it hides in the snow.",
+      "trans_1": "我的書包是白色的，而且很乾淨。",
+      "trans_2": "兔子的毛是白色的，所以牠可以藏在雪裡。"
+    },
+    {
+      "date": "261223",
+      "word": "look",
+      "chinese": "看",
+      "example_1": "Please look at the picture on the wall.",
+      "example_2": "I look out the window so I can see my friends outside.",
+      "trans_1": "請看牆上的圖片。",
+      "trans_2": "我望向窗外，這樣我就能看到外面的朋友。"
+    },
+    {
+      "date": "261223",
+      "word": "duck",
+      "chinese": "鴨子",
+      "example_1": "The duck swims in the pond every morning.",
+      "example_2": "A small yellow duck follows its mother into the water after lunch.",
+      "trans_1": "鴨子每天早上在池塘裡游泳。",
+      "trans_2": "午餐後，一隻小黃鴨跟著媽媽游進水裡。"
+    },
+    {
+      "date": "261223",
+      "word": "luck",
+      "chinese": "運氣",
+      "example_1": "Good luck! I hope you win the game.",
+      "example_2": "We had good luck today because the heavy rain stopped before we left.",
+      "trans_1": "祝你好運！希望你贏得這場比賽。",
+      "trans_2": "今天我們運氣很好，因為大雨在我們出門前就停了。"
+    },
+    {
+      "date": "261223",
+      "word": "suck",
+      "chinese": "吸",
+      "example_1": "I suck the juice through a straw.",
+      "example_2": "He sucks the hot soup slowly so that it does not spill.",
+      "trans_1": "我用吸管吸果汁。",
+      "trans_2": "他慢慢吸著熱湯，這樣就不會灑出來。"
+    },
+    {
+      "date": "261223",
+      "word": "stuck",
+      "chinese": "卡住",
+      "example_1": "The small toy car is stuck under the chair.",
+      "example_2": "My bag is stuck in the door, so I open it again.",
+      "trans_1": "那輛小玩具車卡在椅子下面。",
+      "trans_2": "我的書包卡在門上，所以我又打開一次。"
+    },
+    {
+      "date": "261223",
+      "word": "lollipop",
+      "chinese": "棒棒糖",
+      "example_1": "I have a red lollipop in my pocket.",
+      "example_2": "She gave me a blue lollipop after we ate lunch.",
+      "trans_1": "我口袋裡有一根紅色棒棒糖。",
+      "trans_2": "午餐後她給了我一根藍色棒棒糖。"
+    },
+    {
+      "date": "261223",
+      "word": "all",
+      "chinese": "全部",
+      "example_1": "All the children are ready for class.",
+      "example_2": "All of my books are on the desk because I am reading.",
+      "trans_1": "所有小朋友都準備好上課了。",
+      "trans_2": "我所有的書都在桌上，因為我正在看書。"
+    },
+    {
+      "date": "261223",
+      "word": "orange",
+      "chinese": "橘子",
+      "example_1": "The orange is sweet and full of juice.",
+      "example_2": "I peel the orange before I eat it, so my hands stay clean.",
+      "trans_1": "這個橘子很甜，滿滿都是汁。",
+      "trans_2": "我在吃之前把橘子剝皮，所以雙手保持乾淨。"
+    },
+    {
+      "date": "261223",
+      "word": "know",
+      "chinese": "知道",
+      "example_1": "I know the answer to this question.",
+      "example_2": "I do not know her name, so I ask the teacher.",
+      "trans_1": "我知道這個問題的答案。",
+      "trans_2": "我不知道她的名字，所以我問老師。"
     }
   ],
   "level1": [
@@ -2438,7 +2528,7 @@
       "chinese": "足夠的",
       "example_1": "There is enough water in my bottle.",
       "example_2": "I don't have enough money to buy that toy.",
-      "trans_1": "我的瓶子裡有足夠的水。",
+      "trans_1": "我的瓶子裡水夠用。",
       "trans_2": "我沒有足夠的錢買那個玩具。"
     },
     {
@@ -2735,7 +2825,7 @@
       "chinese": "珠",
       "example_1": "There is a bead of dew on that leaf.",
       "example_2": "She has beads on her braid.",
-      "trans_1": "葉子上有一顆露珠。",
+      "trans_1": "葉子上有一滴露珠。",
       "trans_2": "她的辮子上戴著珠子。"
     },
     {
@@ -4169,7 +4259,7 @@
       "example_1": "I was happy to accept the birthday gift from my friend.",
       "example_2": "Our picky cat will only accept belly rubs for exactly three seconds before running away.",
       "trans_1": "我很高興收到朋友送的生日禮物。",
-      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就跑開了。"
+      "trans_2": "我們家那隻挑剔的貓咪肯被摸肚子三秒鐘，然後就會跑開。"
     },
     {
       "date": "261209",
@@ -4296,6 +4386,105 @@
       "example_2": "My pet rock is in good hands with my little sister while I am at school, because she reads him bedtime stories.",
       "trans_1": "您不在家的時候不用擔心您的倉鼠，它會在我這裡得到很好的照顧。",
       "trans_2": "我上學的時候，我的寵物石頭由我妹妹照顧得很好，因為她會給它講睡前故事。"
+    },
+    {
+      "date": "261223",
+      "word": "collect",
+      "chinese": "收集",
+      "example_1": "We collect old bottles for the recycling bin.",
+      "example_2": "She collects stamps from every country she visits, so she has hundreds.",
+      "trans_1": "我們把舊瓶子收集起來放到回收桶。",
+      "trans_2": "她收集去過的每個國家的郵票，所以已經有幾百張了。"
+    },
+    {
+      "date": "261223",
+      "word": "rent",
+      "chinese": "租",
+      "example_1": "They rent a small boat for the afternoon.",
+      "example_2": "We rent the classroom every Saturday because our English club needs a big room.",
+      "trans_1": "他們租了一艘小船玩一個下午。",
+      "trans_2": "我們每週六租教室，因為英文社需要一個大房間。"
+    },
+    {
+      "date": "261223",
+      "word": "underground",
+      "chinese": "地下",
+      "example_1": "The train goes underground for three stops.",
+      "example_2": "The shop is underground, so we have to walk down the stairs.",
+      "trans_1": "列車在地下行駛三站。",
+      "trans_2": "那家店在地下，所以我們得走樓梯下去。"
+    },
+    {
+      "date": "261223",
+      "word": "skill",
+      "chinese": "技能",
+      "example_1": "Reading is an important skill for every student.",
+      "example_2": "He learned this skill from his grandfather, who was a cook.",
+      "trans_1": "閱讀對每個學生來說都是一項重要的技能。",
+      "trans_2": "他從當廚師的爺爺那裡學會了這項技能。"
+    },
+    {
+      "date": "261223",
+      "word": "remain",
+      "chinese": "剩下的",
+      "example_1": "Please remain in your seat until the bell rings.",
+      "example_2": "After the storm, only two old trees remain in the garden.",
+      "trans_1": "請留在座位上，直到鈴聲響起。",
+      "trans_2": "暴風雨過後，花園裡只剩下兩棵老樹。"
+    },
+    {
+      "date": "261223",
+      "word": "separate",
+      "chinese": "分離",
+      "example_1": "We put the fruit in separate bags.",
+      "example_2": "The teacher will separate the class into two groups so everyone can talk.",
+      "trans_1": "我們把水果分開裝在不同袋子裡。",
+      "trans_2": "老師會把班級分成兩組，這樣每個人都能說話。"
+    },
+    {
+      "date": "261223",
+      "word": "purchase",
+      "chinese": "購買",
+      "example_1": "She wants to purchase a new school bag.",
+      "example_2": "You can purchase these snacks at the station, but they are expensive.",
+      "trans_1": "她想買一個新的書包。",
+      "trans_2": "你可以在車站買這些點心，但它們很貴。"
+    },
+    {
+      "date": "261223",
+      "word": "sturdy",
+      "chinese": "結實的",
+      "example_1": "This sturdy chair is made of wood.",
+      "example_2": "We need a sturdy box because we are moving the plates.",
+      "trans_1": "這把結實的椅子是木頭做的。",
+      "trans_2": "我們需要一個結實的箱子，因為我們要搬這些盤子。"
+    },
+    {
+      "date": "261223",
+      "word": "offer",
+      "chinese": "提供",
+      "example_1": "The shop offers a free bag with every purchase.",
+      "example_2": "My grandmother often offers me hot soup when I visit her in winter.",
+      "trans_1": "這家店每買一次就送一個免費袋子。",
+      "trans_2": "冬天我去看奶奶時，她常常煮熱湯給我。"
+    },
+    {
+      "date": "261223",
+      "word": "deposit",
+      "chinese": "存款, 訂金",
+      "example_1": "I deposit a small amount of money every month.",
+      "example_2": "We paid a deposit for the apartment, so we can move in next month.",
+      "trans_1": "我每個月都存一點錢。",
+      "trans_2": "我們付了公寓的押金，所以下個月就能搬進去。"
+    },
+    {
+      "date": "261223",
+      "word": "savings account",
+      "chinese": "儲蓄帳戶",
+      "example_1": "My savings account has enough money for a new bike.",
+      "example_2": "He put all his birthday money in a savings account so it will grow.",
+      "trans_1": "我的儲蓄帳戶有夠買一台新腳踏車的錢。",
+      "trans_2": "他把生日拿到的錢都存進儲蓄帳戶，這樣錢才會變多。"
     }
   ],
   "level3": [
@@ -6621,7 +6810,7 @@
       "example_1": "We saw the small snake slither into the garden bushes.",
       "example_2": "We watched the garden snake slither quietly through the green grass.",
       "trans_1": "我們看到那條小蛇溜進了花園的灌木叢裡。",
-      "trans_2": "我們看著花園蛇悄無聲息地在綠草叢中滑行。"
+      "trans_2": "我們看著花園裡的蛇悄無聲息地在綠草叢中滑行。"
     },
     {
       "date": "261119",
