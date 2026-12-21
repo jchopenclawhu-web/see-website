@@ -1198,10 +1198,10 @@
 
 ## remain
 - Chinese: 剩下的
-- Example 1: Please remain in your seat until the bell rings.
-- Translation 1: 請留在座位上，直到鈴聲響起。
-- Example 2: After the storm, only two old trees remain in the garden.
-- Translation 2: 暴風雨過後，花園裡只剩下兩棵老樹。
+- Example 1: Two candies remain in the box after lunch.
+- Translation 1: 午餐後，盒子裡只剩下兩顆糖果。
+- Example 2: Only three pieces of bread remain because my brother ate the rest.
+- Translation 2: 因為弟弟把其他的吃掉了，所以只剩下三片麵包。
 
 ## separate
 - Chinese: 分離
