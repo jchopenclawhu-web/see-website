@@ -1338,7 +1338,7 @@
       "chinese": "蟲",
       "example_1": "Spiders are not bugs.",
       "example_2": "I don't like bugs.",
-      "trans_1": "蜘蛛不是昆蟲。",
+      "trans_1": "蜘蛛不是蟲。",
       "trans_2": "我不喜歡蟲子。"
     },
     {
@@ -1375,7 +1375,7 @@
       "example_1": "My mom is awake at 6:00.",
       "example_2": "My dad is still awake at 2:00am.",
       "trans_1": "我媽媽早上六點就醒了。",
-      "trans_2": "凌晨兩點，我爸爸還沒睡。"
+      "trans_2": "凌晨兩點了，我爸爸還沒睡。"
     },
     {
       "date": "261216",
@@ -4427,10 +4427,10 @@
       "date": "261223",
       "word": "remain",
       "chinese": "剩下的",
-      "example_1": "Please remain in your seat until the bell rings.",
-      "example_2": "After the storm, only two old trees remain in the garden.",
-      "trans_1": "請留在座位上，直到鈴聲響起。",
-      "trans_2": "暴風雨過後，花園裡只剩下兩棵老樹。"
+      "example_1": "Two candies remain in the box after lunch.",
+      "example_2": "Only three pieces of bread remain because my brother ate the rest.",
+      "trans_1": "午餐後，盒子裡只剩下兩顆糖果。",
+      "trans_2": "因為弟弟把其他的吃掉了，所以只剩下三片麵包。"
     },
     {
       "date": "261223",
