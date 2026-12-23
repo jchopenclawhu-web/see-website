@@ -556,6 +556,9 @@ function logAnswer(cardEl, message) {
 }
 
 async function bootstrapStudent() {
+  // The old gate stored {student_id, code} in the CLEAR in localStorage.
+  // On a shared tablet that PIN must not survive the upgrade — remove it.
+  try { localStorage.removeItem('see_student_v1'); } catch (e) {}
   // A remembered session skips the gate. The server answers with the
   // student's CURRENT level, so a child who was promoted to the next class
   // gets the new content without re-entering a code.
