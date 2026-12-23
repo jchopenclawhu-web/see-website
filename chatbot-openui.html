@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW" data-openui-theme="light">
 <head>
-    <meta property="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <meta name="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
 
     <meta name="twitter:description" content="珊蒂美語 AI 英語助教 — 用互動卡片學英文，隨時問問題、練口說。">
 
@@ -119,13 +119,17 @@ html{color-scheme:light}
 <div id="gate" class="gate" hidden>
   <div class="gate-card">
     <h2>你是誰？<br>Who are you?</h2>
-    <div id="gate-levels"></div>
-    <div id="gate-names" hidden></div>
-    <div id="gate-code" hidden>
-      <p id="gate-who" class="gate-q"></p>
+    <div id="gate-pin-step">
+      <p class="gate-q">輸入老師給你的 4 位數字 · Enter your 4-digit code</p>
       <input id="gate-pin" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="4 位數字">
       <button id="gate-go" type="button" class="see-btn see-btn-primary">開始 Start</button>
       <div id="gate-err" class="err"></div>
+    </div>
+    <div id="gate-confirm" hidden>
+      <p id="gate-who" class="gate-q"></p>
+      <button id="gate-yes" type="button" class="see-btn see-btn-primary">是我 · Yes, that's me</button>
+      <button id="gate-no" type="button" class="see-btn see-btn-plain">不是我 · Not me</button>
+      <div id="gate-err2" class="err"></div>
     </div>
     <div id="gate-teacher">
       <button id="gate-teacher-open" type="button" class="see-btn see-btn-plain">老師登入 · Teacher</button>
@@ -322,94 +326,59 @@ function addSpeakButton(bot, text) {
 
 
 // --- Identity -------------------------------------------------------------
-// "Tap your name, then type the 4 digits the teacher gave you." Saved on the
-// device so a student only does it once; the code is their only credential and
-// it never leaves this machine (the API stores it hashed in a local file, and
-// progress is a local SQLite table).
-const WHO_KEY = 'see_student_v1';
-let me = null;                       // {student:{...}, summary:{...}}
+// PIN-first, server-authoritative. The browser sends FOUR DIGITS and nothing
+// else; the server answers with the ONE matching display name, which the
+// child confirms ("Is this you?"). There is no class picker, no name picker
+// and no /roster request — a stranger who opens the page sees only a PIN
+// box.
+//
+// What the browser keeps is an opaque SESSION token. Not the code, not a
+// student id. Progress writes are therefore scoped by the student the SERVER
+// verified, so a tampered id writes to the signed-in child and to nobody else.
+//
+// The level is never stored in the browser: /session and /signin/confirm
+// return the student's CURRENT level from the live roster, so a child who is
+// promoted to the next class moves up automatically.
+const WHO_KEY = 'see_session_v1';
+let me = null;                       // {student:{...}, summary:{...}, session:'...'}
 const gate = document.getElementById('gate');
-const gateLevels = document.getElementById('gate-levels');
-const gateNames = document.getElementById('gate-names');
-const gateCode = document.getElementById('gate-code');
+const gatePinStep = document.getElementById('gate-pin-step');
+const gateConfirm = document.getElementById('gate-confirm');
 const gateWho = document.getElementById('gate-who');
 const gatePin = document.getElementById('gate-pin');
 const gateErr = document.getElementById('gate-err');
+const gateErr2 = document.getElementById('gate-err2');
 const chip = document.getElementById('chip');
-let rosterCache = null;
+let pendingToken = null;
 
-async function roster() {
-  if (rosterCache) return rosterCache;
-  const r = await fetch(API + '/roster');
-  if (!r.ok) throw new Error('roster HTTP ' + r.status);
-  rosterCache = await r.json();
-  return rosterCache;
+function authHeaders() {
+  const h = { 'Content-Type': 'application/json' };
+  if (me && me.session) h['x-see-session'] = me.session;
+  return h;
 }
 
 function openGate() {
   gate.hidden = false;
-  gateNames.hidden = true;
-  gateCode.hidden = true;
-  gateLevels.hidden = false;
+  gateConfirm.hidden = true;
+  gatePinStep.hidden = false;
   gateErr.textContent = '';
+  gateErr2.textContent = '';
   gatePin.value = '';
+  pendingToken = null;
   const tf = document.getElementById('gate-teacher-form');
   if (tf) tf.hidden = true;
-  gateLevels.innerHTML = '<p class="gate-q">你是哪一班？ Which class?</p>';
-  roster().then(data => {
-    Object.keys(data.levels || {}).forEach(label => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'see-btn';
-      b.textContent = label;
-      b.addEventListener('click', () => pickClass(label, data.levels[label]));
-      gateLevels.appendChild(b);
-    });
-  }).catch(() => { gateErr.textContent = 'Cannot load the class list.'; });
-}
-
-function pickClass(label, students) {
-  gateLevels.hidden = true;
-  gateNames.hidden = false;
-  gateNames.innerHTML = '<p class="gate-q">' + label + ' — 你的名字？ Your name?</p>';
-  students.forEach(s => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'see-btn';
-    b.textContent = s.first_en + (s.given_zh ? ' · ' + s.given_zh : '');
-    b.addEventListener('click', () => pickStudent(s));
-    gateNames.appendChild(b);
-  });
-  const back = document.createElement('button');
-  back.type = 'button';
-  back.className = 'see-btn see-btn-plain';
-  back.textContent = '← 換班級';
-  back.addEventListener('click', openGate);
-  gateNames.appendChild(back);
-}
-
-function pickStudent(s) {
-  gateNames.hidden = true;
-  gateCode.hidden = false;
-  gateWho.textContent = s.name_en + (s.name_zh ? ' ' + s.name_zh : '') + ' — 輸入老師給你的 4 位數字';
-  gatePin.value = '';
-  gateErr.textContent = '';
-  gatePin.dataset.id = s.id;
   gatePin.focus();
 }
 
-let submitting = false;
+// Step 1: the 4 digits. The server answers with one name — or with the same
+// generic error for a wrong code, an unknown code and an ambiguous code.
 async function submitCode() {
-  if (submitting) return;                       // input + Enter both fire
-  const id = gatePin.dataset.id;
   const code = (gatePin.value || '').trim();
-  if (!id || code.length !== 4) { gateErr.textContent = '請輸入 4 位數字。'; return; }
-  submitting = true;
-  setTimeout(() => { submitting = false; }, 1500);
+  if (code.length !== 4) { gateErr.textContent = '請輸入 4 位數字。'; return; }
   try {
-    const r = await fetch(API + '/identify', {
+    const r = await fetch(API + '/signin', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ student_id: id, code: code }),
+      body: JSON.stringify({ code: code }),
     });
     if (!r.ok) {
       gateErr.textContent = r.status === 429 ? '太多次了，等一分鐘再試。'
@@ -418,18 +387,76 @@ async function submitCode() {
       return;
     }
     const data = await r.json();
-    adopt(data, code);
+    pendingToken = data.pending_token;
+    const nm = data.name_en + (data.given_zh ? ' · ' + data.given_zh : '');
+    gateWho.textContent = '是你嗎？ Is this you? — ' + nm;
+    gatePinStep.hidden = true;
+    gateConfirm.hidden = false;
+    gateErr2.textContent = '';
   } catch (e) {
     gateErr.textContent = 'Network error — try again.';
   }
 }
 
-function adopt(data, code) {
-  me = { student: data.student, summary: data.summary, code: code };
-  try { localStorage.setItem(WHO_KEY, JSON.stringify({ student_id: data.student.id, code: code })); } catch (e) {}
+// Step 2: the child confirms. The server issues the session.
+async function confirmYes() {
+  if (!pendingToken) { openGate(); return; }
+  try {
+    const r = await fetch(API + '/signin/confirm', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pending_token: pendingToken }),
+    });
+    if (!r.ok) {
+      gateErr2.textContent = '請重新輸入。 Please try again.';
+      pendingToken = null;
+      openGate();
+      return;
+    }
+    const data = await r.json();
+    adopt(data);
+  } catch (e) {
+    gateErr2.textContent = 'Network error — try again.';
+  }
+}
+
+// "Not me" — drop the pending confirmation and go back to the PIN box.
+async function confirmNo() {
+  const tok = pendingToken;
+  pendingToken = null;
+  if (tok) {
+    try {
+      await fetch(API + '/signin/cancel', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pending_token: tok }),
+      });
+    } catch (e) { /* the pending token expires on its own */ }
+  }
+  openGate();
+}
+
+function adopt(data) {
+  me = { student: data.student, summary: data.summary, session: data.session };
+  try { localStorage.setItem(WHO_KEY, data.session); } catch (e) {}
   gate.hidden = true;
   renderChip();
   scroll();
+}
+
+// Sign out: the server forgets the session AND the page forgets the display,
+// so the next child at this tablet starts from nothing.
+async function signOut() {
+  const tok = me && me.session;
+  me = null;
+  try { localStorage.removeItem(WHO_KEY); } catch (e) {}
+  if (tok) {
+    try {
+      await fetch(API + '/signout', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session: tok }),
+      });
+    } catch (e) { /* the session expires on its own */ }
+  }
+  openGate();
 }
 
 function renderChip() {
@@ -454,7 +481,13 @@ if (gatePin) {
 }
 const gateGo = document.getElementById('gate-go');
 if (gateGo) gateGo.addEventListener('click', submitCode);
-if (chip) chip.addEventListener('click', openGate);
+const gateYes = document.getElementById('gate-yes');
+if (gateYes) gateYes.addEventListener('click', confirmYes);
+const gateNo = document.getElementById('gate-no');
+if (gateNo) gateNo.addEventListener('click', confirmNo);
+// Tapping the name chip signs OUT: on a shared tablet the next child must not
+// inherit this one's session, and the server must forget it too.
+if (chip) chip.addEventListener('click', () => { if (me && me.teacher) openGate(); else signOut(); });
 
 // --- Staff door -----------------------------------------------------------
 // One shared code from .env. It lets a teacher — or Chun testing the page —
@@ -514,8 +547,8 @@ function logAnswer(cardEl, message) {
   const yes = /correct|yes!|right!|太棒|對了|很好/i.test(message);
   const correct = yes && !no;
   fetch(API + '/progress', {
-    method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ student_id: me.student.id, code: me.code,
+    method: 'POST', headers: authHeaders(),
+    body: JSON.stringify({ session: me.session,
                            word: word, correct: correct, kind: 'quiz' }),
   }).then(r => r.ok ? r.json() : null).then(d => {
     if (d && d.summary) { me.summary = d.summary; renderChip(); }
@@ -523,16 +556,19 @@ function logAnswer(cardEl, message) {
 }
 
 async function bootstrapStudent() {
-  let saved = null;
-  try { saved = JSON.parse(localStorage.getItem(WHO_KEY) || 'null'); } catch (e) {}
-  if (saved && saved.student_id && saved.code) {
+  // A remembered session skips the gate. The server answers with the
+  // student's CURRENT level, so a child who was promoted to the next class
+  // gets the new content without re-entering a code.
+  let token = null;
+  try { token = localStorage.getItem(WHO_KEY) || null; } catch (e) {}
+  if (token) {
     try {
-      const r = await fetch(API + '/identify', {
+      const r = await fetch(API + '/session', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(saved),
+        body: JSON.stringify({ session: token }),
       });
-      if (r.ok) { adopt(await r.json(), saved.code); return; }
-      if (r.status === 403) localStorage.removeItem(WHO_KEY);   // code changed
+      if (r.ok) { adopt(await r.json()); return; }
+      try { localStorage.removeItem(WHO_KEY); } catch (e) {}   // expired / revoked
     } catch (e) { /* offline: ask again */ }
   }
   openGate();
