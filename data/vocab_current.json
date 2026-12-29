@@ -1502,6 +1502,60 @@
       "example_2": "I do not know her name, so I ask the teacher.",
       "trans_1": "我知道這個問題的答案。",
       "trans_2": "我不知道她的名字，所以我問老師。"
+    },
+    {
+      "date": "261230",
+      "word": "friend",
+      "chinese": "朋友",
+      "example_1": "My friend sits next to me in class.",
+      "example_2": "When I do not understand my homework, my friend helps me.",
+      "trans_1": "我的朋友坐在我旁邊上課。",
+      "trans_2": "當我不會寫作業時，我的朋友會幫我。"
+    },
+    {
+      "date": "261230",
+      "word": "walk",
+      "chinese": "走",
+      "example_1": "We walk to school every morning.",
+      "example_2": "Because my dog likes to run, I walk to the park on Sundays.",
+      "trans_1": "我們每天早上走路上學。",
+      "trans_2": "因為我的狗喜歡跑，所以我星期天會走到公園。"
+    },
+    {
+      "date": "261230",
+      "word": "talk",
+      "chinese": "說",
+      "example_1": "I talk to my teacher after class.",
+      "example_2": "When we met at the door, we talked about our new class.",
+      "trans_1": "下課後我會跟老師說話。",
+      "trans_2": "我們在門口相遇時，談論了我們的新班級。"
+    },
+    {
+      "date": "261230",
+      "word": "play",
+      "chinese": "玩",
+      "example_1": "The children play in the park after school.",
+      "example_2": "My brother and I play basketball when the weather is cool.",
+      "trans_1": "放學後小朋友們在公園裡玩。",
+      "trans_2": "天氣涼爽的時候，我和弟弟會打籃球。"
+    },
+    {
+      "date": "261230",
+      "word": "father",
+      "chinese": "父親",
+      "example_1": "My father drives me to school.",
+      "example_2": "My father cooks dinner for us on Friday because he likes cooking.",
+      "trans_1": "爸爸開車送我上學。",
+      "trans_2": "因為爸爸喜歡做菜，他會在星期五為我們做晚餐。"
+    },
+    {
+      "date": "261230",
+      "word": "mother",
+      "chinese": "母親",
+      "example_1": "My mother works in a hospital.",
+      "example_2": "My mother reads me a story before I sleep so I can dream.",
+      "trans_1": "媽媽在醫院工作。",
+      "trans_2": "睡前媽媽會讀故事給我聽，讓我做夢。"
     }
   ],
   "level1": [
@@ -2881,6 +2935,69 @@
       "example_2": "Turn off the light when you are done.",
       "trans_1": "請關燈。",
       "trans_2": "用完後請關燈。"
+    },
+    {
+      "date": "261230",
+      "word": "square",
+      "chinese": "方塊",
+      "example_1": "Draw a square on the paper with your pencil.",
+      "example_2": "A square has four equal sides, so we can cut this cake into four squares.",
+      "trans_1": "用鉛筆在紙上畫一個正方形。",
+      "trans_2": "正方形有四條一樣長的邊，所以我們可以把蛋糕切成四塊正方形。"
+    },
+    {
+      "date": "261230",
+      "word": "triangle",
+      "chinese": "三角形",
+      "example_1": "The roof of the house is a triangle.",
+      "example_2": "A triangle has three sides, so this sign shows a warning to drivers.",
+      "trans_1": "房子的屋頂是一個三角形。",
+      "trans_2": "三角形有三條邊，所以這個標誌是在提醒司機。"
+    },
+    {
+      "date": "261230",
+      "word": "rectangle",
+      "chinese": "長方形",
+      "example_1": "My notebook has a red rectangle on the front.",
+      "example_2": "A door is a rectangle, so it is easy to measure its width and height.",
+      "trans_1": "我的筆記本封面有一個紅色的長方形。",
+      "trans_2": "門是一個長方形，所以很容易量出它的寬和高。"
+    },
+    {
+      "date": "261230",
+      "word": "ago",
+      "chinese": "以前",
+      "example_1": "Two weeks ago I visited my grandparents.",
+      "example_2": "Long ago, people wrote letters because there were no phones.",
+      "trans_1": "兩個星期前我去看了祖父母。",
+      "trans_2": "很久以前，人們寫信，因為當時沒有電話。"
+    },
+    {
+      "date": "261230",
+      "word": "cloth",
+      "chinese": "布",
+      "example_1": "This cloth is soft and clean.",
+      "example_2": "I use a wet cloth to wipe the table because the juice spilled on it.",
+      "trans_1": "這塊布又軟又乾淨。",
+      "trans_2": "因為果汁灑在桌子上，我用濕布擦桌子。"
+    },
+    {
+      "date": "261230",
+      "word": "clothes",
+      "chinese": "衣服",
+      "example_1": "I put on warm clothes before I go out.",
+      "example_2": "My clothes are too big now because I grew taller this year.",
+      "trans_1": "出門前我穿上保暖的衣服。",
+      "trans_2": "因為我今年長高了，我的衣服現在變得有點太大了。"
+    },
+    {
+      "date": "261230",
+      "word": "whose",
+      "chinese": "誰",
+      "example_1": "Whose bag is on the desk?",
+      "example_2": "I wonder whose jacket this is because it is too big for me.",
+      "trans_1": "桌子上的是誰的書包？",
+      "trans_2": "這是誰的外套呢？因為對我來說它太大了。"
     }
   ],
   "level2": [
@@ -4295,7 +4412,7 @@
       "example_1": "I plead with my mom to let me buy a new Switch.",
       "example_2": "My puppy will plead with big eyes when he wants a treat.",
       "trans_1": "我懇求媽媽讓我買一台新的Switch遊戲機。",
-      "trans_2": ""
+      "trans_2": "我的小狗想要零食的時候，會用大眼睛懇求我。"
     },
     {
       "date": "261216",
@@ -4485,6 +4602,60 @@
       "example_2": "He put all his birthday money in a savings account so it will grow.",
       "trans_1": "我的儲蓄帳戶有夠買一台新腳踏車的錢。",
       "trans_2": "他把生日拿到的錢都存進儲蓄帳戶，這樣錢才會變多。"
+    },
+    {
+      "date": "261230",
+      "word": "underneath",
+      "chinese": "在...下面",
+      "example_1": "The cat hides underneath the table.",
+      "example_2": "The ball rolled underneath the bed, so I had to look for it.",
+      "trans_1": "貓咪躲在桌子底下。",
+      "trans_2": "球滾到床底下，所以我得去找它。"
+    },
+    {
+      "date": "261230",
+      "word": "sharpen",
+      "chinese": "削尖",
+      "example_1": "I sharpen my pencil before I write.",
+      "example_2": "Dad sharpens the knife carefully so he does not cut his hand.",
+      "trans_1": "我在寫字前會先削鉛筆。",
+      "trans_2": "爸爸小心地磨刀，以免割傷自己的手。"
+    },
+    {
+      "date": "261230",
+      "word": "respect",
+      "chinese": "尊重",
+      "example_1": "We respect our teacher and listen to her.",
+      "example_2": "My dad taught me to respect other people, even when I disagree with them.",
+      "trans_1": "我們尊敬老師，會聽她說話。",
+      "trans_2": "爸爸教我要尊重別人，即使我跟他意見不同。"
+    },
+    {
+      "date": "261230",
+      "word": "calm",
+      "chinese": "冷靜的",
+      "example_1": "Please stay calm in the library.",
+      "example_2": "He was calm before the test because he studied every night.",
+      "trans_1": "請在圖書館保持冷靜。",
+      "trans_2": "考試前他很冷靜，因為他每天晚上都有讀書。"
+    },
+    {
+      "date": "261230",
+      "word": "ornament",
+      "chinese": "裝飾品",
+      "example_1": "We hung an ornament on the tree.",
+      "example_2": "This ornament is made of glass, so it is a little heavy.",
+      "trans_1": "我們在樹上掛了一個裝飾品。",
+      "trans_2": "這個裝飾品是玻璃做的，所以有一點重。"
+    },
+    {
+      "date": "261230",
+      "word": "dollar",
+      "chinese": "美元",
+      "example_1": "This notebook costs three dollars.",
+      "example_2": "He saved ten dollars in his jar so he could buy a new book.",
+      "trans_1": "這本筆記本要三美元。",
+      "trans_2": "他在存錢罐裡存了十美元，這樣他就可以買一本新書。"
     }
   ],
   "level3": [
@@ -5484,7 +5655,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他太累了，走不動路了。",
+      "trans_1": "他累得走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
