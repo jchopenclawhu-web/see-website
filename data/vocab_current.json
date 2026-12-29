@@ -1221,7 +1221,7 @@
       "chinese": "再次",
       "example_1": "I love to have ice cream again.",
       "example_2": "I watch that movie again.",
-      "trans_1": "我好想再吃一次冰淇淋。",
+      "trans_1": "我好想再吃冰淇淋。",
       "trans_2": "我又看了一遍那部電影。"
     },
     {
@@ -1338,7 +1338,7 @@
       "chinese": "蟲",
       "example_1": "Spiders are not bugs.",
       "example_2": "I don't like bugs.",
-      "trans_1": "蜘蛛不是蟲。",
+      "trans_1": "蜘蛛不是昆蟲。",
       "trans_2": "我不喜歡蟲子。"
     },
     {
@@ -1375,7 +1375,7 @@
       "example_1": "My mom is awake at 6:00.",
       "example_2": "My dad is still awake at 2:00am.",
       "trans_1": "我媽媽早上六點就醒了。",
-      "trans_2": "凌晨兩點了，我爸爸還沒睡。"
+      "trans_2": "凌晨兩點，我爸爸還沒睡。"
     },
     {
       "date": "261216",
@@ -2528,7 +2528,7 @@
       "chinese": "足夠的",
       "example_1": "There is enough water in my bottle.",
       "example_2": "I don't have enough money to buy that toy.",
-      "trans_1": "我的瓶子裡水夠用。",
+      "trans_1": "我的瓶子裡有足夠的水。",
       "trans_2": "我沒有足夠的錢買那個玩具。"
     },
     {
@@ -2537,7 +2537,7 @@
       "chinese": "邀請",
       "example_1": "Let's invite your friends to our home.",
       "example_2": "I want to invite my friends to my party.",
-      "trans_1": "不如邀請你的朋友來我家玩吧。",
+      "trans_1": "邀請你的朋友來我家玩吧。",
       "trans_2": "我想邀請我的朋友們來參加我的派對。"
     },
     {
@@ -2825,7 +2825,7 @@
       "chinese": "珠",
       "example_1": "There is a bead of dew on that leaf.",
       "example_2": "She has beads on her braid.",
-      "trans_1": "葉子上有一滴露珠。",
+      "trans_1": "葉子上有一顆露珠。",
       "trans_2": "她的辮子上戴著珠子。"
     },
     {
@@ -3997,7 +3997,7 @@
       "chinese": "考慮",
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
-      "trans_1": "我會考慮讀一本新書。",
+      "trans_1": "我會考慮找一本新書來讀。",
       "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
     },
     {
@@ -5484,7 +5484,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他累得走不動路了。",
+      "trans_1": "他太累了，走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
@@ -5675,6 +5675,150 @@
       "example_2": "We found great deals on shoes because the shop was closing.",
       "trans_1": "這家店每星期五都有超值優惠。",
       "trans_2": "因為鞋子行要結束營業，我們找到了超值優惠。"
+    },
+    {
+      "date": "261229",
+      "word": "immediately",
+      "chinese": "立刻",
+      "example_1": "The bell rang, so we stood up immediately.",
+      "example_2": "She finished her homework immediately after school because she was in a hurry.",
+      "trans_1": "鈴響了，所以我們立刻站起來。",
+      "trans_2": "她放學後立刻把作業寫完，因為她很趕時間。"
+    },
+    {
+      "date": "261229",
+      "word": "constantly",
+      "chinese": "不斷地",
+      "example_1": "He is constantly asking me to play with him.",
+      "example_2": "The rain fell constantly all afternoon, so our game was canceled.",
+      "trans_1": "他不斷地叫我跟他一起玩。",
+      "trans_2": "雨一下午都不斷地下，所以我們的比賽取消了。"
+    },
+    {
+      "date": "261229",
+      "word": "stage",
+      "chinese": "階段",
+      "example_1": "Our class show has three stages.",
+      "example_2": "The plants are at a new stage of growth because they get more water each day.",
+      "trans_1": "我們班的演出有三個階段。",
+      "trans_2": "植物們正處於新的生長階段，因為它們每天得到更多的水。"
+    },
+    {
+      "date": "261229",
+      "word": "adult",
+      "chinese": "成人",
+      "example_1": "That movie is only for adults.",
+      "example_2": "My brother became an adult last year, and he got his own job.",
+      "trans_1": "那部電影只適合成人看。",
+      "trans_2": "我哥哥去年長成大人了，而且找到了自己的工作。"
+    },
+    {
+      "date": "261229",
+      "word": "extraordinary",
+      "chinese": "非凡的",
+      "example_1": "The dragon in the show was extraordinary.",
+      "example_2": "She has an extraordinary memory and remembers every poem she reads.",
+      "trans_1": "演出中的龍非常了不起。",
+      "trans_2": "她的記憶力非凡，每一首讀過的詩都記得。"
+    },
+    {
+      "date": "261229",
+      "word": "observe",
+      "chinese": "觀察",
+      "example_1": "We observe the stars every clear night.",
+      "example_2": "The scientist observed the plants for a month before she wrote her report.",
+      "trans_1": "每個晴朗的夜晚我們都觀察星星。",
+      "trans_2": "那位科學家觀察植物一個月，然後才寫報告。"
+    },
+    {
+      "date": "261229",
+      "word": "culture",
+      "chinese": "文化",
+      "example_1": "Food is an important part of a culture.",
+      "example_2": "Our class studied the culture of Taiwan by tasting many local foods.",
+      "trans_1": "食物是文化的重要部分。",
+      "trans_2": "我們班透過品嚐許多在地食物來研究台灣的文化。"
+    },
+    {
+      "date": "261229",
+      "word": "raise",
+      "chinese": "舉",
+      "example_1": "Please raise your hand if you know the answer.",
+      "example_2": "The children raised their hands because they all wanted to try.",
+      "trans_1": "如果你知道答案請舉手。",
+      "trans_2": "孩子們舉起手，因為他們都想試試看。"
+    },
+    {
+      "date": "261229",
+      "word": "concentration",
+      "chinese": "專注",
+      "example_1": "He had great concentration during the math test.",
+      "example_2": "Listening to music makes concentration harder, so I study in a quiet room.",
+      "trans_1": "他數學考試時非常專注。",
+      "trans_2": "聽音樂會讓人更難專注，所以我都在安靜的房間讀書。"
+    },
+    {
+      "date": "261229",
+      "word": "swear",
+      "chinese": "發誓",
+      "example_1": "The boys swear they will clean the room.",
+      "example_2": "My friend swears that she has never seen the movie before.",
+      "trans_1": "男生們發誓他們會打掃房間。",
+      "trans_2": "我的朋友發誓她以前從來沒看過那部電影。"
+    },
+    {
+      "date": "261229",
+      "word": "suffer",
+      "chinese": "受苦",
+      "example_1": "Many people suffered when the storm hit our town.",
+      "example_2": "The animals suffered for days because the river dried up.",
+      "trans_1": "暴風雨襲擊我們小鎮時，許多人都受苦了。",
+      "trans_2": "因為河流乾涸，動物們受苦了好幾天。"
+    },
+    {
+      "date": "261229",
+      "word": "reflect",
+      "chinese": "反射",
+      "example_1": "The mirror reflects the light from the window.",
+      "example_2": "The moon reflects sunlight, so it looks bright at night.",
+      "trans_1": "鏡子反射窗戶進來的光。",
+      "trans_2": "月亮反射陽光，所以晚上看起來很亮。"
+    },
+    {
+      "date": "261229",
+      "word": "proof",
+      "chinese": "證明",
+      "example_1": "The teacher asked for proof that we did our homework.",
+      "example_2": "His wet shoes were proof that he had played in the rain.",
+      "trans_1": "老師要求我們交出做過作業的證明。",
+      "trans_2": "他濕掉的鞋子就是他曾在雨裡玩過的證明。"
+    },
+    {
+      "date": "261229",
+      "word": "phrase",
+      "chinese": "片語",
+      "example_1": "She learned a new English phrase from the song.",
+      "example_2": "The teacher showed us a useful phrase for asking questions in class.",
+      "trans_1": "她從那首歌裡學到一個新的英文片語。",
+      "trans_2": "老師給我們一個在課上問問題很有用的片語。"
+    },
+    {
+      "date": "261229",
+      "word": "chaotic",
+      "chinese": "混亂的",
+      "example_1": "The classroom was chaotic after the game.",
+      "example_2": "Our trip was chaotic because the train was late and the bags were lost.",
+      "trans_1": "比賽結束後教室裡一片混亂。",
+      "trans_2": "我們的旅行很混亂，因為火車晚點而且行李不見了。"
+    },
+    {
+      "date": "261229",
+      "word": "for example",
+      "chinese": "例如",
+      "example_1": "I like many fruits, for example mango and banana.",
+      "example_2": "He studies every day, for example by reading English aloud in the morning.",
+      "trans_1": "我喜歡很多水果，例如芒果和香蕉。",
+      "trans_2": "他每天都用功讀書，例如早上大聲朗讀英文。"
     }
   ],
   "level4": [
@@ -6665,7 +6809,7 @@
       "chinese": "演算法",
       "example_1": "An algorithm is a set of step-by-step rules that a computer follows.",
       "example_2": "Our teacher explained that an algorithm is like a recipe for a computer to follow.",
-      "trans_1": "演算法是計算機遵循的一系列循序漸進的規則。",
+      "trans_1": "演算法是一組計算機遵循的逐步規則。",
       "trans_2": "我們的老師解釋說，演算法就像是給電腦遵循的食譜。"
     },
     {
