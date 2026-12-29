@@ -864,7 +864,7 @@
 ## consider
 - Chinese: 考慮
 - Example 1: I will consider a new book to read.
-- Translation 1: 我會考慮讀一本新書。
+- Translation 1: 我會考慮找一本新書來讀。
 - Example 2: Considering it is getting cold, I brought extra clothes for the trip.
 - Translation 2: 考慮到天氣轉冷，我為這次旅行帶了額外的衣服。
 

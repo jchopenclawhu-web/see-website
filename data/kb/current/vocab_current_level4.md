@@ -766,7 +766,7 @@
 ## algorithm
 - Chinese: 演算法
 - Example 1: An algorithm is a set of step-by-step rules that a computer follows.
-- Translation 1: 演算法是計算機遵循的一系列循序漸進的規則。
+- Translation 1: 演算法是一組計算機遵循的逐步規則。
 - Example 2: Our teacher explained that an algorithm is like a recipe for a computer to follow.
 - Translation 2: 我們的老師解釋說，演算法就像是給電腦遵循的食譜。
 

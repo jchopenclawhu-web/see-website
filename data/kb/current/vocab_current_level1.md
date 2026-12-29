@@ -794,14 +794,14 @@
 ## enough
 - Chinese: 足夠的
 - Example 1: There is enough water in my bottle.
-- Translation 1: 我的瓶子裡水夠用。
+- Translation 1: 我的瓶子裡有足夠的水。
 - Example 2: I don't have enough money to buy that toy.
 - Translation 2: 我沒有足夠的錢買那個玩具。
 
 ## invite
 - Chinese: 邀請
 - Example 1: Let's invite your friends to our home.
-- Translation 1: 不如邀請你的朋友來我家玩吧。
+- Translation 1: 邀請你的朋友來我家玩吧。
 - Example 2: I want to invite my friends to my party.
 - Translation 2: 我想邀請我的朋友們來參加我的派對。
 
@@ -1025,7 +1025,7 @@
 ## bead
 - Chinese: 珠
 - Example 1: There is a bead of dew on that leaf.
-- Translation 1: 葉子上有一滴露珠。
+- Translation 1: 葉子上有一顆露珠。
 - Example 2: She has beads on her braid.
 - Translation 2: 她的辮子上戴著珠子。
 

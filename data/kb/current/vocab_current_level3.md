@@ -773,7 +773,7 @@
 ## straight
 - Chinese: 直的
 - Example 1: He was too tired to walk straight.
-- Translation 1: 他累得走不動路了。
+- Translation 1: 他太累了，走不動路了。
 - Example 2: Please go straight home after school.
 - Translation 2: 放學後請直接回家。
 
@@ -923,4 +923,116 @@
 - Translation 1: 這家店每星期五都有超值優惠。
 - Example 2: We found great deals on shoes because the shop was closing.
 - Translation 2: 因為鞋子行要結束營業，我們找到了超值優惠。
+
+## immediately
+- Chinese: 立刻
+- Example 1: The bell rang, so we stood up immediately.
+- Translation 1: 鈴響了，所以我們立刻站起來。
+- Example 2: She finished her homework immediately after school because she was in a hurry.
+- Translation 2: 她放學後立刻把作業寫完，因為她很趕時間。
+
+## constantly
+- Chinese: 不斷地
+- Example 1: He is constantly asking me to play with him.
+- Translation 1: 他不斷地叫我跟他一起玩。
+- Example 2: The rain fell constantly all afternoon, so our game was canceled.
+- Translation 2: 雨一下午都不斷地下，所以我們的比賽取消了。
+
+## stage
+- Chinese: 階段
+- Example 1: Our class show has three stages.
+- Translation 1: 我們班的演出有三個階段。
+- Example 2: The plants are at a new stage of growth because they get more water each day.
+- Translation 2: 植物們正處於新的生長階段，因為它們每天得到更多的水。
+
+## adult
+- Chinese: 成人
+- Example 1: That movie is only for adults.
+- Translation 1: 那部電影只適合成人看。
+- Example 2: My brother became an adult last year, and he got his own job.
+- Translation 2: 我哥哥去年長成大人了，而且找到了自己的工作。
+
+## extraordinary
+- Chinese: 非凡的
+- Example 1: The dragon in the show was extraordinary.
+- Translation 1: 演出中的龍非常了不起。
+- Example 2: She has an extraordinary memory and remembers every poem she reads.
+- Translation 2: 她的記憶力非凡，每一首讀過的詩都記得。
+
+## observe
+- Chinese: 觀察
+- Example 1: We observe the stars every clear night.
+- Translation 1: 每個晴朗的夜晚我們都觀察星星。
+- Example 2: The scientist observed the plants for a month before she wrote her report.
+- Translation 2: 那位科學家觀察植物一個月，然後才寫報告。
+
+## culture
+- Chinese: 文化
+- Example 1: Food is an important part of a culture.
+- Translation 1: 食物是文化的重要部分。
+- Example 2: Our class studied the culture of Taiwan by tasting many local foods.
+- Translation 2: 我們班透過品嚐許多在地食物來研究台灣的文化。
+
+## raise
+- Chinese: 舉
+- Example 1: Please raise your hand if you know the answer.
+- Translation 1: 如果你知道答案請舉手。
+- Example 2: The children raised their hands because they all wanted to try.
+- Translation 2: 孩子們舉起手，因為他們都想試試看。
+
+## concentration
+- Chinese: 專注
+- Example 1: He had great concentration during the math test.
+- Translation 1: 他數學考試時非常專注。
+- Example 2: Listening to music makes concentration harder, so I study in a quiet room.
+- Translation 2: 聽音樂會讓人更難專注，所以我都在安靜的房間讀書。
+
+## swear
+- Chinese: 發誓
+- Example 1: The boys swear they will clean the room.
+- Translation 1: 男生們發誓他們會打掃房間。
+- Example 2: My friend swears that she has never seen the movie before.
+- Translation 2: 我的朋友發誓她以前從來沒看過那部電影。
+
+## suffer
+- Chinese: 受苦
+- Example 1: Many people suffered when the storm hit our town.
+- Translation 1: 暴風雨襲擊我們小鎮時，許多人都受苦了。
+- Example 2: The animals suffered for days because the river dried up.
+- Translation 2: 因為河流乾涸，動物們受苦了好幾天。
+
+## reflect
+- Chinese: 反射
+- Example 1: The mirror reflects the light from the window.
+- Translation 1: 鏡子反射窗戶進來的光。
+- Example 2: The moon reflects sunlight, so it looks bright at night.
+- Translation 2: 月亮反射陽光，所以晚上看起來很亮。
+
+## proof
+- Chinese: 證明
+- Example 1: The teacher asked for proof that we did our homework.
+- Translation 1: 老師要求我們交出做過作業的證明。
+- Example 2: His wet shoes were proof that he had played in the rain.
+- Translation 2: 他濕掉的鞋子就是他曾在雨裡玩過的證明。
+
+## phrase
+- Chinese: 片語
+- Example 1: She learned a new English phrase from the song.
+- Translation 1: 她從那首歌裡學到一個新的英文片語。
+- Example 2: The teacher showed us a useful phrase for asking questions in class.
+- Translation 2: 老師給我們一個在課上問問題很有用的片語。
+
+## chaotic
+- Chinese: 混亂的
+- Example 1: The classroom was chaotic after the game.
+- Translation 1: 比賽結束後教室裡一片混亂。
+- Example 2: Our trip was chaotic because the train was late and the bags were lost.
+- Translation 2: 我們的旅行很混亂，因為火車晚點而且行李不見了。
+
+## for example
+- Chinese: 例如
+- Example 1: I like many fruits, for example mango and banana.
+- Translation 1: 我喜歡很多水果，例如芒果和香蕉。
+- Example 2: He studies every day, for example by reading English aloud in the morning.
+- Translation 2: 他每天都用功讀書，例如早上大聲朗讀英文。
 
