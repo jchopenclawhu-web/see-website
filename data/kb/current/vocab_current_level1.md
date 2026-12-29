@@ -1071,3 +1071,52 @@
 - Example 2: Turn off the light when you are done.
 - Translation 2: 用完後請關燈。
 
+## square
+- Chinese: 方塊
+- Example 1: Draw a square on the paper with your pencil.
+- Translation 1: 用鉛筆在紙上畫一個正方形。
+- Example 2: A square has four equal sides, so we can cut this cake into four squares.
+- Translation 2: 正方形有四條一樣長的邊，所以我們可以把蛋糕切成四塊正方形。
+
+## triangle
+- Chinese: 三角形
+- Example 1: The roof of the house is a triangle.
+- Translation 1: 房子的屋頂是一個三角形。
+- Example 2: A triangle has three sides, so this sign shows a warning to drivers.
+- Translation 2: 三角形有三條邊，所以這個標誌是在提醒司機。
+
+## rectangle
+- Chinese: 長方形
+- Example 1: My notebook has a red rectangle on the front.
+- Translation 1: 我的筆記本封面有一個紅色的長方形。
+- Example 2: A door is a rectangle, so it is easy to measure its width and height.
+- Translation 2: 門是一個長方形，所以很容易量出它的寬和高。
+
+## ago
+- Chinese: 以前
+- Example 1: Two weeks ago I visited my grandparents.
+- Translation 1: 兩個星期前我去看了祖父母。
+- Example 2: Long ago, people wrote letters because there were no phones.
+- Translation 2: 很久以前，人們寫信，因為當時沒有電話。
+
+## cloth
+- Chinese: 布
+- Example 1: This cloth is soft and clean.
+- Translation 1: 這塊布又軟又乾淨。
+- Example 2: I use a wet cloth to wipe the table because the juice spilled on it.
+- Translation 2: 因為果汁灑在桌子上，我用濕布擦桌子。
+
+## clothes
+- Chinese: 衣服
+- Example 1: I put on warm clothes before I go out.
+- Translation 1: 出門前我穿上保暖的衣服。
+- Example 2: My clothes are too big now because I grew taller this year.
+- Translation 2: 因為我今年長高了，我的衣服現在變得有點太大了。
+
+## whose
+- Chinese: 誰
+- Example 1: Whose bag is on the desk?
+- Translation 1: 桌子上的是誰的書包？
+- Example 2: I wonder whose jacket this is because it is too big for me.
+- Translation 2: 這是誰的外套呢？因為對我來說它太大了。
+

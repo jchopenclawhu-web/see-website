@@ -1097,6 +1097,7 @@
 - Example 1: I plead with my mom to let me buy a new Switch.
 - Translation 1: 我懇求媽媽讓我買一台新的Switch遊戲機。
 - Example 2: My puppy will plead with big eyes when he wants a treat.
+- Translation 2: 我的小狗想要零食的時候，會用大眼睛懇求我。
 
 ## determine
 - Chinese: 決定
@@ -1244,4 +1245,46 @@
 - Translation 1: 我的儲蓄帳戶有夠買一台新腳踏車的錢。
 - Example 2: He put all his birthday money in a savings account so it will grow.
 - Translation 2: 他把生日拿到的錢都存進儲蓄帳戶，這樣錢才會變多。
+
+## underneath
+- Chinese: 在...下面
+- Example 1: The cat hides underneath the table.
+- Translation 1: 貓咪躲在桌子底下。
+- Example 2: The ball rolled underneath the bed, so I had to look for it.
+- Translation 2: 球滾到床底下，所以我得去找它。
+
+## sharpen
+- Chinese: 削尖
+- Example 1: I sharpen my pencil before I write.
+- Translation 1: 我在寫字前會先削鉛筆。
+- Example 2: Dad sharpens the knife carefully so he does not cut his hand.
+- Translation 2: 爸爸小心地磨刀，以免割傷自己的手。
+
+## respect
+- Chinese: 尊重
+- Example 1: We respect our teacher and listen to her.
+- Translation 1: 我們尊敬老師，會聽她說話。
+- Example 2: My dad taught me to respect other people, even when I disagree with them.
+- Translation 2: 爸爸教我要尊重別人，即使我跟他意見不同。
+
+## calm
+- Chinese: 冷靜的
+- Example 1: Please stay calm in the library.
+- Translation 1: 請在圖書館保持冷靜。
+- Example 2: He was calm before the test because he studied every night.
+- Translation 2: 考試前他很冷靜，因為他每天晚上都有讀書。
+
+## ornament
+- Chinese: 裝飾品
+- Example 1: We hung an ornament on the tree.
+- Translation 1: 我們在樹上掛了一個裝飾品。
+- Example 2: This ornament is made of glass, so it is a little heavy.
+- Translation 2: 這個裝飾品是玻璃做的，所以有一點重。
+
+## dollar
+- Chinese: 美元
+- Example 1: This notebook costs three dollars.
+- Translation 1: 這本筆記本要三美元。
+- Example 2: He saved ten dollars in his jar so he could buy a new book.
+- Translation 2: 他在存錢罐裡存了十美元，這樣他就可以買一本新書。
 

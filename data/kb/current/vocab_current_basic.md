@@ -1169,3 +1169,45 @@
 - Example 2: I do not know her name, so I ask the teacher.
 - Translation 2: 我不知道她的名字，所以我問老師。
 
+## friend
+- Chinese: 朋友
+- Example 1: My friend sits next to me in class.
+- Translation 1: 我的朋友坐在我旁邊上課。
+- Example 2: When I do not understand my homework, my friend helps me.
+- Translation 2: 當我不會寫作業時，我的朋友會幫我。
+
+## walk
+- Chinese: 走
+- Example 1: We walk to school every morning.
+- Translation 1: 我們每天早上走路上學。
+- Example 2: Because my dog likes to run, I walk to the park on Sundays.
+- Translation 2: 因為我的狗喜歡跑，所以我星期天會走到公園。
+
+## talk
+- Chinese: 說
+- Example 1: I talk to my teacher after class.
+- Translation 1: 下課後我會跟老師說話。
+- Example 2: When we met at the door, we talked about our new class.
+- Translation 2: 我們在門口相遇時，談論了我們的新班級。
+
+## play
+- Chinese: 玩
+- Example 1: The children play in the park after school.
+- Translation 1: 放學後小朋友們在公園裡玩。
+- Example 2: My brother and I play basketball when the weather is cool.
+- Translation 2: 天氣涼爽的時候，我和弟弟會打籃球。
+
+## father
+- Chinese: 父親
+- Example 1: My father drives me to school.
+- Translation 1: 爸爸開車送我上學。
+- Example 2: My father cooks dinner for us on Friday because he likes cooking.
+- Translation 2: 因為爸爸喜歡做菜，他會在星期五為我們做晚餐。
+
+## mother
+- Chinese: 母親
+- Example 1: My mother works in a hospital.
+- Translation 1: 媽媽在醫院工作。
+- Example 2: My mother reads me a story before I sleep so I can dream.
+- Translation 2: 睡前媽媽會讀故事給我聽，讓我做夢。
+

@@ -773,7 +773,7 @@
 ## straight
 - Chinese: 直的
 - Example 1: He was too tired to walk straight.
-- Translation 1: 他太累了，走不動路了。
+- Translation 1: 他累得走不動路了。
 - Example 2: Please go straight home after school.
 - Translation 2: 放學後請直接回家。
 
