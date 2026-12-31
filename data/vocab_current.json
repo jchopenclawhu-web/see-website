@@ -2879,7 +2879,7 @@
       "chinese": "珠",
       "example_1": "There is a bead of dew on that leaf.",
       "example_2": "She has beads on her braid.",
-      "trans_1": "葉子上有一滴露珠。",
+      "trans_1": "葉子上有一顆露珠。",
       "trans_2": "她的辮子上戴著珠子。"
     },
     {
@@ -5619,7 +5619,7 @@
       "chinese": "保證",
       "example_1": "The company guarantees their product to work for 2 years.",
       "example_2": "Try that dish, I guarantee you will like it.",
-      "trans_1": "該公司保證其產品使用壽命為2年。",
+      "trans_1": "該公司保證其產品使用壽命為兩年。",
       "trans_2": "試試這道菜，我保證你會喜歡。"
     },
     {
@@ -5990,6 +5990,24 @@
       "example_2": "He studies every day, for example by reading English aloud in the morning.",
       "trans_1": "我喜歡很多水果，例如芒果和香蕉。",
       "trans_2": "他每天都用功讀書，例如早上大聲朗讀英文。"
+    },
+    {
+      "date": "261229",
+      "word": "heal",
+      "chinese": "療癒",
+      "example_1": "A good night of sleep helped my cold heal.",
+      "example_2": "The wound healed slowly because the doctor changed the bandage every day.",
+      "trans_1": "好好睡一晚幫助我的感冒痊癒。",
+      "trans_2": "傷口癒合得很慢，因為醫生每天幫它換繃帶。"
+    },
+    {
+      "date": "261229",
+      "word": "piece",
+      "chinese": "塊",
+      "example_1": "He broke the cookie into two small pieces.",
+      "example_2": "My sister bought a piece of bread because she was hungry on the way home.",
+      "trans_1": "他把餅乾掰成兩小塊。",
+      "trans_2": "妹妹買了一塊麵包，因為她回家路上餓了。"
     }
   ],
   "level4": [
