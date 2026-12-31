@@ -745,7 +745,7 @@
 ## guarantee
 - Chinese: 保證
 - Example 1: The company guarantees their product to work for 2 years.
-- Translation 1: 該公司保證其產品使用壽命為2年。
+- Translation 1: 該公司保證其產品使用壽命為兩年。
 - Example 2: Try that dish, I guarantee you will like it.
 - Translation 2: 試試這道菜，我保證你會喜歡。
 
@@ -1035,4 +1035,18 @@
 - Translation 1: 我喜歡很多水果，例如芒果和香蕉。
 - Example 2: He studies every day, for example by reading English aloud in the morning.
 - Translation 2: 他每天都用功讀書，例如早上大聲朗讀英文。
+
+## heal
+- Chinese: 療癒
+- Example 1: A good night of sleep helped my cold heal.
+- Translation 1: 好好睡一晚幫助我的感冒痊癒。
+- Example 2: The wound healed slowly because the doctor changed the bandage every day.
+- Translation 2: 傷口癒合得很慢，因為醫生每天幫它換繃帶。
+
+## piece
+- Chinese: 塊
+- Example 1: He broke the cookie into two small pieces.
+- Translation 1: 他把餅乾掰成兩小塊。
+- Example 2: My sister bought a piece of bread because she was hungry on the way home.
+- Translation 2: 妹妹買了一塊麵包，因為她回家路上餓了。
 

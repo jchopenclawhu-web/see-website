@@ -1025,7 +1025,7 @@
 ## bead
 - Chinese: 珠
 - Example 1: There is a bead of dew on that leaf.
-- Translation 1: 葉子上有一滴露珠。
+- Translation 1: 葉子上有一顆露珠。
 - Example 2: She has beads on her braid.
 - Translation 2: 她的辮子上戴著珠子。
 
