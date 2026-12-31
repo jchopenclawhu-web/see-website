@@ -766,7 +766,7 @@
 ## algorithm
 - Chinese: 演算法
 - Example 1: An algorithm is a set of step-by-step rules that a computer follows.
-- Translation 1: 演算法是一組計算機遵循的逐步規則。
+- Translation 1: 演算法是計算機遵循的一系列循序漸進的規則。
 - Example 2: Our teacher explained that an algorithm is like a recipe for a computer to follow.
 - Translation 2: 我們的老師解釋說，演算法就像是給電腦遵循的食譜。
 
@@ -1196,4 +1196,151 @@
 - Translation 1: 我哥哥今天身體不適，所以待在家裡。
 - Example 2: She felt under the weather after the long trip, so she rested.
 - Translation 2: 長途旅行後她覺得身體不適，所以休息了。
+
+## demolish
+- Chinese: 拆除
+- Example 1: The workers will demolish the old shed this week.
+- Translation 1: 工人們這週會拆除這間舊小屋。
+- Example 2: They had to demolish the wall because it fell down.
+- Translation 2: 他們必須拆掉那面牆，因為它倒塌了。
+
+## vigilant
+- Chinese: 警惕的
+- Example 1: Our class is always vigilant during the drill.
+- Translation 1: 我們班在演練的時候總是很警惕。
+- Example 2: The guard stays vigilant at night because thieves sometimes come.
+- Translation 2: 守衛晚上保持警惕，因為竊賊有時會出現。
+
+## economic
+- Chinese: 經濟的
+- Example 1: My uncle gave me some economic advice about saving money.
+- Translation 1: 我叔叔給了我一些關於存錢的經濟建議。
+- Example 2: They closed that factory because it was not economic to keep it running.
+- Translation 2: 他們關掉了那間工廠，因為繼續營運並不划算。
+
+## escort
+- Chinese: 護送
+- Example 1: Two policemen escort the guests to the hotel.
+- Translation 1: 兩名警察護送賓客到飯店。
+- Example 2: A driver will escort us to the airport so we will not be late.
+- Translation 2: 司機會護送我們去機場，這樣我們就不會遲到。
+
+## politican
+- Chinese: 政治家
+- Example 1: A politician came to our school to talk about jobs.
+- Translation 1: 一位政治家到我們學校來談工作的事。
+- Example 2: Many people vote because they want a politician who listens to them.
+- Translation 2: 很多人投票，因為他們想要一位會聽他們說話的政治家。
+
+## court
+- Chinese: 法庭
+- Example 1: The judge waits in the court every morning.
+- Translation 1: 法官每天早上都在法庭裡等待。
+- Example 2: The children visited the court because their class was learning about law.
+- Translation 2: 孩子們參觀了法庭，因為他們班正在學法律。
+
+## population
+- Chinese: 人口
+- Example 1: Our city has a population of about two hundred thousand.
+- Translation 1: 我們城市的人口大約有二十萬。
+- Example 2: The population of the town grew fast because a new factory opened there.
+- Translation 2: 這個鎮的人口增加得很快，因為新工廠在那裡開張了。
+
+## area
+- Chinese: 區域
+- Example 1: We cleaned the play area after the rain.
+- Translation 1: 雨過之後我們清理了遊樂區。
+- Example 2: Our school has a small reading area because many students like books.
+- Translation 2: 我們學校有一個小小的閱讀區，因為很多學生喜歡看書。
+
+## advance
+- Chinese: 進步
+- Example 1: The team will advance to the next round tomorrow.
+- Translation 1: 隊伍明天會晉級到下一輪。
+- Example 2: She worked hard to advance in English because she wanted to travel.
+- Translation 2: 她努力把英文學好以求進步，因為她想去旅行。
+
+## cannon
+- Chinese: 大砲
+- Example 1: The old cannon stands beside the castle wall.
+- Translation 1: 古老的大砲立在城堡的牆邊。
+- Example 2: The museum showed a real cannon because the fort was built long ago.
+- Translation 2: 博物館展示了一門真正的大砲，因為那座要塞是很久以前蓋的。
+
+## hinge
+- Chinese: 合頁
+- Example 1: The hinge on our gate is loose and noisy.
+- Translation 1: 我們大門上的合頁鬆了，而且會發出聲音。
+- Example 2: Dad fixed the hinge because the door would not close properly.
+- Translation 2: 爸爸修好了合頁，因為那扇門一直關不緊。
+
+## deafening
+- Chinese: 震耳欲聾
+- Example 1: The drums were deafening during the school show.
+- Translation 1: 學校表演的鼓聲震耳欲聾。
+- Example 2: The music was so deafening that we could not hear our teacher.
+- Translation 2: 音樂實在太震耳欲聾了，我們聽不見老師說話。
+
+## glint
+- Chinese: 閃爍
+- Example 1: A glint of sunlight came through the window.
+- Translation 1: 一線陽光從窗戶照進來，閃閃發亮。
+- Example 2: He saw a glint of gold on the water so he looked closer.
+- Translation 2: 他看到水面上有一道金光閃過，所以就看得更仔細了。
+
+## beetle
+- Chinese: 甲蟲
+- Example 1: A big black beetle crawled across the path.
+- Translation 1: 一隻黑色的大甲蟲爬過了小徑。
+- Example 2: My sister found a beetle under the leaves so she let it go.
+- Translation 2: 妹妹在葉子下面找到一隻甲蟲，所以就把牠放了。
+
+## stoop
+- Chinese: 哈腰
+- Example 1: Dad stooped down to pick up my shoes.
+- Translation 1: 爸爸彎下腰撿起我的鞋子。
+- Example 2: She had to stoop to enter the low door because she is tall.
+- Translation 2: 她得彎腰才能走進那扇低矮的門，因為她很高。
+
+## crinkle
+- Chinese: 皺褶
+- Example 1: There is a big crinkle in the corner of the photo.
+- Translation 1: 照片的角落有一道很大的皺褶。
+- Example 2: The old bag has a deep crinkle in the middle because it was folded too much.
+- Translation 2: 舊書包中間有一道很深的皺褶，因為它被折得太多次了。
+
+## kettle
+- Chinese: 壺
+- Example 1: The kettle sings when the water is ready.
+- Translation 1: 水開的時候，水壺就會發出聲音。
+- Example 2: Grandma put the kettle on the stove because she wanted to make tea.
+- Translation 2: 奶奶把水壺放上爐子，因為她想泡茶。
+
+## sizzle
+- Chinese: 嘶嘶聲
+- Example 1: We heard a sizzle from the kitchen.
+- Translation 1: 我們聽到廚房裡傳來嘶嘶的聲音。
+- Example 2: The sizzle of the meat was loud because the pan was very hot.
+- Translation 2: 肉下鍋的嘶嘶聲很大，因為平底鍋非常燙。
+
+## cower
+- Chinese: 退縮
+- Example 1: The little cat cowers when the dog walks by.
+- Translation 1: 小狗走過來時，小貓就會縮起來。
+- Example 2: The boy cowered behind his mother because he was afraid of the storm.
+- Translation 2: 那個男孩躲在媽媽身後，因為他害怕暴風雨。
+
+## forbid
+- Chinese: 禁止
+- Example 1: Our teacher forbids phones in the classroom.
+- Translation 1: 我們的老師禁止在教室裡使用手機。
+- Example 2: The school forbids running in the halls because it is too dangerous.
+- Translation 2: 學校禁止在走廊上奔跑，因為那樣太危險了。
+
+## take time
+- Chinese: 花時間
+- Example 1: You should take time to read every day.
+- Translation 1: 你應該每天花時間閱讀。
+- Example 2: We took time to clean the classroom because the class was messy.
+- Translation 2: 我們花時間清理教室，因為教室很亂。
 
