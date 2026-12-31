@@ -1221,7 +1221,7 @@
       "chinese": "再次",
       "example_1": "I love to have ice cream again.",
       "example_2": "I watch that movie again.",
-      "trans_1": "我好想再吃冰淇淋。",
+      "trans_1": "我好想再吃一次冰淇淋。",
       "trans_2": "我又看了一遍那部電影。"
     },
     {
@@ -1375,7 +1375,7 @@
       "example_1": "My mom is awake at 6:00.",
       "example_2": "My dad is still awake at 2:00am.",
       "trans_1": "我媽媽早上六點就醒了。",
-      "trans_2": "凌晨兩點，我爸爸還沒睡。"
+      "trans_2": "凌晨兩點了，我爸爸還沒睡。"
     },
     {
       "date": "261216",
@@ -1809,7 +1809,7 @@
       "example_1": "I run and play at recess.",
       "example_2": "I love to play at recess.",
       "trans_1": "課間休息時我會跑來跑去玩耍。",
-      "trans_2": "我喜歡課間玩耍。"
+      "trans_2": "我喜歡在課間休息時玩耍。"
     },
     {
       "date": "260918",
@@ -2591,7 +2591,7 @@
       "chinese": "邀請",
       "example_1": "Let's invite your friends to our home.",
       "example_2": "I want to invite my friends to my party.",
-      "trans_1": "邀請你的朋友來我家玩吧。",
+      "trans_1": "不如邀請你的朋友來我家玩吧。",
       "trans_2": "我想邀請我的朋友們來參加我的派對。"
     },
     {
@@ -2879,7 +2879,7 @@
       "chinese": "珠",
       "example_1": "There is a bead of dew on that leaf.",
       "example_2": "She has beads on her braid.",
-      "trans_1": "葉子上有一顆露珠。",
+      "trans_1": "葉子上有一滴露珠。",
       "trans_2": "她的辮子上戴著珠子。"
     },
     {
@@ -4114,7 +4114,7 @@
       "chinese": "考慮",
       "example_1": "I will consider a new book to read.",
       "example_2": "Considering it is getting cold, I brought extra clothes for the trip.",
-      "trans_1": "我會考慮找一本新書來讀。",
+      "trans_1": "我會考慮讀一本新書。",
       "trans_2": "考慮到天氣轉冷，我為這次旅行帶了額外的衣服。"
     },
     {
@@ -5655,7 +5655,7 @@
       "chinese": "直的",
       "example_1": "He was too tired to walk straight.",
       "example_2": "Please go straight home after school.",
-      "trans_1": "他累得走不動路了。",
+      "trans_1": "他太累了，走不動路了。",
       "trans_2": "放學後請直接回家。"
     },
     {
@@ -6980,7 +6980,7 @@
       "chinese": "演算法",
       "example_1": "An algorithm is a set of step-by-step rules that a computer follows.",
       "example_2": "Our teacher explained that an algorithm is like a recipe for a computer to follow.",
-      "trans_1": "演算法是一組計算機遵循的逐步規則。",
+      "trans_1": "演算法是計算機遵循的一系列循序漸進的規則。",
       "trans_2": "我們的老師解釋說，演算法就像是給電腦遵循的食譜。"
     },
     {
@@ -7531,6 +7531,195 @@
       "example_2": "She felt under the weather after the long trip, so she rested.",
       "trans_1": "我哥哥今天身體不適，所以待在家裡。",
       "trans_2": "長途旅行後她覺得身體不適，所以休息了。"
+    },
+    {
+      "date": "261231",
+      "word": "demolish",
+      "chinese": "拆除",
+      "example_1": "The workers will demolish the old shed this week.",
+      "example_2": "They had to demolish the wall because it fell down.",
+      "trans_1": "工人們這週會拆除這間舊小屋。",
+      "trans_2": "他們必須拆掉那面牆，因為它倒塌了。"
+    },
+    {
+      "date": "261231",
+      "word": "vigilant",
+      "chinese": "警惕的",
+      "example_1": "Our class is always vigilant during the drill.",
+      "example_2": "The guard stays vigilant at night because thieves sometimes come.",
+      "trans_1": "我們班在演練的時候總是很警惕。",
+      "trans_2": "守衛晚上保持警惕，因為竊賊有時會出現。"
+    },
+    {
+      "date": "261231",
+      "word": "economic",
+      "chinese": "經濟的",
+      "example_1": "My uncle gave me some economic advice about saving money.",
+      "example_2": "They closed that factory because it was not economic to keep it running.",
+      "trans_1": "我叔叔給了我一些關於存錢的經濟建議。",
+      "trans_2": "他們關掉了那間工廠，因為繼續營運並不划算。"
+    },
+    {
+      "date": "261231",
+      "word": "escort",
+      "chinese": "護送",
+      "example_1": "Two policemen escort the guests to the hotel.",
+      "example_2": "A driver will escort us to the airport so we will not be late.",
+      "trans_1": "兩名警察護送賓客到飯店。",
+      "trans_2": "司機會護送我們去機場，這樣我們就不會遲到。"
+    },
+    {
+      "date": "261231",
+      "word": "politican",
+      "chinese": "政治家",
+      "example_1": "A politician came to our school to talk about jobs.",
+      "example_2": "Many people vote because they want a politician who listens to them.",
+      "trans_1": "一位政治家到我們學校來談工作的事。",
+      "trans_2": "很多人投票，因為他們想要一位會聽他們說話的政治家。"
+    },
+    {
+      "date": "261231",
+      "word": "court",
+      "chinese": "法庭",
+      "example_1": "The judge waits in the court every morning.",
+      "example_2": "The children visited the court because their class was learning about law.",
+      "trans_1": "法官每天早上都在法庭裡等待。",
+      "trans_2": "孩子們參觀了法庭，因為他們班正在學法律。"
+    },
+    {
+      "date": "261231",
+      "word": "population",
+      "chinese": "人口",
+      "example_1": "Our city has a population of about two hundred thousand.",
+      "example_2": "The population of the town grew fast because a new factory opened there.",
+      "trans_1": "我們城市的人口大約有二十萬。",
+      "trans_2": "這個鎮的人口增加得很快，因為新工廠在那裡開張了。"
+    },
+    {
+      "date": "261231",
+      "word": "area",
+      "chinese": "區域",
+      "example_1": "We cleaned the play area after the rain.",
+      "example_2": "Our school has a small reading area because many students like books.",
+      "trans_1": "雨過之後我們清理了遊樂區。",
+      "trans_2": "我們學校有一個小小的閱讀區，因為很多學生喜歡看書。"
+    },
+    {
+      "date": "261231",
+      "word": "advance",
+      "chinese": "進步",
+      "example_1": "The team will advance to the next round tomorrow.",
+      "example_2": "She worked hard to advance in English because she wanted to travel.",
+      "trans_1": "隊伍明天會晉級到下一輪。",
+      "trans_2": "她努力把英文學好以求進步，因為她想去旅行。"
+    },
+    {
+      "date": "261231",
+      "word": "cannon",
+      "chinese": "大砲",
+      "example_1": "The old cannon stands beside the castle wall.",
+      "example_2": "The museum showed a real cannon because the fort was built long ago.",
+      "trans_1": "古老的大砲立在城堡的牆邊。",
+      "trans_2": "博物館展示了一門真正的大砲，因為那座要塞是很久以前蓋的。"
+    },
+    {
+      "date": "261231",
+      "word": "hinge",
+      "chinese": "合頁",
+      "example_1": "The hinge on our gate is loose and noisy.",
+      "example_2": "Dad fixed the hinge because the door would not close properly.",
+      "trans_1": "我們大門上的合頁鬆了，而且會發出聲音。",
+      "trans_2": "爸爸修好了合頁，因為那扇門一直關不緊。"
+    },
+    {
+      "date": "261231",
+      "word": "deafening",
+      "chinese": "震耳欲聾",
+      "example_1": "The drums were deafening during the school show.",
+      "example_2": "The music was so deafening that we could not hear our teacher.",
+      "trans_1": "學校表演的鼓聲震耳欲聾。",
+      "trans_2": "音樂實在太震耳欲聾了，我們聽不見老師說話。"
+    },
+    {
+      "date": "261231",
+      "word": "glint",
+      "chinese": "閃爍",
+      "example_1": "A glint of sunlight came through the window.",
+      "example_2": "He saw a glint of gold on the water so he looked closer.",
+      "trans_1": "一線陽光從窗戶照進來，閃閃發亮。",
+      "trans_2": "他看到水面上有一道金光閃過，所以就看得更仔細了。"
+    },
+    {
+      "date": "261231",
+      "word": "beetle",
+      "chinese": "甲蟲",
+      "example_1": "A big black beetle crawled across the path.",
+      "example_2": "My sister found a beetle under the leaves so she let it go.",
+      "trans_1": "一隻黑色的大甲蟲爬過了小徑。",
+      "trans_2": "妹妹在葉子下面找到一隻甲蟲，所以就把牠放了。"
+    },
+    {
+      "date": "261231",
+      "word": "stoop",
+      "chinese": "哈腰",
+      "example_1": "Dad stooped down to pick up my shoes.",
+      "example_2": "She had to stoop to enter the low door because she is tall.",
+      "trans_1": "爸爸彎下腰撿起我的鞋子。",
+      "trans_2": "她得彎腰才能走進那扇低矮的門，因為她很高。"
+    },
+    {
+      "date": "261231",
+      "word": "crinkle",
+      "chinese": "皺褶",
+      "example_1": "There is a big crinkle in the corner of the photo.",
+      "example_2": "The old bag has a deep crinkle in the middle because it was folded too much.",
+      "trans_1": "照片的角落有一道很大的皺褶。",
+      "trans_2": "舊書包中間有一道很深的皺褶，因為它被折得太多次了。"
+    },
+    {
+      "date": "261231",
+      "word": "kettle",
+      "chinese": "壺",
+      "example_1": "The kettle sings when the water is ready.",
+      "example_2": "Grandma put the kettle on the stove because she wanted to make tea.",
+      "trans_1": "水開的時候，水壺就會發出聲音。",
+      "trans_2": "奶奶把水壺放上爐子，因為她想泡茶。"
+    },
+    {
+      "date": "261231",
+      "word": "sizzle",
+      "chinese": "嘶嘶聲",
+      "example_1": "We heard a sizzle from the kitchen.",
+      "example_2": "The sizzle of the meat was loud because the pan was very hot.",
+      "trans_1": "我們聽到廚房裡傳來嘶嘶的聲音。",
+      "trans_2": "肉下鍋的嘶嘶聲很大，因為平底鍋非常燙。"
+    },
+    {
+      "date": "261231",
+      "word": "cower",
+      "chinese": "退縮",
+      "example_1": "The little cat cowers when the dog walks by.",
+      "example_2": "The boy cowered behind his mother because he was afraid of the storm.",
+      "trans_1": "小狗走過來時，小貓就會縮起來。",
+      "trans_2": "那個男孩躲在媽媽身後，因為他害怕暴風雨。"
+    },
+    {
+      "date": "261231",
+      "word": "forbid",
+      "chinese": "禁止",
+      "example_1": "Our teacher forbids phones in the classroom.",
+      "example_2": "The school forbids running in the halls because it is too dangerous.",
+      "trans_1": "我們的老師禁止在教室裡使用手機。",
+      "trans_2": "學校禁止在走廊上奔跑，因為那樣太危險了。"
+    },
+    {
+      "date": "261231",
+      "word": "take time",
+      "chinese": "花時間",
+      "example_1": "You should take time to read every day.",
+      "example_2": "We took time to clean the classroom because the class was messy.",
+      "trans_1": "你應該每天花時間閱讀。",
+      "trans_2": "我們花時間清理教室，因為教室很亂。"
     }
   ],
   "current_label": "2026 Fall"
