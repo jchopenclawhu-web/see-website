@@ -1225,7 +1225,7 @@
 - Example 2: A driver will escort us to the airport so we will not be late.
 - Translation 2: 司機會護送我們去機場，這樣我們就不會遲到。
 
-## politican
+## politician
 - Chinese: 政治家
 - Example 1: A politician came to our school to talk about jobs.
 - Translation 1: 一位政治家到我們學校來談工作的事。
