@@ -16,6 +16,10 @@ DRY_RUN=0
 
 cd "$REPO"
 
+# always work from a clean, current main
+git checkout main
+git pull --ff-only origin main
+
 echo "== repo: $REPO"
 echo "== branch: $(git rev-parse --abbrev-ref HEAD)"
 echo "== target merge commit: $MERGE_COMMIT"
