@@ -91,10 +91,10 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url('images/background.png');
+            background-image: url('images/background-2027.png');
             background-repeat: no-repeat;
             background-position: center top;
-            background-size: 90%;
+            background-size: cover;
             z-index: -1;
             opacity: 1;
         }
@@ -158,17 +158,40 @@
         
         /* Hero Section */
         .hero {
-            background: rgba(0, 0, 0, 0.58);
-            color: var(--white);
-            padding: 4rem 2rem 3rem;
+            background: #F7F4EE;
+            color: var(--dark-text);
+            padding: 0;
             text-align: center;
             position: relative;
             overflow: hidden;
             min-height: auto;
         }
+        /* Seasonal New Year artwork: it IS the background of the left
+           panel (background-image, not an <img>), so it bleeds to the
+           panel edges instead of floating as a framed picture. */
+        .hero-split {
+            display: grid;
+            grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+            align-items: stretch;
+        }
+        .hero-art {
+            background-image: url('images/ny2027-art.png');
+            background-size: cover;
+            background-position: center 25%;
+            background-repeat: no-repeat;
+            background-color: #ACF1C5;
+            min-height: 460px;
+        }
+        .hero-copy {
+            padding: 3.5rem 2rem 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
         
         .hero h1, .hero p {
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+            text-shadow: none;
         }
         
         .hero-content {
@@ -181,7 +204,7 @@
         .hero h1 {
             font-size: 3rem;
             margin-bottom: 0.5rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            text-shadow: none;
         }
         
         .hero .subtitle {
@@ -641,6 +664,16 @@
                 font-size: 1.8rem;
             }
             
+            .hero-split {
+                grid-template-columns: 1fr;
+            }
+            .hero-art {
+                min-height: 58vh;
+                background-position: center 20%;
+            }
+            .hero-copy {
+                padding: 2.25rem 1.5rem 2.5rem;
+            }
             /* Mobile background */
             .background-layer {
                 background-size: 95%;
@@ -702,11 +735,16 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
+        <div class="hero-split">
+        <div class="hero-art" role="img" aria-label="Happy New Year 2027 clay artwork"></div>
+        <div class="hero-copy">
         <div class="hero-content">
             <h1>珊蒂美語教室</h1>
             <p class="subtitle">Sandy's Enlighten English Learning Center</p>
             <p class="tagline">快樂中學習，學習中得到快樂 | Happy Learning, Joy from Learning</p>
             <a href="https://lin.ee/7XaGaW2" class="cta-button" target="_blank">預約免費程度檢測 / 試聽課程</a>
+        </div>
+        </div>
         </div>
     </section>
 
