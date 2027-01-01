@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="珊蒂美語教室 S.E.E | Sandy's Enlighten English Learning Center — 林口快樂學英文。認識老師、班別介紹、單字表、有聲書、每月歌曲、Phonics 練習。">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="珊蒂美語教室 S.E.E">
+    <meta property="og:title" content="珊蒂美語教室 S.E.E | Sandy's Enlighten English Learning Center">
+    <meta property="og:description" content="林口快樂學英文 | Happy Learning, Joy from Learning。認識老師、班別介紹、單字表、有聲書、每月歌曲。">
+    <meta property="og:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <meta property="og:url" content="https://xn--jdyy4wx1d1rh.com/">
+    <meta property="og:locale" content="zh_TW">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="珊蒂美語教室 S.E.E | Sandy's Enlighten English">
+    <meta name="twitter:description" content="林口快樂學英文。認識老師、班別介紹、單字表、有聲書、每月歌曲。">
+    <meta property="twitter:image" content="https://xn--jdyy4wx1d1rh.com/images/sandy.png">
+    <title>珊蒂美語教室 S.E.E | Sandy's Enlighten English Learning Center</title>
+    <!-- LocalBusiness structured data for Google (Rich Results).
+         Address, phones and geo are taken from the contact block below; the geo
+         point was geocoded from 仁愛路二段 630 號.
+         TODO(chun): add "email" and "openingHoursSpecification" once you confirm
+         the school email and the regular class hours. Both are optional for
+         Google's Rich Results test, so the block validates without them. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "@id": "https://xn--jdyy4wx1d1rh.com/#organization",
+      "name": "珊蒂美語教室 S.E.E",
+      "alternateName": "Sandy's Enlighten English Learning Center",
+      "url": "https://xn--jdyy4wx1d1rh.com/",
+      "image": "https://xn--jdyy4wx1d1rh.com/images/sandy.png",
+      "logo": "https://xn--jdyy4wx1d1rh.com/favicon-64.png",
+      "description": "珊蒂美語教室 S.E.E — 林口快樂學英文。自然發音、單字表、有聲書、每月歌曲與 AI 英語助教。",
+      "telephone": "+886-911-128-881",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "仁愛路二段 630 號",
+        "addressLocality": "林口區",
+        "addressRegion": "新北市",
+        "postalCode": "244",
+        "addressCountry": "TW"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.0794603,
+        "longitude": 121.3713199
+      },
+      "areaServed": [
+        { "@type": "City", "name": "林口區" },
+        { "@type": "City", "name": "新北市" }
+      ],
+      "sameAs": [
+        "https://lin.ee/7XaGaW2",
+        "https://www.facebook.com/1638sandy"
+      ]
+    }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-brown: #766448;
+            --accent-gold: #8C6A2C;
+            --light-beige: #F7F4EE;
+            --dark-text: #333;
+            --white: #fff;
+                    --focus-halo: #F7F4EE;
+            --focus-edge: #2C2416;
+}
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background: #F7F4EE;
+        }
+        
+        .background-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/background-2027.png');
+            background-repeat: no-repeat;
+            background-position: center top;
+            background-size: cover;
+            z-index: -1;
+            opacity: 1;
+        }
+        
+        /* Navigation */
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-brown);
+        }
+        
+        .logo span {
+            font-family: 'Caveat', cursive;
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-brown);
+        }
+        
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-brown);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(180deg, #BEF2D2 0%, #DCF1E3 60%, #F7F4EE 100%);
+            color: var(--dark-text);
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            min-height: auto;
+        }
+        
+        .hero h1, .hero p {
+            text-shadow: none;
+        }
+        .hero-art {
+            width: min(520px, 82vw);
+            margin: 0 auto 1.5rem;
+            display: block;
+            border-radius: 20px;
+            border: 6px solid #FFFFFF;
+            box-shadow: 0 12px 28px rgba(44, 36, 22, 0.22);
+        }
+        .hero-card {
+            max-width: 640px;
+            margin: 0 auto;
+            background: rgba(247, 244, 238, 0.94);
+            border-radius: 18px;
+            padding: 1.75rem 1.5rem 2rem;
+            box-shadow: 0 10px 28px rgba(44, 36, 22, 0.18);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: none;
+        }
+        
+        .hero .subtitle {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+        
+        .hero .tagline {
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--white);
+            color: var(--primary-brown);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        /* the focus ring must appear instantly, not fade in */
+        .cta-button:focus-visible {
+            transition-property: transform;
+        }
+        
+
+        /* Meet the Teacher Section */
+        .teacher-section {
+            padding: 5rem 2rem;
+            background: rgba(255, 255, 255, 1);
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--primary-brown);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-gold);
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+        
+        .teacher-profile {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .teacher-photo {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--accent-gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .teacher-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .teacher-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary-brown);
+            margin-bottom: 0.5rem;
+        }
+        
+        .teacher-info .role {
+            color: var(--accent-gold);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+        
+        .teacher-info p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        /* Philosophy Section */
+        .philosophy {
+            padding: 5rem 2rem;
+            background: rgba(247, 244, 238, 1);
+        }
+        
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .philosophy-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        
+        .philosophy-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .philosophy-card h3 {
+            color: var(--primary-brown);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .philosophy-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        /* Class Levels */
+        .classes {
+            padding: 5rem 2rem;
+            background: rgba(255, 255, 255, 1);
+        }
+        
+        .class-levels {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .class-card {
+            background: linear-gradient(135deg, var(--light-beige) 0%, var(--white) 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--accent-gold);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .class-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .class-card h3 {
+            color: var(--primary-brown);
+            margin-bottom: 0.5rem;
+        }
+        
+        .class-card .english-name {
+            color: var(--accent-gold);
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        
+        .class-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .class-card li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .class-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+        
+        /* Resources Section */
+        .resources {
+            padding: 5rem 2rem;
+            background: rgba(247, 244, 238, 1);
+        }
+        
+        .resource-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .resource-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .resource-card .card-image {
+            height: 180px;
+            background: linear-gradient(135deg, var(--primary-brown) 0%, var(--accent-gold) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--white);
+        }
+        
+        .resource-card .card-content {
+            padding: 1.5rem;
+        }
+        
+        .resource-card h3 {
+            color: var(--primary-brown);
+            margin-bottom: 0.5rem;
+        }
+        
+        .resource-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            background: var(--primary-brown);
+            color: var(--white);
+        }
+        
+        .contact .section-title {
+            color: var(--white);
+        }
+        
+        .contact .section-title::after {
+            background: var(--accent-gold);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .contact-info h3 {
+            color: #F5E9CC;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            color: #F5E9CC;
+        }
+        
+        .contact-link {
+            color: var(--white);
+            text-decoration: none;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.55);
+        }
+
+        .contact-link:hover,
+        .contact-link:focus-visible {
+            border-bottom-style: solid;
+            color: #F5E9CC;
+        }
+
+        .contact-link-note {
+            opacity: 0.75;
+            font-size: 0.9em;
+        }
+
+        /* LINE official account QR.
+           The placeholder frame is the DEFAULT state and the real image is
+           revealed only once it has actually loaded. Relying on an onerror
+           handler instead does not work: with loading="lazy" an off-screen
+           image never attempts to load, so onerror never fires and the
+           placeholder logic never runs. */
+        .line-qr {
+            margin-top: 1.25rem;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .line-qr img {
+            /* opacity, NOT display:none: a display:none image has no layout box,
+               so with loading="lazy" the browser never intersects it with the
+               viewport, never loads it, and onload never fires. opacity keeps
+               the box (and the lazy load) alive while hiding the pixels. */
+            opacity: 0;
+            transition: opacity 0.2s;
+            width: 132px;
+            height: 132px;
+            object-fit: contain;
+            background: var(--white);
+            border-radius: 8px;
+            padding: 6px;
+        }
+
+        /* the real QR has loaded -> show it and drop the placeholder.
+           Needs two classes so it outranks the plain .line-qr::before rule
+           below, which is otherwise the later rule at equal specificity and
+           would keep the placeholder on screen. */
+        .line-qr--loaded img {
+            opacity: 1;
+        }
+
+        .line-qr.line-qr--loaded::before {
+            content: none;
+        }
+
+        .line-qr::before {
+            content: "LINE 官方帳號\A QR 碼";
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 132px;
+            height: 132px;
+            padding: 6px;
+            box-sizing: border-box;
+            border: 2px dashed rgba(255, 255, 255, 0.55);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            text-align: center;
+            opacity: 0.85;
+            white-space: pre-line;
+        }
+
+        .line-qr-note {
+            font-size: 0.85rem;
+            opacity: 0.85;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--accent-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Footer */
+        footer {
+            background: #2c2416;
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        footer p {
+            opacity: 0.7;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 1024px) and (min-width: 769px) {
+            /* Tablet: 8 nav items no longer fit on one row at full size. Tighten
+               the gap and the label size instead of letting the last link clip. */
+            .nav-links { gap: 1.25rem; }
+            .nav-links a { font-size: 0.95rem; }
+        }
+        /* Four cards per grid (teaching philosophy, class levels) read best as a
+           2x2 block. An auto-fit track left the fourth card alone on its own row
+           at desktop width, which looked like an accident. */
+        @media (min-width: 769px) {
+            .philosophy-grid,
+            .class-levels {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                gap: 1rem;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.4rem;
+            }
+            
+            .teacher-profile {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .teacher-photo {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            /* Mobile background */
+            .background-layer {
+                background-size: 95%;
+                opacity: 1;
+            }
+        }
+    
+        /* --- Accessibility -------------------------------------------------
+           Focus ring is two-tone: a cream inner band and a near-black outer
+           band. One colour cannot work here - the same ring has to be
+           visible on the cream page (#F7F4EE), the white nav (#FFFFFF) and
+           the brown nav/footer (#766448), and no single hue clears 3:1
+           against all three. Two-tone always leaves one band legible.
+           The transparent outline is the forced-colors fallback: when the
+           browser strips box-shadow, the outline still paints.
+           overflow-x: clip (never hidden) so the sticky nav keeps working. */
+        html, body {
+            overflow-x: clip;
+        }
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        select:focus-visible,
+        textarea:focus-visible,
+        [tabindex]:focus-visible {
+            outline: 2px solid transparent;
+            outline-offset: 2px;
+            box-shadow: 0 0 0 2px var(--focus-halo), 0 0 0 4px var(--focus-edge);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+</style>
+    <link rel="canonical" href="https://xn--jdyy4wx1d1rh.com/">
+</head>
+<body>
+    <div class="background-layer"></div>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">珊蒂美語 <span>S.E.E</span></div>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#teacher">認識老師</a></li>
+                <li><a href="#philosophy">教學理念</a></li>
+                <li><a href="#classes">班別介紹</a></li>
+                <li><a href="#resources">學習資源</a></li>
+                <li><a href="phonics.html">自然發音</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img class="hero-art" src="../images/ny2027-art.png" alt="Happy New Year 2027">
+        <div class="hero-content hero-card">
+            <h1>珊蒂美語教室</h1>
+            <p class="subtitle">Sandy's Enlighten English Learning Center</p>
+            <p class="tagline">快樂中學習，學習中得到快樂 | Happy Learning, Joy from Learning</p>
+            <a href="https://lin.ee/7XaGaW2" class="cta-button" target="_blank">預約免費程度檢測 / 試聽課程</a>
+        </div>
+    </section>
+
+    <!-- Meet the Teacher Section -->
+    <section class="teacher-section" id="teacher">
+        <div class="container">
+            <h2 class="section-title">認識我們的老師 Meet Our Teacher</h2>
+            <div class="teacher-profile">
+                <img src="../images/sandy.png" alt="Ms. Sandy" class="teacher-photo">
+                <div class="teacher-info">
+                    <h3>Ms. Sandy</h3>
+                    <p class="role">創辦人暨首席教師 | Founder & Lead Teacher</p>
+                    <p>大家好，我是珊蒂老師。</p>
+                    <p>我曾在美國加州生活、學習超過 25 年。長期生活在美國，讓我深入接觸當地的生活方式、教育環境與文化，也讓我深刻體會到：學習一種語言，也是在認識一個國家的文化與思維方式。</p>
+                    <p>兒子就讀美國小學期間，我從陪伴孩子學習開始，走進美國校園擔任志工媽媽，並進一步成為老師的教學助教（Teacher's Aide）。</p>
+                    <p>在一路陪伴孩子成長的過程中，我親身參與美國小學的教學環境，觀察老師如何帶領孩子閱讀、思考、表達與與人互動，也更深入了解美國教育與文化如何融入孩子的日常學習。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy" id="philosophy">
+        <div class="container">
+            <h2 class="section-title">我們的教學理念 Our Philosophy</h2>
+            <p style="text-align: center; max-width: 780px; margin: -1.5rem auto 3rem; color: #555; font-size: 1.05rem; line-height: 1.9;">
+                真正的英文教育，不只是讓孩子「會考英文」，
+                而是讓英文成為他們認識世界、與世界溝通的能力。<br>
+                <strong>看見文化｜理解差異｜拓展視野｜建立思考｜勇於表達</strong><br>
+                <span style="color: var(--accent-gold); font-style: italic;">SEE｜See the world. Explore your potential. Empower your future.</span>
+            </p>
+            <div class="philosophy-grid">
+                <div class="philosophy-card">
+                    <h3>【快樂學習】</h3>
+                    <p>快樂，是學習最好的起點。</p>
+                    <p>當孩子覺得課程有趣、有故事、有驚喜，他們自然會打開耳朵、張開眼睛，主動想聽、想學。</p>
+                    <p>我們用故事點燃好奇心，用鼓勵陪著孩子走過每一個小小的進步，一步步建立自信，也慢慢養出自律的習慣。</p>
+                    <p>因為我們相信：<br><strong>願意學，就會學得好。</strong></p>
+                </div>
+                <div class="philosophy-card">
+                    <h3>【小班制】</h3>
+                    <p>每一個孩子，都值得被老師真正看見。</p>
+                    <p>小班教學最大的價值，不只是「人比較少」——而是老師有時間聽孩子說話、觀察孩子的學習方式，知道他哪裡卡住，也知道什麼時候需要鼓勵、什麼時候需要再多一點挑戰。</p>
+                    <p>有些孩子需要多一點時間。<br>有些孩子需要多一點鼓勵。<br>有些孩子則需要一位老師告訴他：「你可以再試一次。」</p>
+                    <p>SEE 堅持精緻小班，希望每個來到這裡的孩子，都不是一個座號，而是一個被老師認識、被理解、被陪伴的孩子。</p>
+                </div>
+                <div class="philosophy-card">
+                    <h3>【實戰成果】</h3>
+                    <p>從自然發音到流利溝通，我們都會詳細記錄並提供清晰的成長地圖，讓孩子們的進步能夠被清楚地看見。每個階段都有明確的學習目標和評量標準。</p>
+                </div>
+                <div class="philosophy-card">
+                    <h3>【美國教育理念 × 台灣學習需求】</h3>
+                    <p>SEE 以美國加州 K-12 核心教材與教學理念為基礎，同時結合台灣孩子在學校學習與升學過程中不可或缺的文法、單字與閱讀訓練。</p>
+                    <p>自然發音是基礎，單字是養分，文法是架構，閱讀是理解，而真正的語言運用，才是學習的目的。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Levels Section -->
+    <section class="classes" id="classes">
+        <div class="container">
+            <h2 class="section-title">我們的班別 Our Classes</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem; color: #666;">
+                不同於台灣的年齡分班，我們引進美國加州教學體系，為孩子量身打造 6 個階段的成長路徑，讓語言學習不再是碎片，而是完整的實力建構。
+            </p>
+            <div class="class-levels">
+                <div class="class-card">
+                    <h3>Pre-K</h3>
+                    <p class="english-name">The Explorer · 啟蒙探索期</p>
+                    <ul>
+                        <li>語感啟蒙、聽力建立</li>
+                        <li>自然發音 (Phonics) 最初步</li>
+                        <li>透過繪本與感官遊戲學習</li>
+                        <li>讓孩子像母語者一樣自然熟悉美語</li>
+                    </ul>
+                </div>
+                <div class="class-card">
+                    <h3>Basic</h3>
+                    <p class="english-name">The Builder · 基礎奠定期</p>
+                    <ul>
+                        <li>單字量擴充、簡單句型建構</li>
+                        <li>能聽懂課堂指令</li>
+                        <li>用簡單句子表達需求與心情</li>
+                        <li>建立基礎溝通能力</li>
+                    </ul>
+                </div>
+                <div class="class-card">
+                    <h3>Level 1 & 2</h3>
+                    <p class="english-name">The Speaker · 自信表達期</p>
+                    <ul>
+                        <li>閱讀流暢度、生活對話運用</li>
+                        <li>基礎書寫能力培養</li>
+                        <li>符合美國小學低年級標準</li>
+                        <li>能閱讀簡易橋樑書，進行主題討論</li>
+                    </ul>
+                </div>
+                <div class="class-card">
+                    <h3>Level 3 & 4</h3>
+                    <p class="english-name">The Thinker · 邏輯思考期</p>
+                    <ul>
+                        <li>批判性思考、學術單字</li>
+                        <li>長篇寫作訓練</li>
+                        <li>達到美國小學中高年級水準</li>
+                        <li>能針對社會或科學議題發表看法</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources" id="resources">
+        <div class="container">
+            <h2 class="section-title">學習資源 Learning Resources</h2>
+            <div class="resource-cards">
+                <a href="vocabulary.html" class="resource-card">
+                    <div class="card-image">📚</div>
+                    <div class="card-content">
+                        <h3>單字表 Vocabulary Lists</h3>
+                        <p>各級數單字對照表，含中文解釋與例句，幫助孩子系統性學習與複習。</p>
+                    </div>
+                </a>
+                <a href="audiobooks.html" class="resource-card">
+                    <div class="card-image">🎧</div>
+                    <div class="card-content">
+                        <h3>有聲書 Audio Books</h3>
+                        <p>精選英文有聲書，培養聽力與閱讀興趣，從 Magic Tree House 到經典文學。</p>
+                    </div>
+                </a>
+                <a href="songs.html" class="resource-card">
+                    <div class="card-image">🎵</div>
+                    <div class="card-content">
+                        <h3>每月歌曲 Monthly Songs</h3>
+                        <p>透過音樂學英文，每月精選主題歌曲，讓孩子在旋律中自然記住單字與句型。</p>
+                    </div>
+                </a>
+                <a href="chatbot-openui.html" class="resource-card" target="_blank">
+                    <div class="card-image">🤖</div>
+                    <div class="card-content">
+                        <h3>AI 英語助教 AI Tutor</h3>
+                        <p>免費 AI 英語助教，用互動卡片回答孩子的問題：單字解釋、故事內容、文法練習，按一下卡片上的按鈕就能接著學更多。</p>
+                    </div>
+                </a>
+                <a href="chatbot-l2.html" class="resource-card" target="_blank">
+                    <div class="card-image">💬</div>
+                    <div class="card-content">
+                        <h3>AI 英語助教 · 純文字版 AI Tutor (Text)</h3>
+                        <p>簡單的純文字 AI 英語助教，適合用手機或平板快速問問題。</p>
+                    </div>
+                </a>
+                <a href="https://chat.enlighten-group.com/speak" class="resource-card" target="_blank">
+                    <div class="card-image">🎤</div>
+                    <div class="card-content">
+                        <h3>口說練習 Speak Practice</h3>
+                        <p>聽老師說，換孩子說。用本週單字與例句練習口說，系統會指出哪個音要修正。Basic 以上適用。</p>
+                    </div>
+                </a>
+                <a href="abc/" class="resource-card">
+                    <div class="card-image">🔤</div>
+                    <div class="card-content">
+                        <h3>ABC + CVC 練習 Phonics Practice</h3>
+                        <p>課堂同步的字母發音與 CVC 單字練習，Pre-K 到 Level 1 適用。包含發音、字母認讀、與每週拼讀練習。</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">聯絡我們 Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>教室位置 Location</h3>
+                    <p>台灣 新北市 林口區</p>
+                    <p><a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BB%81%E6%84%9B%E8%B7%AF%E4%BA%8C%E6%AE%B5630%E8%99%9F%20%E6%9E%97%E5%8F%A3%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82" target="_blank" rel="noopener">仁愛路二段 630 號 <span class="contact-link-note">（在地圖開啟）</span></a></p>
+                    <p><a class="contact-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E4%BB%81%E6%84%9B%E8%B7%AF%E4%BA%8C%E6%AE%B5630%E8%99%9F%20%E6%9E%97%E5%8F%A3%E5%8D%80%20%E6%96%B0%E5%8C%97%E5%B8%82" target="_blank" rel="noopener">規劃路線 →</a></p>
+                </div>
+                <div class="contact-info">
+                    <h3>連絡電話 Phone</h3>
+                    <p><a class="contact-link" href="tel:+886911128881">0911-128-881 <span class="contact-link-note">（教室）</span></a></p>
+                    <p><a class="contact-link" href="tel:+886912911638">0912-911-638 <span class="contact-link-note">（Ms. Sandy）</span></a></p>
+                    <p><a class="contact-link" href="tel:+886933481322">0933-481-322 <span class="contact-link-note">（胡先生/John）</span></a></p>
+                </div>
+                <div class="contact-info">
+                    <h3>線上預約 Online Booking</h3>
+                    <p>加入我們的 LINE 官方帳號</p>
+                    <p>預約免費程度檢測與試聽課程</p>
+                    <div class="social-links">
+                        <a href="https://lin.ee/7XaGaW2" target="_blank" rel="noopener" title="LINE 官方帳號" aria-label="LINE 官方帳號">
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 5.72 2.13 10.4c0 2.6 1.42 4.93 3.61 6.44l-.9 3.32 3.5-1.79c1.09.3 2.25.47 3.45.47h.25a8.02 8.02 0 0 1-.25-1.62c0-3.5 3.4-6.34 7.59-6.34.27 0 .54.02.8.05-.63-3.19-3.7-5.61-7.39-5.61h-.25z"/><path fill="currentColor" d="M21.86 14.35c0-2.94-2.87-5.32-6.4-5.32-3.53 0-6.4 2.38-6.4 5.32 0 2.94 2.87 5.33 6.4 5.33.71 0 1.4-.1 2.04-.28l2.86 1.47-.75-2.73c1.4-.87 2.25-2.19 2.25-3.79z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/1638sandy" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+                        </a>
+                    </div>
+                    <!-- LINE 官方帳號 QR code
+                         images/line-qr.png is the official branded QR from
+                         LINE (qr-official.line.me) for the OA @153ekvvf; it
+                         decodes to https://lin.ee/8uFlU8O, which resolves to
+                         line.me/R/ti/p/@153ekvvf. The placeholder frame shows
+                         until the image has actually loaded, so a missing
+                         file never shows a broken-image icon.
+                         loading="lazy" is deliberately NOT used: a lazy image
+                         only fetches once it nears the viewport, so the
+                         placeholder/reveal logic would not settle until the
+                         visitor scrolled to the contact block. The file is a
+                         few KB, so fetch it straight away. -->
+                    <div class="line-qr">
+                        <img src="../images/line-qr.png" alt="LINE 官方帳號 QR 碼" width="132" height="132" decoding="async" onload="this.closest('.line-qr').classList.add('line-qr--loaded');">
+                        <p class="line-qr-note">掃描加入 LINE 官方帳號</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2020-<span id="copyright-year">2026</span> Enlighten Learning Center (珊蒂美語教室 S.E.E). All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Copyright end year: keep it current without a manual edit each December.
+        // The markup ships with the current year already written in, so the line is
+        // still correct if JavaScript is off; this only refreshes it.
+        (function () {
+            var y = document.getElementById('copyright-year');
+            if (y) y.textContent = String(new Date().getFullYear());
+        })();
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.boxShadow = '0 2px 5px rgba(0,0,0,0.1)';
+            }
+        });
+
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
